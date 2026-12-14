@@ -241,7 +241,7 @@ const SoundwaveBadge: React.FC<{localFrame: number}> = ({localFrame}) => {
 
 export const BrandOutro: React.FC<{
   seriesLabel: string;
-  ctaQuestion: string;
+  ctaQuestion?: string;
   primaryColor: string;
   startSec: number;
   children?: React.ReactNode;
@@ -265,7 +265,7 @@ export const BrandOutro: React.FC<{
           position: 'absolute',
           left: 75,
           right: 75,
-          top: 300,
+          top: 320,
           textAlign: 'center',
           transform: `scale(${0.86 + p * 0.14})`,
           opacity: p,
@@ -306,23 +306,25 @@ export const BrandOutro: React.FC<{
         </div>
       </div>
 
-      <div
-        style={{
-          position: 'absolute',
-          left: 90,
-          right: 90,
-          top: 895,
-          borderTop: `3px solid ${BRAND_COLORS.gold}`,
-          paddingTop: 34,
-          fontSize: 40,
-          lineHeight: 1.2,
-          textAlign: 'center',
-          fontWeight: 700,
-          zIndex: 10,
-        }}
-      >
-        {ctaQuestion}
-      </div>
+      {ctaQuestion ? (
+        <div
+          style={{
+            position: 'absolute',
+            left: 90,
+            right: 90,
+            top: 905,
+            borderTop: `3px solid ${BRAND_COLORS.gold}`,
+            paddingTop: 34,
+            fontSize: 38,
+            lineHeight: 1.2,
+            textAlign: 'center',
+            fontWeight: 700,
+            zIndex: 10,
+          }}
+        >
+          {ctaQuestion}
+        </div>
+      ) : null}
 
       {children}
     </AbsoluteFill>

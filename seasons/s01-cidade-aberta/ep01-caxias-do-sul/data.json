@@ -3,9 +3,9 @@
   "series": "Cidade Aberta",
   "episodeLabel": "Episódio 01 · Caxias do Sul",
   "question": "Quanto ganha — e há quanto tempo trabalha — quem toca a Prefeitura de Caxias do Sul?",
-  "ctaQuestion": "Quanto ganha um servidor na sua cidade?",
-  "durationSeconds": 155.68,
-  "durationInFrames": 4670,
+  "outroCredit": "Este vídeo foi feito por Datalks.",
+  "durationSeconds": 156.24,
+  "durationInFrames": 4687,
   "source": {
     "display": "Fonte: remuneracoes.caxias.rs.gov.br",
     "period": "mar/2026",
@@ -65,6 +65,43 @@
       "medianNet": 16522.01
     }
   ],
+  "headcountRoles": [
+    {
+      "rank": 1,
+      "label": "Professores",
+      "count": 3212,
+      "pct": 44.4,
+      "colorKey": "primary"
+    },
+    {
+      "rank": 2,
+      "label": "Agentes Administrativos",
+      "count": 480,
+      "pct": 6.6,
+      "colorKey": "secondary"
+    },
+    {
+      "rank": 3,
+      "label": "Técnicos de Enfermagem",
+      "count": 399,
+      "pct": 5.5,
+      "colorKey": "alert"
+    },
+    {
+      "rank": 4,
+      "label": "Médicos",
+      "count": 361,
+      "pct": 5.0,
+      "colorKey": "accent"
+    },
+    {
+      "rank": 5,
+      "label": "Aux. de Infraestrutura",
+      "count": 255,
+      "pct": 3.5,
+      "colorKey": "secondary"
+    }
+  ],
   "politicalReference": {
     "mayorGross": 28959.55,
     "mayorNet": 21188.05,
@@ -83,13 +120,11 @@
     "parqueDoSolYear": 1976,
     "under5YearsCount": 2158,
     "under5YearsPct": 29.8,
-    "under2YearsCount": 1187,
     "mid5to20Count": 4167,
     "mid5to20Pct": 57.6,
     "over20YearsCount": 913,
     "over20YearsPct": 12.6,
     "over25YearsCount": 447,
-    "over25YearsPct": 6.2,
     "over30YearsCount": 159
   },
   "references": {
@@ -99,38 +134,8 @@
     "peopleStadiumSharePct": 33.4,
     "minimumWageMar2026": 1621.0,
     "minimumWageDecree": "Decreto nº 12.797/2025",
-    "medianNetInMinWages": 3.2,
-    "xisPlace": "Xis da Gringa",
-    "xisApproxPrice": 35.0,
-    "xisPerMonth": 148,
-    "xisPerDay": 4.9
+    "medianNetInMinWages": 3.2
   },
-  "roles": [
-    {
-      "label": "Professor",
-      "officialName": "PROFESSOR G1 AI",
-      "medianGross": 6698.82,
-      "colorKey": "primary"
-    },
-    {
-      "label": "Administrativo",
-      "officialName": "AGENTE ADMINISTRATIVO - LC 409",
-      "medianGross": 6521.1,
-      "colorKey": "secondary"
-    },
-    {
-      "label": "Téc. enfermagem",
-      "officialName": "TECNICO EM ENFERMAGEM - LC 409",
-      "medianGross": 8092.6,
-      "colorKey": "alert"
-    },
-    {
-      "label": "Médico · 12h",
-      "officialName": "MEDICO 12H - LC 409",
-      "medianGross": 8520.7,
-      "colorKey": "accent"
-    }
-  ],
   "captions": [
     {
       "start": 0.2,
@@ -168,49 +173,44 @@
       "text": "No líquido, cai na conta a mediana de R$ 5.184 (≈ 3,2 salários mínimos)."
     },
     {
-      "start": 58.14,
-      "end": 66.93,
-      "text": "Cotação caxiense (~R$ 35 no Xis da Gringa): 148 xis/mês — quase 5 por dia!"
+      "start": 58.3,
+      "end": 77.13,
+      "text": "Top 5 salários (≥10): Auditor-Fiscal (R$ 33,7k), Procurador (R$ 33,2k), Farmacêutico (R$ 27,2k), Contador (R$ 25,7k) e Médico ESF (R$ 24,4k)."
     },
     {
-      "start": 67.21,
-      "end": 86.05,
-      "text": "Top 5 (≥10): Auditor-Fiscal (R$ 33,7k), Procurador (R$ 33,2k), Farmacêutico (R$ 27,2k), Contador (R$ 25,7k) e Médico ESF (R$ 24,4k)."
-    },
-    {
-      "start": 86.21,
-      "end": 91.88,
+      "start": 77.29,
+      "end": 82.97,
       "text": "Carreiras técnicas antigas superam até o bruto do Prefeito (R$ 29 mil)."
     },
     {
-      "start": 92.16,
-      "end": 104.46,
-      "text": "Cargos frequentes: prof. (R$ 6,7k), admin. (R$ 6,5k), téc. enf. (R$ 8,1k) e médico 12h (R$ 8,5k)."
+      "start": 83.25,
+      "end": 103.72,
+      "text": "Onde está a maioria: Professores (3.212), Administrativos (480), Téc. Enfermagem (399), Médicos (361) e Infraestrutura (255)."
     },
     {
-      "start": 104.74,
-      "end": 118.28,
+      "start": 104.0,
+      "end": 117.54,
       "text": "684 (9,5%) entraram ANTES do Jesus Terceiro Milênio (2004) — há ativos desde 1975!"
     },
     {
-      "start": 118.56,
-      "end": 125.76,
+      "start": 117.82,
+      "end": 125.02,
       "text": "Analogia: os 36 andares do Edifício Parque do Sol (1 andar ≈ 1 ano até a aposentadoria)."
     },
     {
-      "start": 125.92,
-      "end": 142.52,
-      "text": "Base (<5 anos): 29,8% · Meio (5–20): 57,6% · Topo/Aposentadoria (20+): 913 (447 com 25+)."
+      "start": 125.18,
+      "end": 143.0,
+      "text": "Base (<5 anos): 2.158 (29,8%) · Meio (5–20): 4.167 (57,6%) · Topo (20+): 913 (12,6%)."
     },
     {
-      "start": 142.8,
-      "end": 151.03,
+      "start": 143.28,
+      "end": 151.51,
       "text": "Folha ≠ salário-base; tempo de prefeitura não soma idade ou INSS anterior."
     },
     {
-      "start": 151.31,
-      "end": 154.53,
-      "text": "Datalks. Quanto ganha um servidor na sua cidade?"
+      "start": 152.86,
+      "end": 154.74,
+      "text": "Este vídeo foi feito por Datalks."
     }
   ]
 }
