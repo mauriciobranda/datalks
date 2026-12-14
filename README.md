@@ -61,10 +61,11 @@ datalks/
 - **Dados validados:** [data.json](seasons/s01-cidade-aberta/ep01-caxias-do-sul/data.json)
 - **Visual e renderização:** [video/README.md](video/README.md)
 
-Usa colagens editoriais estilo *Vox* dos 4 marcos de Caxias do Sul (**Praça Dante & Catedral**, **Estádio Alfredo Jaconi**, **Pavilhões da Festa da Uva** e **Monumento Nacional ao Imigrante**) para traduzir:
+Usa colagens editoriais estilo *Vox* dos marcos de Caxias do Sul (**Praça Dante & Catedral**, **Estádio Alfredo Jaconi**, **Monumento Jesus Terceiro Milênio**, **Pavilhões da Festa da Uva**, **Monumento Nacional ao Imigrante** e o clássico **Xis caxiense**) para traduzir:
 - **7.238 vínculos em 155 cargos** → **36,3%** da capacidade oficial do **Estádio Alfredo Jaconi** (`19.924` lugares — CBF);
 - **Média (`R$ 9.537`) vs. Mediana bruta (`R$ 7.747`)** e **64%** dos vínculos entre `R$ 5 mil` e `R$ 10 mil` brutos;
-- **Mediana líquida (`R$ 5.184`)** traduzida em **≈ 3,2 salários mínimos** de março de 2026 (`R$ 1.621` — Decreto nº 12.797/2025).
+- **Mediana líquida (`R$ 5.184`)** → **≈ 3,2 salários mínimos** de mar/2026 (`R$ 1.621`) ou, na paródia caxiense (~`R$ 35` no **Xis da Gringa**), **148 xis/mês** (quase 5 por dia);
+- **Tempo de casa & gerações:** mediana de **10,1 anos**; **684 vínculos (`9,5%`)** entraram **antes da inauguração do Jesus Terceiro Milênio (`06/02/2004`)** (com ativos desde `1975`), **29,8%** têm menos de 5 anos e **913** já passaram dos 20 anos (`447` com `25+` anos).
 
 ---
 

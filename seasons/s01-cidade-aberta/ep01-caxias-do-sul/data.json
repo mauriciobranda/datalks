@@ -2,10 +2,10 @@
   "id": "ep01-caxias",
   "series": "Cidade Aberta",
   "episodeLabel": "Episódio 01 · Caxias do Sul",
-  "question": "Quanto ganha um servidor público em Caxias do Sul?",
+  "question": "Quanto ganha — e há quanto tempo trabalha — um servidor público em Caxias do Sul?",
   "ctaQuestion": "Quanto ganha um servidor na sua cidade?",
-  "durationSeconds": 86.51,
-  "durationInFrames": 2595,
+  "durationSeconds": 115.06,
+  "durationInFrames": 3452,
   "source": {
     "display": "Fonte: remuneracoes.caxias.rs.gov.br",
     "period": "mar/2026",
@@ -23,6 +23,51 @@
     "q3Bruto": 10616.21,
     "percentual5k10k": 64.0
   },
+  "tenure": {
+    "medianYears": 10.1,
+    "meanYears": 10.8,
+    "oldestAdmissionYear": 1975,
+    "oldestTenureYears": 50.8,
+    "jesusMilenioDate": "06/02/2004",
+    "beforeJesusCount": 684,
+    "beforeJesusPct": 9.5,
+    "under5YearsCount": 2158,
+    "under5YearsPct": 29.8,
+    "under2YearsCount": 1187,
+    "under2YearsPct": 16.4,
+    "over20YearsCount": 913,
+    "over20YearsPct": 12.6,
+    "over25YearsCount": 447,
+    "over25YearsPct": 6.2,
+    "over30YearsCount": 159,
+    "over30YearsPct": 2.2,
+    "careerProgression": [
+      {
+        "label": "< 2 anos",
+        "count": 1187,
+        "pct": 16.4,
+        "medianGross": 5859.67
+      },
+      {
+        "label": "5–10 anos",
+        "count": 1393,
+        "pct": 19.2,
+        "medianGross": 7259.89
+      },
+      {
+        "label": "10–20 anos",
+        "count": 2774,
+        "pct": 38.3,
+        "medianGross": 8278.74
+      },
+      {
+        "label": "25+ anos",
+        "count": 447,
+        "pct": 6.2,
+        "medianGross": 12230.0
+      }
+    ]
+  },
   "references": {
     "stadiumName": "Estádio Alfredo Jaconi",
     "stadiumCapacityCBF": 19924,
@@ -30,7 +75,11 @@
     "peopleStadiumSharePct": 33.4,
     "minimumWageMar2026": 1621.0,
     "minimumWageDecree": "Decreto nº 12.797/2025",
-    "medianNetInMinWages": 3.2
+    "medianNetInMinWages": 3.2,
+    "xisPlace": "Xis da Gringa",
+    "xisApproxPrice": 35.0,
+    "xisPerMonth": 148,
+    "xisPerDay": 4.9
   },
   "roles": [
     {
@@ -61,67 +110,77 @@
   "captions": [
     {
       "start": 0.2,
-      "end": 2.64,
-      "text": "Quanto ganha um servidor público em Caxias do Sul?"
+      "end": 4.2,
+      "text": "Quanto ganha — e há quanto tempo trabalha — um servidor em Caxias?"
     },
     {
-      "start": 3.0,
-      "end": 10.91,
+      "start": 4.48,
+      "end": 11.04,
       "text": "Em março de 2026, foram 7.238 vínculos em 155 cargos."
     },
     {
-      "start": 11.13,
-      "end": 15.81,
+      "start": 11.2,
+      "end": 14.48,
       "text": "Essa equipe ocuparia mais de 1/3 do Estádio Alfredo Jaconi."
     },
     {
-      "start": 16.17,
-      "end": 22.39,
-      "text": "Somando tudo, a média bruta chega a R$ 9.537."
+      "start": 14.76,
+      "end": 22.57,
+      "text": "A média bruta é R$ 9.537, mas valores altos no topo puxam pra cima."
     },
     {
-      "start": 22.61,
-      "end": 27.03,
-      "text": "Mas poucos valores altos no topo puxam a média pra cima."
+      "start": 22.73,
+      "end": 29.56,
+      "text": "Na mediana, o meio real é R$ 7.747 brutos (50% abaixo, 50% acima)."
     },
     {
-      "start": 27.25,
-      "end": 37.44,
-      "text": "A mediana mostra o meio real: R$ 7.747 brutos (metade abaixo, metade acima)."
+      "start": 29.84,
+      "end": 37.37,
+      "text": "64% (quase 2 em cada 3) ficaram entre R$ 5 mil e R$ 10 mil brutos."
     },
     {
-      "start": 37.8,
-      "end": 45.68,
-      "text": "64% dos vínculos (quase 2 em cada 3) ficaram entre R$ 5 mil e R$ 10 mil brutos."
+      "start": 37.65,
+      "end": 46.32,
+      "text": "No líquido, a mediana cai para R$ 5.184 (≈ 3,2 salários mínimos)."
     },
     {
-      "start": 46.04,
-      "end": 53.13,
-      "text": "Depois dos descontos, a mediana líquida foi de R$ 5.184."
+      "start": 46.48,
+      "end": 55.35,
+      "text": "Cotação caxiense (~R$ 35 no Xis da Gringa): 148 xis/mês — quase 5 por dia!"
     },
     {
-      "start": 53.35,
-      "end": 57.83,
-      "text": "Cerca de 3,2 salários mínimos de março de 2026 (R$ 1.621)."
+      "start": 55.63,
+      "end": 61.19,
+      "text": "Tempo de casa na prefeitura: a mediana é de 10,1 anos."
     },
     {
-      "start": 58.19,
-      "end": 66.88,
-      "text": "Medianas brutas: professores (~R$ 6,7 mil) e administrativos (~R$ 6,5 mil),"
+      "start": 61.35,
+      "end": 73.28,
+      "text": "684 vínculos (9,5%) entraram ANTES do Jesus Terceiro Milênio (2004) — há quem esteja desde 1975!"
     },
     {
-      "start": 67.1,
-      "end": 72.28,
-      "text": "técnicos de enfermagem (~R$ 8,1 mil) e médicos 12h (~R$ 8,5 mil)."
+      "start": 73.56,
+      "end": 78.39,
+      "text": "Gente nova: 29,8% (2.158 vínculos) têm menos de 5 anos de casa."
     },
     {
-      "start": 72.64,
-      "end": 81.36,
-      "text": "Folha do mês não é salário-base: inclui benefícios, adicionais e férias."
+      "start": 78.55,
+      "end": 89.94,
+      "text": "913 têm 20+ anos e 447 passam de 25 anos (mediana bruta acima de R$ 12 mil)."
     },
     {
-      "start": 81.72,
-      "end": 85.11,
+      "start": 90.22,
+      "end": 101.81,
+      "text": "Cargos: prof. (~R$ 6,7 mil), admin. (~R$ 6,5 mil), téc. enf. (~R$ 8,1 mil) e médico 12h (~R$ 8,5 mil)."
+    },
+    {
+      "start": 102.09,
+      "end": 110.38,
+      "text": "Folha ≠ salário-base; tempo de prefeitura não inclui idade ou INSS anterior."
+    },
+    {
+      "start": 110.66,
+      "end": 113.91,
       "text": "Datalks. Quanto ganha um servidor na sua cidade?"
     }
   ]

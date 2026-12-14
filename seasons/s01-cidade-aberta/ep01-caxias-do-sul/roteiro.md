@@ -1,53 +1,28 @@
-# Roteiro — S01 · EP01: Quanto ganha um servidor público em Caxias do Sul?
+# Roteiro — S01 · EP01: Quanto ganha (e há quanto tempo trabalha) um servidor público em Caxias do Sul?
 
 - **Temporada:** `s01-cidade-aberta` (Cidade Aberta)
 - **Episódio:** `ep01-caxias-do-sul`
-- **Duração final:** `86,5s` (`2595 frames`, `30 fps`)
-- **Fonte principal:** `remuneracoes.caxias.rs.gov.br` (`mar/2026`)
-- **Referências de tradução:** Estádio Alfredo Jaconi (`19.924` lugares — CBF) e Salário Mínimo de mar/2026 (`R$ 1.621` — Decreto nº 12.797/2025)
-- **Direção visual:** Colagem editorial estilo *Vox* (duotone + papel recortado + detalhes em dourado, vinho-uva e verde-serra)
+- **Duração final:** `115,1s` (`3452 frames`, `30 fps`)
+- **Fonte principal:** `remuneracoes.caxias.rs.gov.br` (`mar/2026`, `7.238` vínculos, `155` cargos)
+- **Referências locais e oficiais:**
+  - **Estádio Alfredo Jaconi:** `19.924` lugares (CBF)
+  - **Salário mínimo (mar/2026):** `R$ 1.621,00` (Decreto nº 12.797/2025)
+  - **Paródia caxiense:** Xis da casa no **Xis da Gringa** (~`R$ 35`, aproximação informal → `148 xis/mês`, quase `5/dia`)
+  - **Monumento Jesus Terceiro Milênio:** inaugurado em **06/02/2004** (Parque da Festa da Uva, Bruno Segalla)
 
 ---
 
-## Mapa de cenas
+## Mapa de cenas (10 capítulos)
 
-| # | Cena | Janela | Fundo | Marco estilizado / Visual | Ideia central |
+| # | Cena | Janela | Fundo | Marco / Visual estilizado | Ideia central |
 |---:|---|---:|---|---|---|
-| 1 | Abertura | 0,0s – 3,05s | Escuro | **Praça Dante Alighieri & Catedral** | Pergunta direta de gancho |
-| 2 | O tamanho da equipe | 2,75s – 16,25s | Escuro | **Estádio Alfredo Jaconi** + grade de 100 blocos (`36,3%`) | 7.238 vínculos em 155 cargos = mais de 1/3 do estádio |
-| 3 | Por que a média engana | 15,9s – 37,9s | Claro | Barras + outlier puxando a média vs. pilar da mediana | Média (`R$ 9.537`) vs. Mediana bruta (`R$ 7.747`) |
-| 4 | A arquibancada dos dados | 37,55s – 46,15s | Escuro | **Estádio Alfredo Jaconi** + grade `64%` iluminada | Quase 2 em cada 3 ganham entre R$ 5 mil e R$ 10 mil brutos |
-| 5 | Quanto cai na conta | 45,8s – 58,3s | Claro | Cards Bruto → Líquido + blocos de **salário mínimo** | Líquido mediano (`R$ 5.184`) ≈ **3,2 salários mínimos** |
-| 6 | Cargos frequentes | 57,95s – 72,75s | Claro | **Pavilhões da Festa da Uva** + 4 cards com código oficial | Professor, Administrativo, Téc. Enfermagem e Médico 12h |
-| 7 | A ressalva importa | 72,4s – 81,85s | Escuro | **Monumento Nacional ao Imigrante** + 4 verbas | Folha do mês ≠ salário-base |
-| 8 | Fechamento Datalks | 81,5s – 86,51s | Gradiente | Ondas sonoras + **Datalks** + Catedral & Monumento | Assinatura da marca + pergunta para comentários |
-
----
-
-## Texto integral da narração
-
-```text
-Quanto ganha um servidor público em Caxias do Sul?
-
-Em março de 2026, o portal municipal registrou 7.238 vínculos, distribuídos em 155 cargos.
-
-Pra ter uma ideia desse tamanho, essa turma ocuparia mais de um terço do Estádio Alfredo Jaconi.
-
-Se a gente simplesmente somar tudo e dividir, a remuneração bruta média chega a 9.537 reais.
-
-Só que a média engana: poucos pagamentos muito altos no topo puxam o número pra cima.
-
-Por isso, o retrato mais honesto é a mediana. Metade dos vínculos recebeu menos de 7.747 reais brutos. A outra metade, mais.
-
-Na arquibancada real dos dados, quase dois de cada três vínculos, 64 por cento, ficaram entre 5 mil e 10 mil reais brutos.
-
-Mas quanto realmente cai na conta? Depois dos descontos, a mediana líquida foi de 5.184 reais.
-
-O equivalente a cerca de 3,2 salários mínimos de março de 2026.
-
-Olhando alguns cargos frequentes da cidade, a mediana bruta ficou perto de 6.700 reais para professores, 6.500 para agentes administrativos, 8.100 para técnicos de enfermagem e 8.500 para médicos de 12 horas semanais.
-
-Um detalhe importante: essa é a folha daquele mês. Não é necessariamente o salário-base e pode incluir benefícios, adicionais, férias e outras verbas.
-
-Datalks. Quanto ganha um servidor na sua cidade?
-```
+| 1 | Abertura | 0,0s – 4,5s | Escuro | **Praça Dante Alighieri & Catedral** | Gancho duplo: salário + tempo de casa |
+| 2 | Escala da equipe | 4,2s – 14,8s | Escuro | **Estádio Alfredo Jaconi** + grade `36,3%` | 7.238 vínculos em 155 cargos = mais de 1/3 do estádio |
+| 3 | Média vs. mediana | 14,5s – 29,9s | Claro | Barras com outlier vs. pilar da mediana | Média (`R$ 9.537`) vs. Mediana bruta (`R$ 7.747`) |
+| 4 | Arquibancada dos 64% | 29,6s – 37,7s | Escuro | **Estádio Alfredo Jaconi** + grade `64%` | Quase 2 em cada 3 ganham entre R$ 5 mil e R$ 10 mil brutos |
+| 5 | Líquido + Cotação Xis | 37,4s – 55,7s | Claro | Bruto → Líquido (`3,2 SM`) + **Xis Gaúcho** | `R$ 5.184` líquidos = `3,2 SM` ou **148 xis/mês** no Xis da Gringa (~R$ 35) |
+| 6 | Antes do Jesus Terceiro Milênio | 55,4s – 73,6s | Escuro | **Monumento Jesus Terceiro Milênio** + linha do tempo | Mediana de `10,1` anos; **684 (`9,5%`)** entraram antes de `06/02/2004` (desde `1975`!) |
+| 7 | Gente nova & aposentadoria | 73,3s – 90,3s | Claro | Cards gerações + evolução salarial por tempo de casa | `29,8%` com `< 5 anos`; `913` com `20+` e `447` com `25+` anos (mediana `> R$ 12 mil`) |
+| 8 | Cargos frequentes | 90,0s – 102,2s | Claro | **Pavilhões da Festa da Uva** + 4 cards oficiais | Professor, Administrativo, Téc. Enfermagem, Médico 12h |
+| 9 | Ressalva metodológica | 101,9s – 110,7s | Escuro | **Monumento Nacional ao Imigrante** + 4 verbas | Folha ≠ salário-base; tempo de prefeitura ≠ idade/INSS anterior |
+| 10 | Fechamento Datalks | 110,4s – 115,1s | Gradiente | Ondas sonoras + **Datalks** + Catedral & Monumento | Assinatura + pergunta aberta |
