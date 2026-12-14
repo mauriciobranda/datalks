@@ -45,52 +45,64 @@ const OpeningScene: React.FC = () => (
     }}
   >
     <Topography dark opacity={0.14} />
-    <div style={{position: 'absolute', left: 68, top: 170, right: 68, zIndex: 10}}>
+    <div style={{position: 'absolute', left: 68, top: 176, right: 68, zIndex: 10}}>
       <Kicker dark>{BRAND_IDENTITY.name}</Kicker>
       <div
         style={{
-          fontSize: 82,
-          lineHeight: 1.02,
+          fontSize: 78,
+          lineHeight: 1.03,
           fontWeight: 800,
-          letterSpacing: -2.4,
+          letterSpacing: -2.2,
         }}
       >
-        Quanto ganha
+        Mapa de cargos
         <br />
-        quem toca
+        e remunerações
+      </div>
+      <div
+        style={{
+          fontSize: 54,
+          lineHeight: 1.1,
+          fontWeight: 800,
+          color: BRAND_COLORS.gold,
+          marginTop: 22,
+          letterSpacing: -1.1,
+        }}
+      >
+        Prefeitura de
         <br />
-        <span style={{color: BRAND_COLORS.gold}}>Caxias do Sul?</span>
+        Caxias do Sul-RS
       </div>
       <div
         style={{
           fontSize: 32,
           fontWeight: 600,
           color: BRAND_COLORS.mutedDark,
-          marginTop: 22,
+          marginTop: 20,
         }}
       >
-        {episode.episodeLabel}
+        {episode.source.period}
       </div>
     </div>
 
     <div
       style={{
         position: 'absolute',
-        left: 40,
-        right: 40,
-        bottom: 245,
+        left: 30,
+        right: 30,
+        bottom: 295,
         display: 'flex',
         justifyContent: 'center',
       }}
     >
       <EditorialCollage
-        src={`${MEDIA}/landmarks/praca-dante.jpg`}
-        width={980}
-        height={720}
+        src={`${MEDIA}/landmarks/prefeitura-caxias.jpg`}
+        width={1000}
+        height={750}
         startSec={0}
-        durationSec={4.6}
+        durationSec={3.7}
         zoomFrom={1.0}
-        zoomTo={1.07}
+        zoomTo={1.06}
       />
     </div>
   </AbsoluteFill>
@@ -99,7 +111,7 @@ const OpeningScene: React.FC = () => (
 const StadiumScaleScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(4.6 * fps);
+  const local = frame - Math.round(3.65 * fps);
   const stadiumHighlight = spring({
     frame: Math.max(0, local - Math.round(11.6 * fps)),
     fps,
@@ -126,7 +138,7 @@ const StadiumScaleScene: React.FC = () => {
       <div style={{display: 'flex', gap: 46, marginTop: 28, alignItems: 'baseline'}}>
         <div>
           <div style={{fontSize: 78, fontWeight: 800, color: BRAND_COLORS.gold, lineHeight: 1}}>
-            <CountUp to={episode.metrics.nomesDistintos} startSec={4.7} durationFrames={46} />
+            <CountUp to={episode.metrics.nomesDistintos} startSec={3.75} durationFrames={46} />
           </div>
           <div style={{fontSize: 28, fontWeight: 700, color: BRAND_COLORS.cream, marginTop: 6}}>
             servidores
@@ -135,7 +147,7 @@ const StadiumScaleScene: React.FC = () => {
         <div style={{width: 2, height: 78, background: 'rgba(255,255,255,0.18)'}} />
         <div>
           <div style={{fontSize: 78, fontWeight: 800, color: BRAND_COLORS.white, lineHeight: 1}}>
-            <CountUp to={episode.metrics.cargosDistintos} startSec={6.0} durationFrames={36} />
+            <CountUp to={episode.metrics.cargosDistintos} startSec={5.0} durationFrames={36} />
           </div>
           <div style={{fontSize: 28, fontWeight: 700, color: BRAND_COLORS.cream, marginTop: 6}}>
             cargos
@@ -148,8 +160,8 @@ const StadiumScaleScene: React.FC = () => {
           src={`${MEDIA}/landmarks/alfredo-jaconi.jpg`}
           width={944}
           height={620}
-          startSec={4.6}
-          durationSec={16.5}
+          startSec={3.65}
+          durationSec={16.6}
           zoomFrom={1.0}
           zoomTo={1.08}
         />
@@ -184,7 +196,7 @@ const StadiumScaleScene: React.FC = () => {
         <StadiumSeatGrid
           filledCount={36}
           totalSeats={100}
-          startSec={16.3}
+          startSec={15.3}
           filledColor={BRAND_COLORS.gold}
         />
       </div>
@@ -195,7 +207,7 @@ const StadiumScaleScene: React.FC = () => {
 const MeanMedianScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(21.1 * fps);
+  const local = frame - Math.round(20.15 * fps);
   const outlier = spring({
     frame: Math.max(0, local - Math.round(3.8 * fps)),
     fps,
@@ -380,7 +392,7 @@ const MeanMedianScene: React.FC = () => {
 const StadiumDistributionScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = Math.max(0, frame - Math.round(42.7 * fps));
+  const local = Math.max(0, frame - Math.round(41.75 * fps));
   const badge = spring({frame: local, fps, config: {damping: 14, stiffness: 80}});
 
   return (
@@ -471,7 +483,7 @@ const StadiumDistributionScene: React.FC = () => {
         <StadiumSeatGrid
           filledCount={64}
           totalSeats={100}
-          startSec={42.9}
+          startSec={41.9}
           filledColor={BRAND_COLORS.gold}
           emptyColor="rgba(113,43,82,0.52)"
           columns={20}
@@ -483,7 +495,7 @@ const StadiumDistributionScene: React.FC = () => {
           src={`${MEDIA}/landmarks/alfredo-jaconi.jpg`}
           width={900}
           height={415}
-          startSec={42.7}
+          startSec={41.75}
           durationSec={7}
           zoomFrom={1.0}
           zoomTo={1.06}
@@ -496,7 +508,7 @@ const StadiumDistributionScene: React.FC = () => {
 const NetMinWageScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(49.3 * fps);
+  const local = frame - Math.round(48.4 * fps);
   const split = interpolate(local, [10, 48], [0, 1], CLAMP);
   const minWageIn = spring({
     frame: Math.max(0, local - Math.round(2.8 * fps)),
@@ -601,7 +613,7 @@ const NetMinWageScene: React.FC = () => {
         <MinWageBlocks
           count={episode.references.medianNetInMinWages}
           unitLabel={formatBRL(episode.references.minimumWageMar2026)}
-          startSec={52.2}
+          startSec={51.2}
         />
       </div>
     </AbsoluteFill>
@@ -611,7 +623,7 @@ const NetMinWageScene: React.FC = () => {
 const TopRankingScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(58.3 * fps);
+  const local = frame - Math.round(57.3 * fps);
   const mayorIn = spring({
     frame: Math.max(0, local - Math.round(18.6 * fps)),
     fps,
@@ -713,7 +725,7 @@ const TopRankingScene: React.FC = () => {
 const HeadcountRankingScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(83.2 * fps);
+  const local = frame - Math.round(82.25 * fps);
 
   return (
     <AbsoluteFill
@@ -734,8 +746,8 @@ const HeadcountRankingScene: React.FC = () => {
           src={`${MEDIA}/landmarks/servidores-faceless.jpg`}
           width={948}
           height={420}
-          startSec={83.2}
-          durationSec={20.5}
+          startSec={82.25}
+          durationSec={20.8}
           zoomFrom={1.0}
           zoomTo={1.04}
           feather="radial"
@@ -810,7 +822,7 @@ const HeadcountRankingScene: React.FC = () => {
 const TenureJesusScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(104.0 * fps);
+  const local = frame - Math.round(103.0 * fps);
   const cutoffIn = spring({
     frame: Math.max(0, local - Math.round(1.2 * fps)),
     fps,
@@ -878,7 +890,7 @@ const TenureJesusScene: React.FC = () => {
             src={`${MEDIA}/landmarks/jesus-terceiro-milenio.jpg`}
             width={470}
             height={650}
-            startSec={104.0}
+            startSec={103.0}
             durationSec={14}
             zoomFrom={1.0}
             zoomTo={1.07}
@@ -940,7 +952,7 @@ const TenureJesusScene: React.FC = () => {
 const ParqueDoSolScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(117.8 * fps);
+  const local = frame - Math.round(116.85 * fps);
 
   const baseIn = spring({
     frame: Math.max(0, local - Math.round(7.4 * fps)),
@@ -1020,8 +1032,8 @@ const ParqueDoSolScene: React.FC = () => {
             src={`${MEDIA}/landmarks/parque-do-sol.jpg`}
             width={455}
             height={775}
-            startSec={117.8}
-            durationSec={25}
+            startSec={116.85}
+            durationSec={25.5}
             zoomFrom={1.0}
             zoomTo={1.05}
             feather="radial"
@@ -1078,82 +1090,88 @@ const ParqueDoSolScene: React.FC = () => {
 const CaveatScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(143.2 * fps);
-  const items = [
-    ['benefícios', P.secondary],
-    ['adicionais', BRAND_COLORS.gold],
-    ['férias', P.primary],
-    ['tempo ≠ idade', BRAND_COLORS.red],
-  ] as const;
+  const local = frame - Math.round(142.3 * fps);
+  const cards = [
+    {
+      big: episode.payrollTotals.vacationAdvanceCount.toLocaleString('pt-BR'),
+      label: 'férias em mar/2026',
+      color: BRAND_COLORS.gold,
+      delaySec: 3.0,
+    },
+    {
+      big: '35%',
+      label: 'descontos (R$ 69 mi)',
+      color: '#E56B5B',
+      delaySec: 7.4,
+    },
+    {
+      big: 'Folha ≠ base',
+      label: 'tempo ≠ idade/INSS',
+      color: '#5EC6A8',
+      delaySec: 11.8,
+    },
+  ];
 
   return (
     <AbsoluteFill
       style={{
         background: BRAND_COLORS.basalt,
         color: BRAND_COLORS.white,
-        padding: '154px 68px 265px',
+        padding: '154px 66px 265px',
         overflow: 'hidden',
       }}
     >
       <Topography dark opacity={0.13} />
-      <Kicker dark>Ressalva</Kicker>
-      <div style={{fontSize: 68, fontWeight: 800, lineHeight: 1.03}}>
-        Folha do mês
+      <Kicker dark>Monumento ao Imigrante · 1954</Kicker>
+      <div style={{fontSize: 64, fontWeight: 800, lineHeight: 1.04}}>
+        Sem férias desde 1954.
         <br />
-        <span style={{color: BRAND_COLORS.gold}}>≠ salário-base</span>
+        <span style={{color: BRAND_COLORS.gold}}>Na folha, é diferente.</span>
       </div>
 
-      <div style={{display: 'flex', gap: 28, marginTop: 58, alignItems: 'center'}}>
-        <div style={{flex: 1, display: 'flex', flexDirection: 'column', gap: 24}}>
-          {items.map(([label, color], i) => {
+      <div style={{display: 'flex', gap: 26, marginTop: 96, alignItems: 'center'}}>
+        <div style={{flex: 1, display: 'flex', flexDirection: 'column', gap: 30}}>
+          {cards.map((card) => {
             const p = spring({
-              frame: Math.max(0, local - Math.round((0.8 + i * 0.7) * fps)),
+              frame: Math.max(0, local - Math.round(card.delaySec * fps)),
               fps,
-              config: {damping: 14},
+              config: {damping: 14, stiffness: 80},
             });
             return (
               <div
-                key={label}
+                key={card.big}
                 style={{
-                  padding: '26px 28px',
-                  borderRadius: 24,
-                  background: 'rgba(255,255,255,0.07)',
-                  border: '2px solid rgba(255,255,255,0.09)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: 20,
+                  padding: '32px 30px',
+                  borderRadius: 26,
+                  background: 'rgba(255,255,255,0.08)',
+                  borderLeft: `10px solid ${card.color}`,
                   opacity: p,
                   transform: `translateX(${(1 - p) * -40}px)`,
                 }}
               >
-                <div
-                  style={{
-                    width: 26,
-                    height: 26,
-                    borderRadius: 13,
-                    background: color,
-                    flexShrink: 0,
-                    boxShadow: `0 0 18px ${color}88`,
-                  }}
-                />
-                <div style={{fontSize: 34, fontWeight: 700}}>{label}</div>
+                <div style={{fontSize: 54, fontWeight: 800, color: card.color, lineHeight: 1}}>
+                  {card.big}
+                </div>
+                <div style={{fontSize: 28, fontWeight: 700, color: BRAND_COLORS.cream, marginTop: 12}}>
+                  {card.label}
+                </div>
               </div>
             );
           })}
         </div>
 
-        <div style={{width: 430, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+        <div style={{width: 450, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
           <EditorialCollage
             src={`${MEDIA}/landmarks/monumento-imigrante.jpg`}
-            width={430}
-            height={575}
-            startSec={143.2}
-            durationSec={9}
+            width={450}
+            height={680}
+            startSec={142.3}
+            durationSec={18.3}
             zoomFrom={1.0}
-            zoomTo={1.06}
+            zoomTo={1.07}
           />
-          <div style={{fontSize: 22, fontWeight: 600, color: BRAND_COLORS.mutedDark, marginTop: 8}}>
-            Monumento ao Imigrante
+          <div style={{fontSize: 24, fontWeight: 700, color: BRAND_COLORS.mutedDark, marginTop: 10}}>
+            Monumento ao Imigrante · 1954
           </div>
         </div>
       </div>
@@ -1168,11 +1186,11 @@ export const Episode01Caxias: React.FC = () => {
 
   // Contraste adaptativo do rodapé (escuro nas cenas claras, claro nas cenas escuras)
   const isDarkFooter =
-    time < 21.05 ||
-    (time >= 42.6 && time < 49.25) ||
-    (time >= 58.15 && time < 83.15) ||
-    (time >= 103.9 && time < 117.7) ||
-    time >= 143.15;
+    time < 20.05 ||
+    (time >= 41.63 && time < 48.3) ||
+    (time >= 57.2 && time < 82.15) ||
+    (time >= 102.9 && time < 116.73) ||
+    time >= 142.18;
 
   return (
     <AbsoluteFill
@@ -1182,50 +1200,50 @@ export const Episode01Caxias: React.FC = () => {
       }}
     >
       <Audio src={staticFile(`${MEDIA}/narration.mp3`)} volume={1} />
-      <Scene start={0} end={4.65}>
+      <Scene start={0} end={3.65}>
         <OpeningScene />
       </Scene>
-      <Scene start={4.35} end={21.2}>
+      <Scene start={3.35} end={20.2}>
         <StadiumScaleScene />
       </Scene>
-      <Scene start={20.9} end={42.75}>
+      <Scene start={19.9} end={41.78}>
         <MeanMedianScene />
       </Scene>
-      <Scene start={42.45} end={49.4}>
+      <Scene start={41.48} end={48.45}>
         <StadiumDistributionScene />
       </Scene>
-      <Scene start={49.1} end={58.35}>
+      <Scene start={48.15} end={57.35}>
         <NetMinWageScene />
       </Scene>
-      <Scene start={58.05} end={83.3}>
+      <Scene start={57.05} end={82.3}>
         <TopRankingScene />
       </Scene>
-      <Scene start={83.0} end={104.05}>
+      <Scene start={82.0} end={103.05}>
         <HeadcountRankingScene />
       </Scene>
-      <Scene start={103.75} end={117.85}>
+      <Scene start={102.75} end={116.88}>
         <TenureJesusScene />
       </Scene>
-      <Scene start={117.55} end={143.3}>
+      <Scene start={116.58} end={142.33}>
         <ParqueDoSolScene />
       </Scene>
-      <Scene start={143.0} end={151.9}>
+      <Scene start={142.03} end={160.55}>
         <CaveatScene />
       </Scene>
-      <Scene start={151.6} end={durationInFrames / fps}>
+      <Scene start={160.25} end={durationInFrames / fps}>
         <BrandOutro
           ctaTitle="Curte e compartilha"
           ctaSubtitle="Dados e informações de forma lúdica sobre o que vivemos."
           sourceUrl={episode.source.url}
           primaryColor={P.primary}
-          startSec={151.6}
+          startSec={160.25}
         >
-          <div style={{position: 'absolute', left: 26, bottom: 265, opacity: 0.62}}>
+          <div style={{position: 'absolute', left: 26, bottom: 265, opacity: 0.68}}>
             <EditorialCollage
-              src={`${MEDIA}/landmarks/praca-dante.jpg`}
+              src={`${MEDIA}/landmarks/prefeitura-caxias.jpg`}
               width={460}
               height={345}
-              startSec={151.6}
+              startSec={160.25}
               durationSec={11}
             />
           </div>
@@ -1234,7 +1252,7 @@ export const Episode01Caxias: React.FC = () => {
               src={`${MEDIA}/landmarks/monumento-imigrante.jpg`}
               width={300}
               height={400}
-              startSec={151.6}
+              startSec={160.25}
               durationSec={11}
             />
           </div>

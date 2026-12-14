@@ -54,14 +54,14 @@ datalks/
 
 ---
 
-## Estreia — S01 · EP01: Quanto ganha um servidor público em Caxias do Sul?
+## Estreia — S01 · EP01: Mapa de cargos e remunerações da Prefeitura de Caxias do Sul-RS
 
 - **Pasta completa do episódio:** [seasons/s01-cidade-aberta/ep01-caxias-do-sul/](seasons/s01-cidade-aberta/ep01-caxias-do-sul/)
 - **Roteiro pronto:** [roteiro.md](seasons/s01-cidade-aberta/ep01-caxias-do-sul/roteiro.md)
 - **Dados validados:** [data.json](seasons/s01-cidade-aberta/ep01-caxias-do-sul/data.json)
 - **Visual e renderização:** [video/README.md](video/README.md)
 
-Usa colagens editoriais estilo *Vox* dos marcos de Caxias do Sul (**Praça Dante & Catedral**, **Estádio Alfredo Jaconi**, **Pavilhões da Festa da Uva**, **Monumento Jesus Terceiro Milênio**, **Edifício Parque do Sol** e **Monumento Nacional ao Imigrante**) para traduzir:
+Usa colagens editoriais estilo *Vox* dos marcos reais de Caxias do Sul (**Prefeitura de Caxias do Sul**, **Estádio Alfredo Jaconi**, **servidores de costas sem rostos**, **Monumento Jesus Terceiro Milênio**, **Edifício Parque do Sol** e **Monumento Nacional ao Imigrante**) para traduzir:
 - **~6.661 servidores (`7.238` contratos em `155` cargos)** → mais de **1/3** da capacidade oficial do **Estádio Alfredo Jaconi** (`19.924` lugares — CBF);
 - **Média (`R$ 9.537`) vs. Mediana bruta (`R$ 7.747`)** (explicada visualmente como o meio da fila) e **64%** entre `R$ 5 mil` e `R$ 10 mil` brutos;
 - **Mediana líquida (`R$ 5.184`)** → **≈ 3,2 salários mínimos** de mar/2026 (`R$ 1.621`);

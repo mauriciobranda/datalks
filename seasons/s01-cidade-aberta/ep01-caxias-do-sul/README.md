@@ -1,9 +1,9 @@
-# S01 · EP01 — Quanto ganha (e há quanto tempo trabalha) quem toca a Prefeitura de Caxias do Sul?
+# S01 · EP01 — Mapa de cargos e remunerações da Prefeitura de Caxias do Sul-RS
 
 - **Temporada:** Temporada 01 — Cidade Aberta (`s01-cidade-aberta`)
 - **Cidade:** Caxias do Sul (RS)
 - **Período analisado:** Março de 2026 (`~6.661` servidores / `7.238` contratos em `155` cargos)
-- **Duração final:** `156,2s` (`4687 frames` a `30 fps`, `1080 × 1920`)
+- **Duração final:** `171,24s` (`5137 frames` a `30 fps`, `1080 × 1920`, fonte **Poppins**)
 - **Composição Remotion:** `Episode01Caxias` (`video/src/compositions/s01/Episode01Caxias.tsx`)
 
 ---
@@ -19,4 +19,5 @@
   - **Base (`< 5 anos`):** `2.158 (29,8%)`;
   - **Meio (`5 a 20 anos`):** `4.167 (57,6%)`;
   - **Topo / Aposentadoria (`20+ anos`):** `913 (12,6%)` (`447` com `25+` anos).
-- **Privacidade:** zero nomes ou identificadores pessoais em JSON, código ou vídeo.
+- **Folha total & Monumento Nacional ao Imigrante (`1954`):** folha bruta de `R$ 69,03 milhões`, com `35,2%` (`R$ 24,31 milhões`) em descontos e `1.079` servidores recebendo antecipação de férias em mar/2026.
+- **Privacidade:** zero nomes ou rostos identificáveis em JSON, código ou vídeo.
