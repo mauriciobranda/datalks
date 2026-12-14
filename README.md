@@ -4,157 +4,73 @@
 
 ## O que é o Datalks
 
-**Datalks** é um projeto criativo de storytelling visual com dados. A proposta é simples: pegar informações valiosas que hoje ficam escondidas em portais difíceis, planilhas frias, relatórios longos ou bases pouco exploradas — e traduzi-las em histórias visuais curtas, claras e memoráveis.
+**Datalks** é um projeto criativo de storytelling visual com dados. A proposta é pegar informações valiosas que hoje ficam escondidas em portais difíceis, planilhas frias, relatórios longos ou bases subaproveitadas — e traduzi-las em histórias visuais curtas, claras e memoráveis.
 
-O projeto **não é apenas sobre dados públicos ou transparência**. Dados públicos são uma das nossas frentes mais fortes, mas o Datalks cobre qualquer assunto em que os números ajudem a enxergar o mundo com outros olhos: cidades, economia do dia a dia, comportamento, cultura, esporte, trabalho, clima, tecnologia e curiosidades reais.
-
-Para fazer isso em escala e com alta criatividade, o Datalks usa **IA e LLMs como copilotos de tradução**: desde explorar bases complexas e testar ângulos narrativos até criar analogias palpáveis, roteiros, gráficos animados em código (Remotion/SVG) e revisões de clareza — mantendo sempre validação determinística nos números originais.
+O projeto **não é apenas sobre dados públicos ou transparência**. Dados públicos estreiam a **Temporada 01 (Cidade Aberta)**, mas o Datalks nasce multi-tema para cobrir economia do dia a dia, cotidiano em escala, cultura, esporte, trabalho, clima e ciência — sempre usando **IA e LLMs como copilotos de tradução criativa** (*“Código calcula. LLM traduz. Humano edita.”*).
 
 ---
 
-## Identidade do projeto
+## Hierarquia do repositório (Regras → Temporadas → Episódios)
 
-- **Nome oficial:** Datalks
-- **Tagline:** *Os números falam. A gente traduz.*
-- **Formato principal:** vídeos verticais animados de 60 a 90 segundos (1080 × 1920, 30 fps)
-- **Canais iniciais:** Instagram Reels, YouTube Shorts e TikTok
-- **Idioma:** português brasileiro
-- **Tom:** curioso, criativo, próximo, didático e sem jargão desnecessário
-- **Assinatura visual:** o mundo real usado como régua (monumentos, estádios, objetos do cotidiano, mapas, escalas físicas) + linhas topográficas/sonoras que dão voz aos números
-
----
-
-## Séries e editorias
-
-Em vez de ficar preso a um único tema, o Datalks organiza os episódios em editorias claras:
-
-| Série / Editoria | Foco | Exemplos de perguntas |
-|---|---|---|
-| **Cidade Aberta** | Dados públicos, orçamento, salários, infraestrutura e serviços urbanos | *Quanto ganha um servidor público em Caxias do Sul?* · *Para onde vai cada R$ 100 do orçamento da cidade?* |
-| **Cotidiano em Escala** | Números do dia a dia traduzidos para comparações físicas e reais | *Quanto tempo da sua vida você passa no trânsito?* · *Quantos estádios cabem no lixo produzido por dia?* |
-| **Economia Real** | Poder de compra, preços, trabalho, salários e custo de vida | *A passagem de ônibus subiu mais que o salário mínimo?* · *O que R$ 100 compravam há 10 anos vs. hoje?* |
-| **Cultura & Comportamento** | Esporte, música, internet, cinema, hábitos e curiosidades | *As músicas de hoje estão realmente mais curtas?* · *Quanto um time brasileiro percorre em um campeonato?* |
-| **Planeta & Ciência** | Clima, energia, demografia, tecnologia e tendências globais | *Quanta água existe “escondida” em um cafezinho?* · *Como mudou a temperatura média da sua região em 50 anos?* |
-
----
-
-## Como usamos IA e LLMs no Datalks
-
-No Datalks, IA não substitui a checagem — ela **desbloqueia criatividade e velocidade na tradução de dados**. O fluxo segue a regra **“código calcula, LLM traduz, humano edita”**:
-
-1. **Descoberta e limpeza assistida:** LLMs ajudam a inspecionar esquemas de CSV/JSON/PDFs públicos e escrever scripts reproduzíveis de extração e cálculo.
-2. **Cálculo sempre determinístico:** Nenhum número vai para a tela “de cabeça” do modelo. Toda métrica é calculada por script (Python ou TypeScript) e validada por testes.
-3. **Exploração criativa de ângulos e analogias:** Usamos LLMs para testar 5–10 metáforas visuais diferentes (ex.: pilha de moedas vs. obelisco, população vs. estádios, área vs. parques) até encontrar a comparação mais intuitiva e honesta.
-4. **Roteiro conversacional:** Transformar jargão técnico em português falado, rítmico e curioso — pensado para prender a atenção nos primeiros 3 segundos sem sensacionalismo.
-5. **Produção programática de vídeo:** Geração e iteração de componentes visuais em React + Remotion + SVG + narração TTS + legendas sincronizadas.
-
-> Veja o guia detalhado em [docs/editorial-e-ia.md](docs/editorial-e-ia.md).
-
----
-
-## Princípios editoriais
-
-1. **Fonte sempre visível.** Todo vídeo exibe a fonte original durante a narrativa e a metodologia resumida na legenda ou encerramento.
-2. **Números verificáveis.** Toda métrica nasce de um script reproduzível sobre a base original, nunca de estimativa inventada.
-3. **Criatividade sem distorção.** O gancho pode (e deve) surpreender, mas nunca manipular escalas ou omitir contexto essencial.
-4. **Estatística honesta.** Usar mediana quando houver assimetria, explicar diferenças conceituais (ex.: remuneração bruta ≠ salário-base) e declarar a unidade de análise.
-5. **Privacidade em primeiro lugar.** Em bases com registros individuais (como folhas públicas), nunca exibir nomes ou fotos de pessoas — analisar cargos, faixas e distribuições.
-6. **Comparações transparentes.** Toda analogia visual (moedas, estádios, prédios, distâncias) precisa ter fórmula simples, fonte secundária e aviso de aproximação.
-7. **Neutralidade e curiosidade.** O objetivo é ampliar compreensão e alfabetização de dados, não fazer panfleto partidário ou clickbait vazio.
-8. **Correção pública.** Se algum número ou interpretação tiver erro, corrige-se de forma clara e aberta.
-
----
-
-## Estrutura narrativa padrão (60–90s)
-
-| Etapa | Tempo aprox. | Função |
-|---|---:|---|
-| **Gancho / Pergunta** | 0–5s | Uma pergunta simples, curiosa ou contraintuitiva |
-| **A base e a fonte** | 5–15s | De onde vêm os dados, período e tamanho do universo analisado |
-| **O número óbvio** | 15–28s | O valor que normalmente aparece nas manchetes (ex.: média ou total) |
-| **A virada (o que o dado realmente diz)** | 28–45s | Mediana, recorte, tendência ou detalhe que muda a percepção |
-| **A tradução visual (escala real)** | 45–62s | A analogia criativa que torna o número palpável |
-| **Recortes concretos** | 62–75s | Exemplos reais que aproximam o dado da vida de quem assiste |
-| **Ressalva + fechamento Datalks** | 75–90s | Limitação metodológica + pergunta aberta para comentários |
-
----
-
-## Sistema visual
-
-Para suportar vários temas sem perder identidade, a paleta do Datalks é dividida em **base da marca** + **acentos por série/cidade**:
-
-### Paleta-base Datalks (constante em todos os episódios)
-
-| Uso | Cor | Hexadecimal |
-|---|---|---|
-| Fundo escuro (ganchos, contrastes, ressalvas) | Cinza-basalto | `#252A2E` |
-| Fundo claro (explicações, metodologia, recortes) | Creme-papel | `#F3E8D8` |
-| Destaque de marca e números-chave | Dourado | `#D99A32` |
-| Texto claro | Branco quente | `#FFFDF8` |
-| Alertas e exceções | Vermelho-terra | `#B44A3C` |
-
-### Paletas temáticas / locais (variam conforme a série ou cidade)
-
-- **Série Cidade Aberta — Caxias do Sul (Ep. 01):** Vinho-uva `#712B52` + Verde-serra `#285B4D`
-- Novos episódios podem definir seu próprio par de acento em `video/src/theme/tokens.ts` mantendo a base Datalks intacta.
-
-### Regras visuais
-- Alternar fundos escuros e claros conforme o ritmo da história;
-- Garantir contraste adaptativo no rodapé de fonte em **todas** as cenas (claras e escuras);
-- Usar linhas topográficas / ondas sutis como elemento recorrente da marca;
-- Integrar marcos visuais (mapas, objetos, arquitetura) à própria explicação do dado — nunca só como papel de parede;
-- Respeitar as *safe zones* de Reels/Shorts/TikTok.
-
----
-
-## Estrutura do repositório
+Todo o conteúdo segue uma separação clara entre **regras gerais / templates**, **temporadas e episódios** (onde roteiros, dados, legendas e prompts moram juntos) e a **engine de renderização (`video/`)**:
 
 ```text
 datalks/
-├── README.md                        # Visão, identidade, editorias e princípios do Datalks
+├── README.md                                  # Visão geral do projeto e mapa das temporadas
 ├── docs/
-│   └── editorial-e-ia.md            # Guia de tradução de dados com IA/LLMs e analogias visuais
-├── prompts/
-│   ├── 00-novo-episodio.md          # Prompt-mestre reutilizável para criar qualquer episódio
-│   ├── 01-caxias-antigravity.md     # Prompt do Ep. 01 adaptado para Google Antigravity
-│   └── 01-caxias-claude.md          # Prompt do Ep. 01 adaptado para Claude
-└── video/
-    ├── README.md                    # Como rodar, testar e renderizar os vídeos
-    ├── package.json
-    ├── public/                      # Áudio de narração, texto e legendas
+│   ├── regras-roteiro.md                      # Regra geral de roteiros (estrutura, ritmo, analogias)
+│   └── editorial-e-ia.md                      # Como usar IA/LLMs na tradução criativa de dados
+├── templates/
+│   ├── prompt-novo-episodio.md                # Prompt-mestre reutilizável para criar novos episódios
+│   └── roteiro-template.md                    # Template padrão para novos roteiros
+├── seasons/
+│   └── s01-cidade-aberta/                     # Temporada 01 — Dados públicos e urbanos
+│       ├── README.md                          # Guia e backlog da temporada
+│       └── ep01-caxias-do-sul/                # Tudo do Ep. 01 no mesmo lugar:
+│           ├── README.md                      # Ficha técnica, fontes e QA
+│           ├── roteiro.md                     # Roteiro final aprovado (cena por cena)
+│           ├── data.json                      # Dados validados (sem nomes individuais)
+│           ├── prompts/                       # Prompts específicos do episódio (Antigravity, Claude)
+│           └── subtitles/                     # narration.txt e narration.vtt sincronizados
+└── video/                                     # Engine Remotion + React + TypeScript
+    ├── public/episodes/s01-ep01/              # Colagens editoriais (landmarks/) e narration.mp3
     └── src/
-        ├── theme/tokens.ts          # Paleta-base Datalks + paletas temáticas/locais
-        ├── data/episode01-caxias.json # Dados estruturados (sem nomes) do Ep. 01
-        ├── components/              # Componentes reutilizáveis da marca e elementos visuais
-        └── compositions/            # Composições Remotion por episódio
+        ├── theme/tokens.ts                    # Paleta-base Datalks + paletas por temporada/cidade
+        ├── components/                        # BrandChrome reutilizável + visuais
+        └── compositions/s01/                  # Composições organizadas por temporada
 ```
 
 ---
 
-## Episódio 01 — Série Cidade Aberta: Quanto ganha um servidor público em Caxias do Sul?
+## Temporadas e editorias planejadas
 
-O primeiro episódio do Datalks estreia a editoria **Cidade Aberta** com dados reais de março de 2026 do portal oficial de remunerações de Caxias do Sul (`remuneracoes.caxias.rs.gov.br`), traduzindo 7.238 vínculos e 155 cargos com uma régua local: **empilhar os valores em moedas de R$ 1 ao lado do obelisco de 20,96 m do Monumento ao Imigrante**.
-
-- **Código e renderização:** [video/README.md](video/README.md)
-- **Dados estruturados do episódio:** [video/src/data/episode01-caxias.json](video/src/data/episode01-caxias.json)
-- **Composição Remotion:** [video/src/compositions/Episode01Caxias.tsx](video/src/compositions/Episode01Caxias.tsx)
-
----
-
-## Stack de produção
-
-- **Exploração e tradução criativa:** LLMs (Claude, Gemini / Antigravity) com revisão humana
-- **Análise e validação de dados:** Python ou Node.js/TypeScript (cálculo determinístico + testes)
-- **Animação programática:** Remotion, React, TypeScript estrito e SVG
-- **Áudio e legendas:** TTS configurável (`pt-BR`) + legendas incorporadas + SRT/VTT
-- **Finalização:** Remotion e FFmpeg (`1080 × 1920`, `30 fps`, H.264, áudio normalizado para `-16 LUFS`)
+| Temporada | Tema | Foco |
+|---|---|---|
+| **S01 · Cidade Aberta** *(ativa)* | Dados públicos e urbanos | Folhas municipais, orçamento, serviços e infraestrutura usando marcos reais da cidade |
+| **S02 · Cotidiano em Escala** | Vida prática em números | Trânsito, resíduos, tempo de vida, moradia e consumo traduzidos em escalas humanas |
+| **S03 · Economia Real** | Bolso e trabalho | Poder de compra, salários mínimos, tarifas, inflação sentida no dia a dia |
+| **S04 · Cultura & Comportamento** | Esporte, música e internet | Streaming, futebol, cinema, hábitos digitais e curiosidades culturais |
+| **S05 · Planeta & Ciência** | Clima, energia e futuro | Água invisível, temperatura histórica, demografia e tecnologia |
 
 ---
 
-## Próximos passos e ideias de episódios
+## Estreia — S01 · EP01: Quanto ganha um servidor público em Caxias do Sul?
 
-- **Cidade Aberta:** Comparar remuneração mediana entre cidades vizinhas da Serra Gaúcha com a mesma metodologia; para onde vai o orçamento municipal.
-- **Economia Real:** Quanto tempo de trabalho um brasileiro precisa para comprar itens básicos hoje vs. há 20 anos.
-- **Cotidiano em Escala:** Quanto lixo uma cidade média produz em um mês empilhado em caminhões ou estádios.
-- **Cultura & Comportamento:** Como encurtou a duração média das músicas mais ouvidas no streaming na última década.
-- **Planeta & Ciência:** A pegada de água “invisível” dos alimentos presentes no prato do brasileiro.
+- **Pasta completa do episódio:** [seasons/s01-cidade-aberta/ep01-caxias-do-sul/](seasons/s01-cidade-aberta/ep01-caxias-do-sul/)
+- **Roteiro pronto:** [roteiro.md](seasons/s01-cidade-aberta/ep01-caxias-do-sul/roteiro.md)
+- **Dados validados:** [data.json](seasons/s01-cidade-aberta/ep01-caxias-do-sul/data.json)
+- **Visual e renderização:** [video/README.md](video/README.md)
+
+Usa colagens editoriais estilo *Vox* dos 4 marcos de Caxias do Sul (**Praça Dante & Catedral**, **Estádio Alfredo Jaconi**, **Pavilhões da Festa da Uva** e **Monumento Nacional ao Imigrante**) para traduzir:
+- **7.238 vínculos em 155 cargos** → **36,3%** da capacidade oficial do **Estádio Alfredo Jaconi** (`19.924` lugares — CBF);
+- **Média (`R$ 9.537`) vs. Mediana bruta (`R$ 7.747`)** e **64%** dos vínculos entre `R$ 5 mil` e `R$ 10 mil` brutos;
+- **Mediana líquida (`R$ 5.184`)** traduzida em **≈ 3,2 salários mínimos** de março de 2026 (`R$ 1.621` — Decreto nº 12.797/2025).
+
+---
+
+## Como criar um novo episódio
+
+1. Leia [docs/regras-roteiro.md](docs/regras-roteiro.md) e [docs/editorial-e-ia.md](docs/editorial-e-ia.md).
+2. Crie a pasta `seasons/sXX-<temporada>/epXX-<slug>/` copiando [templates/roteiro-template.md](templates/roteiro-template.md).
+3. Use [templates/prompt-novo-episodio.md](templates/prompt-novo-episodio.md) com seu LLM favorito para gerar o `data.json`, roteiro, colagens editoriais, narração e composição Remotion.
+4. Valide e renderize em `video/` (`npm run typecheck` e `npm run render`).

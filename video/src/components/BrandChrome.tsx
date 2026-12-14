@@ -306,23 +306,25 @@ export const BrandOutro: React.FC<{
         </div>
       </div>
 
-      {children}
-
       <div
         style={{
           position: 'absolute',
           left: 90,
           right: 90,
-          bottom: 420,
+          top: 895,
           borderTop: `3px solid ${BRAND_COLORS.gold}`,
-          paddingTop: 32,
-          fontSize: 38,
+          paddingTop: 34,
+          fontSize: 40,
+          lineHeight: 1.2,
           textAlign: 'center',
           fontWeight: 700,
+          zIndex: 10,
         }}
       >
         {ctaQuestion}
       </div>
+
+      {children}
     </AbsoluteFill>
   );
 };

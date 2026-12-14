@@ -5,7 +5,7 @@
   "scripts": {
     "remotion": "node scripts/run-remotion.mjs",
     "studio": "npm run remotion -- studio src/index.ts",
-    "render": "npm run remotion -- render src/index.ts Episode01Caxias out/datalks-ep01-caxias.mp4 --codec=h264 --crf=20 --concurrency=2",
+    "render": "npm run remotion -- render src/index.ts Episode01Caxias out/datalks-s01-ep01-caxias.mp4 --codec=h264 --crf=20 --concurrency=2",
     "render:preview": "npm run remotion -- render src/index.ts Episode01Caxias out/preview.mp4 --codec=h264 --crf=28 --scale=0.5 --concurrency=2",
     "still": "npm run remotion -- still src/index.ts Episode01Caxias out/cover.png --frame=45",
     "typecheck": "tsc --noEmit"
