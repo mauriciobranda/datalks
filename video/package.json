@@ -1,0 +1,27 @@
+{
+  "name": "datalks-video",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "remotion": "node scripts/run-remotion.mjs",
+    "studio": "npm run remotion -- studio src/index.ts",
+    "render": "npm run remotion -- render src/index.ts Episode01Caxias out/datalks-ep01-caxias.mp4 --codec=h264 --crf=20 --concurrency=2",
+    "render:preview": "npm run remotion -- render src/index.ts Episode01Caxias out/preview.mp4 --codec=h264 --crf=28 --scale=0.5 --concurrency=2",
+    "still": "npm run remotion -- still src/index.ts Episode01Caxias out/cover.png --frame=45",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.2.8",
+    "@remotion/cli": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "@sparticuz/chromium": "^143.0.4",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

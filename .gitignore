@@ -1,0 +1,6 @@
+video/node_modules/
+video/out/
+.env
+.env.*
+.DS_Store
+*.log
