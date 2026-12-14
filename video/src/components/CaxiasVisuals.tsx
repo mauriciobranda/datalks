@@ -21,6 +21,7 @@ export const EditorialCollage: React.FC<{
   zoomFrom?: number;
   zoomTo?: number;
   feather?: 'radial' | 'vertical' | 'none';
+  fit?: 'cover' | 'contain';
   blendMultiply?: boolean;
   style?: React.CSSProperties;
 }> = ({
@@ -32,6 +33,7 @@ export const EditorialCollage: React.FC<{
   zoomFrom = 1.0,
   zoomTo = 1.06,
   feather = 'radial',
+  fit = 'cover',
   blendMultiply = false,
   style,
 }) => {
@@ -77,7 +79,7 @@ export const EditorialCollage: React.FC<{
         style={{
           width: '100%',
           height: '100%',
-          objectFit: 'cover',
+          objectFit: fit,
           transform: `scale(${zoom})`,
         }}
       />

@@ -82,27 +82,34 @@ export const Topography: React.FC<{
 
 export const SourceFooter: React.FC<{
   source: string;
-  period: string;
+  handle: string;
   dark: boolean;
-}> = ({source, period, dark}) => (
+}> = ({source, handle, dark}) => (
   <div
     style={{
       position: 'absolute',
-      left: 74,
-      right: 74,
-      bottom: 58,
+      left: 68,
+      right: 68,
+      bottom: 54,
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'space-between',
-      fontSize: 21,
+      fontSize: 24,
       fontWeight: 600,
-      letterSpacing: 0.2,
-      color: dark ? 'rgba(255,253,248,0.82)' : 'rgba(37,42,46,0.76)',
+      letterSpacing: 0.1,
+      color: dark ? 'rgba(255,253,248,0.84)' : 'rgba(37,42,46,0.78)',
       zIndex: 50,
     }}
   >
     <span>{source}</span>
-    <span>{period}</span>
+    <span
+      style={{
+        fontWeight: 800,
+        color: dark ? BRAND_COLORS.gold : '#712B52',
+      }}
+    >
+      {handle}
+    </span>
   </div>
 );
 
@@ -122,9 +129,9 @@ export const Caption: React.FC<{items: readonly CaptionItem[]}> = ({items}) => {
     <div
       style={{
         position: 'absolute',
-        left: 72,
-        right: 72,
-        bottom: 148,
+        left: 64,
+        right: 64,
+        bottom: 142,
         display: 'flex',
         justifyContent: 'center',
         zIndex: 60,
@@ -133,14 +140,14 @@ export const Caption: React.FC<{items: readonly CaptionItem[]}> = ({items}) => {
     >
       <div
         style={{
-          maxWidth: 900,
-          padding: '18px 26px 20px',
-          borderRadius: 22,
+          maxWidth: 940,
+          padding: '18px 28px 20px',
+          borderRadius: 24,
           background: 'rgba(18,20,23,0.9)',
           color: BRAND_COLORS.white,
-          fontSize: 34,
+          fontSize: 36,
           fontWeight: 700,
-          lineHeight: 1.18,
+          lineHeight: 1.2,
           textAlign: 'center',
           boxShadow: '0 14px 44px rgba(0,0,0,0.22)',
         }}
@@ -158,12 +165,12 @@ export const Kicker: React.FC<{
 }> = ({children, dark, lightAccent}) => (
   <div
     style={{
-      fontSize: 25,
+      fontSize: 28,
       fontWeight: 800,
       letterSpacing: 3.2,
       textTransform: 'uppercase',
       color: dark ? BRAND_COLORS.gold : (lightAccent ?? BRAND_COLORS.basalt),
-      marginBottom: 24,
+      marginBottom: 18,
     }}
   >
     {children}
@@ -215,18 +222,18 @@ const SoundwaveBadge: React.FC<{localFrame: number}> = ({localFrame}) => {
         display: 'inline-flex',
         alignItems: 'center',
         gap: 10,
-        height: 54,
-        marginBottom: 28,
+        height: 56,
+        marginBottom: 24,
       }}
     >
       {bars.map((base, i) => {
         const wave = 0.55 + 0.45 * Math.sin(localFrame * 0.18 + i * 0.85);
-        const h = Math.round(14 + base * wave * 40);
+        const h = Math.round(14 + base * wave * 42);
         return (
           <div
             key={i}
             style={{
-              width: 9,
+              width: 10,
               height: h,
               borderRadius: 6,
               background: i % 2 === 0 ? BRAND_COLORS.gold : BRAND_COLORS.cream,
@@ -240,12 +247,13 @@ const SoundwaveBadge: React.FC<{localFrame: number}> = ({localFrame}) => {
 };
 
 export const BrandOutro: React.FC<{
-  seriesLabel: string;
-  ctaQuestion?: string;
+  ctaTitle: string;
+  ctaSubtitle: string;
+  sourceUrl: string;
   primaryColor: string;
   startSec: number;
   children?: React.ReactNode;
-}> = ({seriesLabel, ctaQuestion, primaryColor, startSec, children}) => {
+}> = ({ctaTitle, ctaSubtitle, sourceUrl, primaryColor, startSec, children}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const local = Math.max(0, frame - Math.round(startSec * fps));
@@ -263,9 +271,9 @@ export const BrandOutro: React.FC<{
       <div
         style={{
           position: 'absolute',
-          left: 75,
-          right: 75,
-          top: 320,
+          left: 72,
+          right: 72,
+          top: 255,
           textAlign: 'center',
           transform: `scale(${0.86 + p * 0.14})`,
           opacity: p,
@@ -274,57 +282,69 @@ export const BrandOutro: React.FC<{
         <SoundwaveBadge localFrame={local} />
         <div
           style={{
-            fontSize: 26,
+            fontSize: 134,
             fontWeight: 800,
-            color: BRAND_COLORS.gold,
-            letterSpacing: 4,
-            textTransform: 'uppercase',
-          }}
-        >
-          {seriesLabel}
-        </div>
-        <div
-          style={{
-            fontSize: 122,
-            fontWeight: 800,
-            lineHeight: 0.92,
-            letterSpacing: -5,
-            marginTop: 22,
+            lineHeight: 0.95,
+            letterSpacing: -4,
+            marginTop: 8,
           }}
         >
           Da<span style={{color: BRAND_COLORS.gold}}>ta</span>lks
         </div>
         <div
           style={{
-            fontSize: 34,
+            fontSize: 36,
             fontWeight: 600,
             color: BRAND_COLORS.cream,
-            marginTop: 34,
+            marginTop: 22,
           }}
         >
           {BRAND_IDENTITY.tagline}
         </div>
       </div>
 
-      {ctaQuestion ? (
+      <div
+        style={{
+          position: 'absolute',
+          left: 76,
+          right: 76,
+          top: 725,
+          borderTop: `3px solid ${BRAND_COLORS.gold}`,
+          paddingTop: 34,
+          textAlign: 'center',
+          zIndex: 10,
+        }}
+      >
+        <div style={{fontSize: 48, fontWeight: 800, color: BRAND_COLORS.white, lineHeight: 1.1}}>
+          {ctaTitle}
+        </div>
         <div
           style={{
-            position: 'absolute',
-            left: 90,
-            right: 90,
-            top: 905,
-            borderTop: `3px solid ${BRAND_COLORS.gold}`,
-            paddingTop: 34,
-            fontSize: 38,
-            lineHeight: 1.2,
-            textAlign: 'center',
-            fontWeight: 700,
-            zIndex: 10,
+            fontSize: 31,
+            fontWeight: 500,
+            color: BRAND_COLORS.cream,
+            marginTop: 18,
+            lineHeight: 1.3,
           }}
         >
-          {ctaQuestion}
+          {ctaSubtitle}
         </div>
-      ) : null}
+        <div
+          style={{
+            marginTop: 38,
+            padding: '18px 24px',
+            borderRadius: 18,
+            background: 'rgba(255,253,248,0.08)',
+            border: '1px solid rgba(255,253,248,0.16)',
+            fontSize: 25,
+            fontWeight: 600,
+            color: BRAND_COLORS.cream,
+          }}
+        >
+          Fonte deste vídeo:{' '}
+          <span style={{color: BRAND_COLORS.gold, fontWeight: 700}}>{sourceUrl}</span>
+        </div>
+      </div>
 
       {children}
     </AbsoluteFill>

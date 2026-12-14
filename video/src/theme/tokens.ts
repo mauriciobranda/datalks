@@ -44,6 +44,7 @@ export const SERIES_PALETTES = {
 
 export const BRAND_IDENTITY = {
   name: 'Datalks',
+  handle: '@datalks.traduz',
   tagline: 'Os números falam. A gente traduz.',
-  fontFamily: 'Manrope, Arial, sans-serif',
+  fontFamily: 'Poppins, Arial, sans-serif',
 } as const;

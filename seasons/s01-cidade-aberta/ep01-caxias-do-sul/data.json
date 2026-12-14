@@ -1,13 +1,11 @@
 {
   "id": "ep01-caxias",
-  "series": "Cidade Aberta",
-  "episodeLabel": "Episódio 01 · Caxias do Sul",
+  "episodeLabel": "Caxias do Sul · mar/2026",
   "question": "Quanto ganha — e há quanto tempo trabalha — quem toca a Prefeitura de Caxias do Sul?",
-  "outroCredit": "Este vídeo foi feito por Datalks.",
-  "durationSeconds": 156.24,
-  "durationInFrames": 4687,
+  "durationSeconds": 162.6,
+  "durationInFrames": 4878,
   "source": {
-    "display": "Fonte: remuneracoes.caxias.rs.gov.br",
+    "display": "remuneracoes.caxias.rs.gov.br · mar/2026",
     "period": "mar/2026",
     "url": "https://remuneracoes.caxias.rs.gov.br/"
   },
@@ -42,7 +40,7 @@
     },
     {
       "rank": 3,
-      "label": "Farmacêutico Bioquímico",
+      "label": "Farmacêutico",
       "officialName": "FARMACEUTICO BIOQUIMICO",
       "count": 28,
       "medianGross": 27170.63,
@@ -58,7 +56,7 @@
     },
     {
       "rank": 5,
-      "label": "Médico Saúde da Família",
+      "label": "Médico ESF",
       "officialName": "MEDICO ESTRATEGIA DA SAUDE DA FAMILIA",
       "count": 14,
       "medianGross": 24445.24,
@@ -75,14 +73,14 @@
     },
     {
       "rank": 2,
-      "label": "Agentes Administrativos",
+      "label": "Administrativos",
       "count": 480,
       "pct": 6.6,
       "colorKey": "secondary"
     },
     {
       "rank": 3,
-      "label": "Técnicos de Enfermagem",
+      "label": "Téc. Enfermagem",
       "count": 399,
       "pct": 5.5,
       "colorKey": "alert"
@@ -96,7 +94,7 @@
     },
     {
       "rank": 5,
-      "label": "Aux. de Infraestrutura",
+      "label": "Infraestrutura",
       "count": 255,
       "pct": 3.5,
       "colorKey": "secondary"
@@ -140,42 +138,42 @@
     {
       "start": 0.2,
       "end": 4.35,
-      "text": "Quanto ganha — e há quanto tempo trabalha — quem toca a Prefeitura de Caxias?"
+      "text": "Quanto ganha e há quanto tempo trabalha quem toca Caxias?"
     },
     {
       "start": 4.63,
       "end": 16.44,
-      "text": "Em mar/2026: ~6.661 servidores (7.238 contratos em 155 cargos)."
+      "text": "Mar/2026: ~6.661 servidores (7.238 contratos em 155 cargos)."
     },
     {
       "start": 16.6,
       "end": 20.88,
-      "text": "Essa equipe ocuparia mais de 1/3 do Estádio Alfredo Jaconi (19.924 lugares)."
+      "text": "Mais de 1/3 do Estádio Alfredo Jaconi (19.924 lugares)."
     },
     {
       "start": 21.16,
       "end": 29.67,
-      "text": "A média bruta é R$ 9.537, mas valores altos no topo puxam esse número pra cima."
+      "text": "Média bruta: R$ 9.537 (puxada pelos salários mais altos)."
     },
     {
       "start": 29.83,
       "end": 42.45,
-      "text": "Mediana = quem fica no meio da fila: R$ 7.747 brutos (50% abaixo, 50% acima)."
+      "text": "Mediana = meio da fila: R$ 7.747 brutos (50% abaixo, 50% acima)."
     },
     {
       "start": 42.73,
       "end": 49.11,
-      "text": "64% (quase 2 em cada 3) ficam entre R$ 5 mil e R$ 10 mil brutos."
+      "text": "64% (quase 2 em 3) ficam entre R$ 5 mil e R$ 10 mil brutos."
     },
     {
       "start": 49.39,
       "end": 57.98,
-      "text": "No líquido, cai na conta a mediana de R$ 5.184 (≈ 3,2 salários mínimos)."
+      "text": "Líquido mediano: R$ 5.184 (≈ 3,2 salários mínimos)."
     },
     {
       "start": 58.3,
       "end": 77.13,
-      "text": "Top 5 salários (≥10): Auditor-Fiscal (R$ 33,7k), Procurador (R$ 33,2k), Farmacêutico (R$ 27,2k), Contador (R$ 25,7k) e Médico ESF (R$ 24,4k)."
+      "text": "Top 5 salários: Auditor-Fiscal, Procurador, Farmacêutico, Contador e Médico ESF."
     },
     {
       "start": 77.29,
@@ -185,32 +183,32 @@
     {
       "start": 83.25,
       "end": 103.72,
-      "text": "Onde está a maioria: Professores (3.212), Administrativos (480), Téc. Enfermagem (399), Médicos (361) e Infraestrutura (255)."
+      "text": "Mais pessoas: Professores (3.212), Admin. (480), Téc. Enf. (399), Médicos (361)."
     },
     {
       "start": 104.0,
       "end": 117.54,
-      "text": "684 (9,5%) entraram ANTES do Jesus Terceiro Milênio (2004) — há ativos desde 1975!"
+      "text": "684 (9,5%) entraram antes do Jesus Terceiro Milênio (2004) — há ativos desde 1975."
     },
     {
       "start": 117.82,
       "end": 125.02,
-      "text": "Analogia: os 36 andares do Edifício Parque do Sol (1 andar ≈ 1 ano até a aposentadoria)."
+      "text": "36 andares do Edifício Parque do Sol: 1 andar ≈ 1 ano até a aposentadoria."
     },
     {
       "start": 125.18,
       "end": 143.0,
-      "text": "Base (<5 anos): 2.158 (29,8%) · Meio (5–20): 4.167 (57,6%) · Topo (20+): 913 (12,6%)."
+      "text": "Base: 2.158 (29,8%) · Meio: 4.167 (57,6%) · Topo: 913 (12,6%)."
     },
     {
       "start": 143.28,
       "end": 151.51,
-      "text": "Folha ≠ salário-base; tempo de prefeitura não soma idade ou INSS anterior."
+      "text": "Folha ≠ salário-base; tempo de casa não soma idade ou INSS anterior."
     },
     {
-      "start": 152.86,
-      "end": 154.74,
-      "text": "Este vídeo foi feito por Datalks."
+      "start": 152.76,
+      "end": 161.2,
+      "text": "Curte e compartilha · Datalks: dados de forma lúdica sobre o que vivemos."
     }
   ]
 }

@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@fontsource/manrope": "^5.2.8",
+    "@fontsource/poppins": "^5.3.1",
     "@remotion/cli": "4.0.549",
     "@remotion/transitions": "4.0.549",
     "@sparticuz/chromium": "^143.0.4",
