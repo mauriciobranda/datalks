@@ -2,10 +2,10 @@
   "id": "ep01-caxias",
   "series": "Cidade Aberta",
   "episodeLabel": "Episódio 01 · Caxias do Sul",
-  "question": "Quanto ganha — e há quanto tempo trabalha — um servidor público em Caxias do Sul?",
+  "question": "Quanto ganha — e há quanto tempo trabalha — quem toca a Prefeitura de Caxias do Sul?",
   "ctaQuestion": "Quanto ganha um servidor na sua cidade?",
-  "durationSeconds": 115.06,
-  "durationInFrames": 3452,
+  "durationSeconds": 155.68,
+  "durationInFrames": 4670,
   "source": {
     "display": "Fonte: remuneracoes.caxias.rs.gov.br",
     "period": "mar/2026",
@@ -23,6 +23,54 @@
     "q3Bruto": 10616.21,
     "percentual5k10k": 64.0
   },
+  "topRoles": [
+    {
+      "rank": 1,
+      "label": "Auditor-Fiscal",
+      "officialName": "AUDITOR-FISCAL DA RECEITA MUNICIPAL",
+      "count": 22,
+      "medianGross": 33683.63,
+      "medianNet": 19074.9
+    },
+    {
+      "rank": 2,
+      "label": "Procurador",
+      "officialName": "PROCURADOR",
+      "count": 18,
+      "medianGross": 33190.09,
+      "medianNet": 19824.89
+    },
+    {
+      "rank": 3,
+      "label": "Farmacêutico Bioquímico",
+      "officialName": "FARMACEUTICO BIOQUIMICO",
+      "count": 28,
+      "medianGross": 27170.63,
+      "medianNet": 14776.98
+    },
+    {
+      "rank": 4,
+      "label": "Contador",
+      "officialName": "CONTADOR",
+      "count": 12,
+      "medianGross": 25724.14,
+      "medianNet": 16588.25
+    },
+    {
+      "rank": 5,
+      "label": "Médico Saúde da Família",
+      "officialName": "MEDICO ESTRATEGIA DA SAUDE DA FAMILIA",
+      "count": 14,
+      "medianGross": 24445.24,
+      "medianNet": 16522.01
+    }
+  ],
+  "politicalReference": {
+    "mayorGross": 28959.55,
+    "mayorNet": 21188.05,
+    "secretariesCount": 17,
+    "secretariesMedianGross": 19872.24
+  },
   "tenure": {
     "medianYears": 10.1,
     "meanYears": 10.8,
@@ -31,42 +79,18 @@
     "jesusMilenioDate": "06/02/2004",
     "beforeJesusCount": 684,
     "beforeJesusPct": 9.5,
+    "parqueDoSolFloors": 36,
+    "parqueDoSolYear": 1976,
     "under5YearsCount": 2158,
     "under5YearsPct": 29.8,
     "under2YearsCount": 1187,
-    "under2YearsPct": 16.4,
+    "mid5to20Count": 4167,
+    "mid5to20Pct": 57.6,
     "over20YearsCount": 913,
     "over20YearsPct": 12.6,
     "over25YearsCount": 447,
     "over25YearsPct": 6.2,
-    "over30YearsCount": 159,
-    "over30YearsPct": 2.2,
-    "careerProgression": [
-      {
-        "label": "< 2 anos",
-        "count": 1187,
-        "pct": 16.4,
-        "medianGross": 5859.67
-      },
-      {
-        "label": "5–10 anos",
-        "count": 1393,
-        "pct": 19.2,
-        "medianGross": 7259.89
-      },
-      {
-        "label": "10–20 anos",
-        "count": 2774,
-        "pct": 38.3,
-        "medianGross": 8278.74
-      },
-      {
-        "label": "25+ anos",
-        "count": 447,
-        "pct": 6.2,
-        "medianGross": 12230.0
-      }
-    ]
+    "over30YearsCount": 159
   },
   "references": {
     "stadiumName": "Estádio Alfredo Jaconi",
@@ -110,77 +134,82 @@
   "captions": [
     {
       "start": 0.2,
-      "end": 4.2,
-      "text": "Quanto ganha — e há quanto tempo trabalha — um servidor em Caxias?"
+      "end": 4.35,
+      "text": "Quanto ganha — e há quanto tempo trabalha — quem toca a Prefeitura de Caxias?"
     },
     {
-      "start": 4.48,
-      "end": 11.04,
-      "text": "Em março de 2026, foram 7.238 vínculos em 155 cargos."
+      "start": 4.63,
+      "end": 16.44,
+      "text": "Em mar/2026: ~6.661 servidores (7.238 contratos em 155 cargos)."
     },
     {
-      "start": 11.2,
-      "end": 14.48,
-      "text": "Essa equipe ocuparia mais de 1/3 do Estádio Alfredo Jaconi."
+      "start": 16.6,
+      "end": 20.88,
+      "text": "Essa equipe ocuparia mais de 1/3 do Estádio Alfredo Jaconi (19.924 lugares)."
     },
     {
-      "start": 14.76,
-      "end": 22.57,
-      "text": "A média bruta é R$ 9.537, mas valores altos no topo puxam pra cima."
+      "start": 21.16,
+      "end": 29.67,
+      "text": "A média bruta é R$ 9.537, mas valores altos no topo puxam esse número pra cima."
     },
     {
-      "start": 22.73,
-      "end": 29.56,
-      "text": "Na mediana, o meio real é R$ 7.747 brutos (50% abaixo, 50% acima)."
+      "start": 29.83,
+      "end": 42.45,
+      "text": "Mediana = quem fica no meio da fila: R$ 7.747 brutos (50% abaixo, 50% acima)."
     },
     {
-      "start": 29.84,
-      "end": 37.37,
-      "text": "64% (quase 2 em cada 3) ficaram entre R$ 5 mil e R$ 10 mil brutos."
+      "start": 42.73,
+      "end": 49.11,
+      "text": "64% (quase 2 em cada 3) ficam entre R$ 5 mil e R$ 10 mil brutos."
     },
     {
-      "start": 37.65,
-      "end": 46.32,
-      "text": "No líquido, a mediana cai para R$ 5.184 (≈ 3,2 salários mínimos)."
+      "start": 49.39,
+      "end": 57.98,
+      "text": "No líquido, cai na conta a mediana de R$ 5.184 (≈ 3,2 salários mínimos)."
     },
     {
-      "start": 46.48,
-      "end": 55.35,
+      "start": 58.14,
+      "end": 66.93,
       "text": "Cotação caxiense (~R$ 35 no Xis da Gringa): 148 xis/mês — quase 5 por dia!"
     },
     {
-      "start": 55.63,
-      "end": 61.19,
-      "text": "Tempo de casa na prefeitura: a mediana é de 10,1 anos."
+      "start": 67.21,
+      "end": 86.05,
+      "text": "Top 5 (≥10): Auditor-Fiscal (R$ 33,7k), Procurador (R$ 33,2k), Farmacêutico (R$ 27,2k), Contador (R$ 25,7k) e Médico ESF (R$ 24,4k)."
     },
     {
-      "start": 61.35,
-      "end": 73.28,
-      "text": "684 vínculos (9,5%) entraram ANTES do Jesus Terceiro Milênio (2004) — há quem esteja desde 1975!"
+      "start": 86.21,
+      "end": 91.88,
+      "text": "Carreiras técnicas antigas superam até o bruto do Prefeito (R$ 29 mil)."
     },
     {
-      "start": 73.56,
-      "end": 78.39,
-      "text": "Gente nova: 29,8% (2.158 vínculos) têm menos de 5 anos de casa."
+      "start": 92.16,
+      "end": 104.46,
+      "text": "Cargos frequentes: prof. (R$ 6,7k), admin. (R$ 6,5k), téc. enf. (R$ 8,1k) e médico 12h (R$ 8,5k)."
     },
     {
-      "start": 78.55,
-      "end": 89.94,
-      "text": "913 têm 20+ anos e 447 passam de 25 anos (mediana bruta acima de R$ 12 mil)."
+      "start": 104.74,
+      "end": 118.28,
+      "text": "684 (9,5%) entraram ANTES do Jesus Terceiro Milênio (2004) — há ativos desde 1975!"
     },
     {
-      "start": 90.22,
-      "end": 101.81,
-      "text": "Cargos: prof. (~R$ 6,7 mil), admin. (~R$ 6,5 mil), téc. enf. (~R$ 8,1 mil) e médico 12h (~R$ 8,5 mil)."
+      "start": 118.56,
+      "end": 125.76,
+      "text": "Analogia: os 36 andares do Edifício Parque do Sol (1 andar ≈ 1 ano até a aposentadoria)."
     },
     {
-      "start": 102.09,
-      "end": 110.38,
-      "text": "Folha ≠ salário-base; tempo de prefeitura não inclui idade ou INSS anterior."
+      "start": 125.92,
+      "end": 142.52,
+      "text": "Base (<5 anos): 29,8% · Meio (5–20): 57,6% · Topo/Aposentadoria (20+): 913 (447 com 25+)."
     },
     {
-      "start": 110.66,
-      "end": 113.91,
+      "start": 142.8,
+      "end": 151.03,
+      "text": "Folha ≠ salário-base; tempo de prefeitura não soma idade ou INSS anterior."
+    },
+    {
+      "start": 151.31,
+      "end": 154.53,
       "text": "Datalks. Quanto ganha um servidor na sua cidade?"
     }
   ]

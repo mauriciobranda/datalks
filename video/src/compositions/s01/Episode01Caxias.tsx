@@ -51,17 +51,17 @@ const OpeningScene: React.FC = () => (
       </Kicker>
       <div
         style={{
-          fontSize: 78,
+          fontSize: 76,
           lineHeight: 1.0,
           fontWeight: 800,
-          letterSpacing: -3.2,
+          letterSpacing: -3.0,
         }}
       >
         Quanto ganha — e há
         <br />
         quanto tempo trabalha —
         <br />
-        um <span style={{color: BRAND_COLORS.gold}}>servidor em Caxias?</span>
+        <span style={{color: BRAND_COLORS.gold}}>quem toca Caxias?</span>
       </div>
       <div
         style={{
@@ -90,7 +90,7 @@ const OpeningScene: React.FC = () => (
         width={980}
         height={720}
         startSec={0}
-        durationSec={4.5}
+        durationSec={4.6}
         zoomFrom={1.0}
         zoomTo={1.07}
       />
@@ -101,9 +101,9 @@ const OpeningScene: React.FC = () => (
 const StadiumScaleScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(4.4 * fps);
+  const local = frame - Math.round(4.6 * fps);
   const stadiumHighlight = spring({
-    frame: Math.max(0, local - Math.round(6.6 * fps)),
+    frame: Math.max(0, local - Math.round(11.6 * fps)),
     fps,
     config: {damping: 14, stiffness: 80},
   });
@@ -113,33 +113,33 @@ const StadiumScaleScene: React.FC = () => {
       style={{
         background: BRAND_COLORS.basalt,
         color: BRAND_COLORS.white,
-        padding: '150px 72px 270px',
+        padding: '148px 72px 270px',
         overflow: 'hidden',
       }}
     >
       <Topography dark opacity={0.12} />
       <Kicker dark>O tamanho da equipe</Kicker>
-      <div style={{fontSize: 56, fontWeight: 800, lineHeight: 1.04}}>
+      <div style={{fontSize: 55, fontWeight: 800, lineHeight: 1.04}}>
         Mais de 1/3 do
         <br />
         <span style={{color: BRAND_COLORS.gold}}>Estádio Alfredo Jaconi.</span>
       </div>
 
-      <div style={{display: 'flex', gap: 44, marginTop: 34, alignItems: 'baseline'}}>
+      <div style={{display: 'flex', gap: 38, marginTop: 30, alignItems: 'baseline'}}>
         <div>
-          <div style={{fontSize: 68, fontWeight: 800, color: BRAND_COLORS.gold}}>
-            <CountUp to={episode.metrics.vinculos} startSec={4.5} durationFrames={46} />
+          <div style={{fontSize: 64, fontWeight: 800, color: BRAND_COLORS.gold}}>
+            <CountUp to={episode.metrics.nomesDistintos} startSec={4.7} durationFrames={46} />
           </div>
-          <div style={{fontSize: 24, fontWeight: 700, color: BRAND_COLORS.cream}}>
-            vínculos na folha
+          <div style={{fontSize: 23, fontWeight: 700, color: BRAND_COLORS.cream}}>
+            servidores (~7.238 contratos)
           </div>
         </div>
-        <div style={{width: 2, height: 74, background: 'rgba(255,255,255,0.16)'}} />
+        <div style={{width: 2, height: 70, background: 'rgba(255,255,255,0.16)'}} />
         <div>
-          <div style={{fontSize: 68, fontWeight: 800, color: BRAND_COLORS.white}}>
-            <CountUp to={episode.metrics.cargosDistintos} startSec={5.6} durationFrames={36} />
+          <div style={{fontSize: 64, fontWeight: 800, color: BRAND_COLORS.white}}>
+            <CountUp to={episode.metrics.cargosDistintos} startSec={6.0} durationFrames={36} />
           </div>
-          <div style={{fontSize: 24, fontWeight: 700, color: BRAND_COLORS.cream}}>
+          <div style={{fontSize: 23, fontWeight: 700, color: BRAND_COLORS.cream}}>
             cargos distintos
           </div>
         </div>
@@ -150,8 +150,8 @@ const StadiumScaleScene: React.FC = () => {
           src={`${MEDIA}/landmarks/alfredo-jaconi.jpg`}
           width={936}
           height={640}
-          startSec={4.4}
-          durationSec={10.5}
+          startSec={4.6}
+          durationSec={16.5}
           zoomFrom={1.0}
           zoomTo={1.08}
         />
@@ -177,7 +177,7 @@ const StadiumScaleScene: React.FC = () => {
           }}
         >
           <span style={{fontSize: 23, fontWeight: 800, color: BRAND_COLORS.gold}}>
-            36,3% da lotação (CBF: 19.924 lugares)
+            Mais de 1/3 da lotação (CBF: 19.924 lugares)
           </span>
           <span style={{fontSize: 21, fontWeight: 600, color: BRAND_COLORS.mutedDark}}>
             1 bloco ≈ 200 lugares
@@ -186,7 +186,7 @@ const StadiumScaleScene: React.FC = () => {
         <StadiumSeatGrid
           filledCount={36}
           totalSeats={100}
-          startSec={11.0}
+          startSec={16.3}
           filledColor={BRAND_COLORS.gold}
         />
       </div>
@@ -197,14 +197,14 @@ const StadiumScaleScene: React.FC = () => {
 const MeanMedianScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(14.7 * fps);
+  const local = frame - Math.round(21.1 * fps);
   const outlier = spring({
-    frame: Math.max(0, local - Math.round(3.4 * fps)),
+    frame: Math.max(0, local - Math.round(3.8 * fps)),
     fps,
     config: {damping: 13, stiffness: 80},
   });
   const medianIn = spring({
-    frame: Math.max(0, local - Math.round(7.9 * fps)),
+    frame: Math.max(0, local - Math.round(8.6 * fps)),
     fps,
     config: {damping: 15, stiffness: 90},
   });
@@ -214,20 +214,20 @@ const MeanMedianScene: React.FC = () => {
       style={{
         background: BRAND_COLORS.cream,
         color: BRAND_COLORS.basalt,
-        padding: '165px 80px 280px',
+        padding: '155px 76px 270px',
       }}
     >
       <Topography strokeColor={P.primary} opacity={0.11} />
-      <Kicker lightAccent={P.primary}>Por que a média engana</Kicker>
-      <div style={{fontSize: 54, fontWeight: 800, lineHeight: 1.06, marginBottom: 70}}>
-        Poucos valores no topo
+      <Kicker lightAccent={P.primary}>Média vs. Mediana (em 10 segundos)</Kicker>
+      <div style={{fontSize: 52, fontWeight: 800, lineHeight: 1.06, marginBottom: 46}}>
+        Poucos salários no topo
         <br />
         puxam a média pra cima.
       </div>
 
       <div
         style={{
-          height: 680,
+          height: 560,
           display: 'flex',
           alignItems: 'flex-end',
           justifyContent: 'space-around',
@@ -237,55 +237,55 @@ const MeanMedianScene: React.FC = () => {
         <div style={{width: 360, textAlign: 'center'}}>
           <div
             style={{
-              height: 520,
+              height: 410,
               display: 'flex',
               alignItems: 'flex-end',
               justifyContent: 'center',
-              gap: 18,
+              gap: 16,
             }}
           >
-            {[0.54, 0.62, 0.58, 0.66, 0.61].map((h, i) => (
+            {[0.52, 0.6, 0.56, 0.64, 0.59].map((h, i) => (
               <div
                 key={i}
                 style={{
-                  height: h * 410,
-                  width: 40,
-                  borderRadius: 20,
+                  height: h * 340,
+                  width: 38,
+                  borderRadius: 19,
                   background: P.primary,
                 }}
               />
             ))}
             <div
               style={{
-                height: 270 + outlier * 250,
-                width: 40,
-                borderRadius: 20,
+                height: 210 + outlier * 200,
+                width: 38,
+                borderRadius: 19,
                 background: BRAND_COLORS.red,
                 boxShadow: '0 10px 30px rgba(180,74,60,0.35)',
               }}
             />
           </div>
-          <div style={{fontSize: 27, fontWeight: 700, color: BRAND_COLORS.mutedLight, marginTop: 24}}>
+          <div style={{fontSize: 26, fontWeight: 700, color: BRAND_COLORS.mutedLight, marginTop: 20}}>
             média bruta
           </div>
-          <div style={{fontSize: 64, color: BRAND_COLORS.red, fontWeight: 800}}>
+          <div style={{fontSize: 60, color: BRAND_COLORS.red, fontWeight: 800}}>
             {formatBRL(episode.metrics.mediaBruta)}
           </div>
         </div>
 
-        <div style={{width: 2, height: 570, background: 'rgba(37,42,46,0.14)'}} />
+        <div style={{width: 2, height: 470, background: 'rgba(37,42,46,0.14)'}} />
 
         <div
           style={{
             width: 360,
             textAlign: 'center',
             opacity: medianIn,
-            transform: `translateY(${(1 - medianIn) * 60}px)`,
+            transform: `translateY(${(1 - medianIn) * 50}px)`,
           }}
         >
           <div
             style={{
-              height: 520,
+              height: 410,
               display: 'flex',
               alignItems: 'flex-end',
               justifyContent: 'center',
@@ -293,45 +293,89 @@ const MeanMedianScene: React.FC = () => {
           >
             <div
               style={{
-                height: 390,
-                width: 195,
-                borderRadius: 96,
+                height: 315,
+                width: 185,
+                borderRadius: 92,
                 background: `linear-gradient(180deg, ${P.secondary}, #1A4036)`,
                 boxShadow: '0 22px 46px rgba(40,91,77,0.22)',
                 display: 'flex',
                 alignItems: 'flex-end',
                 justifyContent: 'center',
-                paddingBottom: 34,
+                paddingBottom: 30,
               }}
             >
-              <span style={{fontSize: 24, fontWeight: 800, color: BRAND_COLORS.cream}}>
+              <span style={{fontSize: 23, fontWeight: 800, color: BRAND_COLORS.cream}}>
                 MEIO REAL
               </span>
             </div>
           </div>
-          <div style={{fontSize: 27, fontWeight: 700, color: BRAND_COLORS.mutedLight, marginTop: 24}}>
+          <div style={{fontSize: 26, fontWeight: 700, color: BRAND_COLORS.mutedLight, marginTop: 20}}>
             mediana bruta
           </div>
-          <div style={{fontSize: 64, color: P.secondary, fontWeight: 800}}>
+          <div style={{fontSize: 60, color: P.secondary, fontWeight: 800}}>
             {formatBRL(episode.metrics.medianaBruta)}
           </div>
         </div>
       </div>
 
+      {/* Explicador visual rápido de mediana */}
       <div
         style={{
           marginTop: 42,
-          padding: '18px 28px',
-          borderRadius: 18,
-          background: 'rgba(40,91,77,0.11)',
-          color: P.secondary,
-          fontSize: 28,
-          fontWeight: 800,
-          textAlign: 'center',
+          padding: '28px 32px',
+          borderRadius: 28,
+          background: BRAND_COLORS.white,
+          boxShadow: '0 16px 38px rgba(37,42,46,0.08)',
           opacity: medianIn,
+          transform: `translateY(${(1 - medianIn) * 30}px)`,
         }}
       >
-        50% dos vínculos abaixo · 50% acima
+        <div style={{fontSize: 23, fontWeight: 800, color: P.secondary, marginBottom: 18, textAlign: 'center'}}>
+          O QUE É MEDIANA? COLOQUE TODOS EM FILA DO MENOR AO MAIOR:
+        </div>
+        <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 12px'}}>
+          {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((idx) => {
+            const isMid = idx === 4;
+            return (
+              <div
+                key={idx}
+                style={{
+                  width: isMid ? 64 : 40,
+                  height: isMid ? 64 : 40,
+                  borderRadius: '50%',
+                  background: isMid
+                    ? P.secondary
+                    : idx < 4
+                      ? 'rgba(40,91,77,0.22)'
+                      : 'rgba(113,43,82,0.25)',
+                  border: isMid ? `4px solid ${BRAND_COLORS.gold}` : undefined,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  color: BRAND_COLORS.white,
+                  fontSize: 19,
+                  fontWeight: 800,
+                }}
+              >
+                {isMid ? '50%' : ''}
+              </div>
+            );
+          })}
+        </div>
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            marginTop: 14,
+            fontSize: 21,
+            fontWeight: 700,
+            color: BRAND_COLORS.mutedLight,
+          }}
+        >
+          <span>← metade ganha menos</span>
+          <span style={{color: P.secondary}}>meio da fila</span>
+          <span>metade ganha mais →</span>
+        </div>
       </div>
     </AbsoluteFill>
   );
@@ -340,7 +384,7 @@ const MeanMedianScene: React.FC = () => {
 const StadiumDistributionScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = Math.max(0, frame - Math.round(29.8 * fps));
+  const local = Math.max(0, frame - Math.round(42.7 * fps));
   const badge = spring({frame: local, fps, config: {damping: 14, stiffness: 80}});
 
   return (
@@ -353,7 +397,7 @@ const StadiumDistributionScene: React.FC = () => {
       }}
     >
       <Topography dark opacity={0.14} />
-      <Kicker dark>A arquibancada dos dados</Kicker>
+      <Kicker dark>A arquibancada dos salários</Kicker>
       <div style={{fontSize: 56, fontWeight: 800, lineHeight: 1.04}}>
         Quase <span style={{color: BRAND_COLORS.gold}}>2 em cada 3</span>
         <br />
@@ -435,7 +479,7 @@ const StadiumDistributionScene: React.FC = () => {
         <StadiumSeatGrid
           filledCount={64}
           totalSeats={100}
-          startSec={30.0}
+          startSec={42.9}
           filledColor={BRAND_COLORS.gold}
           emptyColor="rgba(113,43,82,0.52)"
           columns={20}
@@ -447,8 +491,8 @@ const StadiumDistributionScene: React.FC = () => {
           src={`${MEDIA}/landmarks/alfredo-jaconi.jpg`}
           width={900}
           height={430}
-          startSec={29.8}
-          durationSec={8}
+          startSec={42.7}
+          durationSec={7}
           zoomFrom={1.0}
           zoomTo={1.06}
         />
@@ -460,7 +504,7 @@ const StadiumDistributionScene: React.FC = () => {
 const NetAndXisScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(37.6 * fps);
+  const local = frame - Math.round(49.3 * fps);
   const split = interpolate(local, [10, 48], [0, 1], CLAMP);
   const xisIn = spring({
     frame: Math.max(0, local - Math.round(8.6 * fps)),
@@ -484,14 +528,7 @@ const NetAndXisScene: React.FC = () => {
         e na <span style={{color: P.primary}}>cotação caxiense do Xis.</span>
       </div>
 
-      <div
-        style={{
-          display: 'flex',
-          gap: 22,
-          alignItems: 'stretch',
-          marginTop: 34,
-        }}
-      >
+      <div style={{display: 'flex', gap: 22, alignItems: 'stretch', marginTop: 34}}>
         <div
           style={{
             flex: 1,
@@ -541,7 +578,7 @@ const NetAndXisScene: React.FC = () => {
         <MinWageBlocks
           count={episode.references.medianNetInMinWages}
           unitLabel={formatBRL(episode.references.minimumWageMar2026)}
-          startSec={40.2}
+          startSec={51.8}
         />
       </div>
 
@@ -565,7 +602,7 @@ const NetAndXisScene: React.FC = () => {
             src={`${MEDIA}/landmarks/xis-caxiense.jpg`}
             width={390}
             height={295}
-            startSec={46.4}
+            startSec={58.0}
             durationSec={9}
             zoomFrom={1.0}
             zoomTo={1.06}
@@ -616,12 +653,12 @@ const NetAndXisScene: React.FC = () => {
   );
 };
 
-const TenureJesusScene: React.FC = () => {
+const TopRankingScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(55.6 * fps);
-  const cutoffIn = spring({
-    frame: Math.max(0, local - Math.round(5.6 * fps)),
+  const local = frame - Math.round(67.2 * fps);
+  const mayorIn = spring({
+    frame: Math.max(0, local - Math.round(18.6 * fps)),
     fps,
     config: {damping: 14, stiffness: 80},
   });
@@ -631,294 +668,119 @@ const TenureJesusScene: React.FC = () => {
       style={{
         background: BRAND_COLORS.basalt,
         color: BRAND_COLORS.white,
-        padding: '150px 70px 265px',
+        padding: '148px 70px 265px',
         overflow: 'hidden',
       }}
     >
-      <Topography dark opacity={0.14} />
-      <Kicker dark>Tempo de casa · Jesus Terceiro Milênio</Kicker>
-      <div style={{fontSize: 55, fontWeight: 800, lineHeight: 1.04}}>
-        Quase <span style={{color: BRAND_COLORS.gold}}>1 em cada 10</span> já estava lá
+      <Topography dark opacity={0.13} />
+      <Kicker dark>Ranking · Quem mais ganha</Kicker>
+      <div style={{fontSize: 54, fontWeight: 800, lineHeight: 1.04}}>
+        Os <span style={{color: BRAND_COLORS.gold}}>5 cargos no topo</span>
         <br />
-        antes de 2004.
+        da folha municipal.
+      </div>
+      <div style={{fontSize: 22, fontWeight: 600, color: BRAND_COLORS.mutedDark, marginTop: 12}}>
+        Cargos com pelo menos 10 servidores · mediana bruta (mar/2026)
       </div>
 
-      <div style={{display: 'flex', gap: 28, marginTop: 42, alignItems: 'center'}}>
-        <div style={{flex: 1, display: 'flex', flexDirection: 'column', gap: 22}}>
-          <div
-            style={{
-              padding: '26px 28px',
-              borderRadius: 26,
-              background: 'rgba(255,253,248,0.06)',
-              border: '1px solid rgba(255,253,248,0.12)',
-            }}
-          >
-            <div style={{fontSize: 21, fontWeight: 700, color: BRAND_COLORS.mutedDark}}>
-              MEDIANA DE TEMPO DE CASA
-            </div>
-            <div style={{fontSize: 66, fontWeight: 800, color: BRAND_COLORS.white, marginTop: 6}}>
-              10,1 anos
-            </div>
-            <div style={{fontSize: 21, fontWeight: 600, color: BRAND_COLORS.cream, marginTop: 4}}>
-              na Prefeitura de Caxias
-            </div>
-          </div>
+      <div style={{display: 'flex', flexDirection: 'column', gap: 18, marginTop: 32}}>
+        {episode.topRoles.map((role, idx) => {
+          const p = spring({
+            frame: Math.max(0, local - Math.round((2.6 + idx * 2.5) * fps)),
+            fps,
+            config: {damping: 15, stiffness: 82},
+          });
+          const pct = Math.round((role.medianGross / 35000) * 100 * p);
+          const barColor = idx < 2 ? BRAND_COLORS.gold : P.primary;
 
-          <div
-            style={{
-              padding: '28px 28px',
-              borderRadius: 26,
-              background: 'rgba(217,154,50,0.14)',
-              border: `2px solid ${BRAND_COLORS.gold}`,
-              opacity: cutoffIn,
-              transform: `translateY(${(1 - cutoffIn) * 34}px)`,
-            }}
-          >
-            <div style={{fontSize: 21, fontWeight: 800, color: BRAND_COLORS.gold, letterSpacing: 1.5}}>
-              ANTES DE 06/02/2004
-            </div>
-            <div style={{fontSize: 70, fontWeight: 800, color: BRAND_COLORS.gold, lineHeight: 1, marginTop: 8}}>
-              {episode.tenure.beforeJesusCount}
-            </div>
-            <div style={{fontSize: 24, fontWeight: 700, color: BRAND_COLORS.white, marginTop: 8}}>
-              vínculos (9,5%)
-            </div>
-            <div style={{fontSize: 20, fontWeight: 600, color: BRAND_COLORS.cream, marginTop: 8, lineHeight: 1.3}}>
-              admitidos antes da inauguração do monumento
-            </div>
-          </div>
-
-          <div
-            style={{
-              padding: '22px 26px',
-              borderRadius: 24,
-              background: 'rgba(113,43,82,0.34)',
-              border: `1px solid ${P.primary}`,
-              opacity: cutoffIn,
-            }}
-          >
-            <div style={{fontSize: 22, fontWeight: 800, color: BRAND_COLORS.cream}}>
-              Registro ativo mais antigo: <span style={{color: BRAND_COLORS.gold}}>1975</span>
-            </div>
-            <div style={{fontSize: 20, fontWeight: 600, color: BRAND_COLORS.mutedDark, marginTop: 4}}>
-              50,8 anos de casa · 356 vínculos dos anos 70–90
-            </div>
-          </div>
-        </div>
-
-        <div style={{width: 450, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-          <EditorialCollage
-            src={`${MEDIA}/landmarks/jesus-terceiro-milenio.jpg`}
-            width={450}
-            height={615}
-            startSec={55.6}
-            durationSec={18}
-            zoomFrom={1.0}
-            zoomTo={1.07}
-          />
-          <div
-            style={{
-              fontSize: 20,
-              fontWeight: 700,
-              color: BRAND_COLORS.gold,
-              marginTop: 8,
-              textAlign: 'center',
-            }}
-          >
-            Jesus Terceiro Milênio · Inaugurado em 06/02/2004
-          </div>
-        </div>
-      </div>
-
-      {/* Linha do tempo 1975 -> 2004 -> 2026 */}
-      <div
-        style={{
-          marginTop: 38,
-          padding: '22px 28px',
-          borderRadius: 22,
-          background: 'rgba(255,253,248,0.05)',
-          border: '1px solid rgba(255,253,248,0.1)',
-        }}
-      >
-        <div
-          style={{
-            height: 12,
-            borderRadius: 6,
-            background: 'rgba(255,253,248,0.12)',
-            position: 'relative',
-            overflow: 'hidden',
-          }}
-        >
-          <div style={{width: '56%', height: '100%', background: P.primary}} />
-          <div
-            style={{
-              position: 'absolute',
-              left: '56%',
-              top: 0,
-              bottom: 0,
-              width: 8,
-              background: BRAND_COLORS.gold,
-            }}
-          />
-        </div>
-        <div
-          style={{
-            display: 'flex',
-            justifyContent: 'space-between',
-            marginTop: 14,
-            fontSize: 22,
-            fontWeight: 800,
-          }}
-        >
-          <span style={{color: BRAND_COLORS.mutedDark}}>1975 (mais antigo)</span>
-          <span style={{color: BRAND_COLORS.gold}}>2004 · Jesus 3º Milênio</span>
-          <span style={{color: BRAND_COLORS.cream}}>2026</span>
-        </div>
-      </div>
-    </AbsoluteFill>
-  );
-};
-
-const TenureWavesScene: React.FC = () => {
-  const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
-  const local = frame - Math.round(73.5 * fps);
-  const retireIn = spring({
-    frame: Math.max(0, local - Math.round(5.0 * fps)),
-    fps,
-    config: {damping: 14, stiffness: 80},
-  });
-
-  return (
-    <AbsoluteFill
-      style={{
-        background: BRAND_COLORS.cream,
-        color: BRAND_COLORS.basalt,
-        padding: '155px 72px 270px',
-      }}
-    >
-      <Topography strokeColor={P.primary} opacity={0.1} />
-      <Kicker lightAccent={P.primary}>Gerações na prefeitura</Kicker>
-      <div style={{fontSize: 54, fontWeight: 800, lineHeight: 1.05}}>
-        Muita gente nova — e
-        <br />
-        <span style={{color: P.primary}}>aposentadoria no radar.</span>
-      </div>
-
-      <div style={{display: 'flex', gap: 26, marginTop: 42}}>
-        <div
-          style={{
-            flex: 1,
-            background: BRAND_COLORS.white,
-            borderRadius: 28,
-            padding: '30px 28px',
-            boxShadow: '0 16px 38px rgba(40,91,77,0.1)',
-            borderTop: `8px solid ${P.secondary}`,
-          }}
-        >
-          <div style={{fontSize: 21, fontWeight: 800, color: P.secondary, letterSpacing: 1.5}}>
-            GENTE NOVA (&lt; 5 ANOS)
-          </div>
-          <div style={{fontSize: 72, fontWeight: 800, color: P.secondary, marginTop: 10}}>
-            29,8%
-          </div>
-          <div style={{fontSize: 25, fontWeight: 700, color: BRAND_COLORS.basalt, marginTop: 6}}>
-            2.158 vínculos
-          </div>
-          <div style={{fontSize: 20, fontWeight: 600, color: BRAND_COLORS.mutedLight, marginTop: 8}}>
-            1.187 entraram nos últimos 2 anos
-          </div>
-        </div>
-
-        <div
-          style={{
-            flex: 1,
-            background: BRAND_COLORS.white,
-            borderRadius: 28,
-            padding: '30px 28px',
-            boxShadow: '0 16px 38px rgba(113,43,82,0.11)',
-            borderTop: `8px solid ${P.primary}`,
-            opacity: retireIn,
-            transform: `translateY(${(1 - retireIn) * 36}px)`,
-          }}
-        >
-          <div style={{fontSize: 21, fontWeight: 800, color: P.primary, letterSpacing: 1.5}}>
-            PERTO DE APOSENTAR (20+ ANOS)
-          </div>
-          <div style={{fontSize: 72, fontWeight: 800, color: P.primary, marginTop: 10}}>
-            913
-          </div>
-          <div style={{fontSize: 25, fontWeight: 700, color: BRAND_COLORS.basalt, marginTop: 6}}>
-            12,6% da folha
-          </div>
-          <div style={{fontSize: 20, fontWeight: 700, color: BRAND_COLORS.red, marginTop: 8}}>
-            447 já passaram dos 25 anos
-          </div>
-        </div>
-      </div>
-
-      <div
-        style={{
-          marginTop: 40,
-          background: BRAND_COLORS.white,
-          borderRadius: 30,
-          padding: '32px 34px',
-          boxShadow: '0 18px 44px rgba(37,42,46,0.09)',
-          opacity: retireIn,
-        }}
-      >
-        <div style={{fontSize: 28, fontWeight: 800, color: BRAND_COLORS.basalt, marginBottom: 26}}>
-          Como o tempo de casa impacta a mediana bruta
-        </div>
-        <div style={{display: 'flex', flexDirection: 'column', gap: 22}}>
-          {episode.tenure.careerProgression.map((tier, idx) => {
-            const p = spring({
-              frame: Math.max(0, local - Math.round((6.0 + idx * 0.55) * fps)),
-              fps,
-              config: {damping: 15, stiffness: 80},
-            });
-            const pctWidth = Math.round((tier.medianGross / 13000) * 100 * p);
-            const barColor =
-              idx === 3 ? P.primary : idx === 2 ? BRAND_COLORS.gold : P.secondary;
-            return (
-              <div key={tier.label}>
-                <div
-                  style={{
-                    display: 'flex',
-                    justifyContent: 'space-between',
-                    marginBottom: 8,
-                    fontSize: 24,
-                    fontWeight: 800,
-                  }}
-                >
-                  <span>
-                    {tier.label}{' '}
-                    <span style={{fontWeight: 600, color: BRAND_COLORS.mutedLight}}>
-                      ({tier.pct.toLocaleString('pt-BR')}%)
-                    </span>
+          return (
+            <div
+              key={role.officialName}
+              style={{
+                background: 'rgba(255,253,248,0.06)',
+                border: idx === 0 ? `2px solid ${BRAND_COLORS.gold}` : '1px solid rgba(255,253,248,0.1)',
+                borderRadius: 24,
+                padding: '20px 26px',
+                opacity: p,
+                transform: `translateX(${(1 - p) * -36}px)`,
+              }}
+            >
+              <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
+                <div style={{display: 'flex', alignItems: 'baseline', gap: 14}}>
+                  <span style={{fontSize: 26, fontWeight: 800, color: BRAND_COLORS.gold}}>
+                    #{role.rank}
                   </span>
-                  <span style={{color: barColor}}>{formatBRL(tier.medianGross)}</span>
+                  <span style={{fontSize: 30, fontWeight: 800, color: BRAND_COLORS.white}}>
+                    {role.label}
+                  </span>
+                  <span style={{fontSize: 19, fontWeight: 600, color: BRAND_COLORS.mutedDark}}>
+                    ({role.count})
+                  </span>
                 </div>
-                <div
-                  style={{
-                    height: 18,
-                    borderRadius: 9,
-                    background: 'rgba(37,42,46,0.08)',
-                    overflow: 'hidden',
-                  }}
-                >
-                  <div
-                    style={{
-                      width: `${pctWidth}%`,
-                      height: '100%',
-                      borderRadius: 9,
-                      background: barColor,
-                    }}
-                  />
+                <div style={{textAlign: 'right'}}>
+                  <span style={{fontSize: 34, fontWeight: 800, color: idx < 2 ? BRAND_COLORS.gold : BRAND_COLORS.cream}}>
+                    {formatBRL(role.medianGross)}
+                  </span>
                 </div>
               </div>
-            );
-          })}
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  marginTop: 6,
+                  fontSize: 16,
+                  fontWeight: 600,
+                  color: BRAND_COLORS.mutedDark,
+                }}
+              >
+                <span>{role.officialName}</span>
+                <span>líq. mediano: {formatBRL(role.medianNet)}</span>
+              </div>
+              <div
+                style={{
+                  height: 10,
+                  borderRadius: 5,
+                  background: 'rgba(255,253,248,0.1)',
+                  marginTop: 12,
+                  overflow: 'hidden',
+                }}
+              >
+                <div
+                  style={{
+                    width: `${pct}%`,
+                    height: '100%',
+                    borderRadius: 5,
+                    background: barColor,
+                  }}
+                />
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      <div
+        style={{
+          marginTop: 26,
+          padding: '22px 26px',
+          borderRadius: 24,
+          background: 'rgba(180,74,60,0.18)',
+          border: `2px solid ${BRAND_COLORS.red}`,
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center',
+          opacity: mayorIn,
+          transform: `translateY(${(1 - mayorIn) * 28}px)`,
+        }}
+      >
+        <div>
+          <div style={{fontSize: 19, fontWeight: 800, color: BRAND_COLORS.gold, letterSpacing: 1.5}}>
+            REFERÊNCIA POLÍTICA
+          </div>
+          <div style={{fontSize: 25, fontWeight: 700, color: BRAND_COLORS.white, marginTop: 4}}>
+            Prefeito: {formatBRL(episode.politicalReference.mayorGross)} · Secretários: {formatBRL(episode.politicalReference.secretariesMedianGross)}
+          </div>
         </div>
       </div>
     </AbsoluteFill>
@@ -928,7 +790,7 @@ const TenureWavesScene: React.FC = () => {
 const ProfessionScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(90.1 * fps);
+  const local = frame - Math.round(92.1 * fps);
 
   return (
     <AbsoluteFill
@@ -939,11 +801,11 @@ const ProfessionScene: React.FC = () => {
       }}
     >
       <Topography strokeColor={P.primary} opacity={0.08} />
-      <Kicker lightAccent={P.primary}>Pavilhões da Festa da Uva · Cargos</Kicker>
+      <Kicker lightAccent={P.primary}>Pavilhões da Festa da Uva · Mais numerosos</Kicker>
       <div style={{fontSize: 54, fontWeight: 800, lineHeight: 1.04}}>
-        A cidade funciona
+        Já nos cargos que mais
         <br />
-        com realidades diferentes.
+        movimentam a cidade…
       </div>
 
       <div style={{marginTop: 18, display: 'flex', justifyContent: 'center'}}>
@@ -951,7 +813,7 @@ const ProfessionScene: React.FC = () => {
           src={`${MEDIA}/landmarks/pavilhoes-festa-da-uva.jpg`}
           width={948}
           height={415}
-          startSec={90.1}
+          startSec={92.1}
           durationSec={12.5}
           zoomFrom={1.0}
           zoomTo={1.06}
@@ -1043,15 +905,362 @@ const ProfessionScene: React.FC = () => {
   );
 };
 
+const TenureJesusScene: React.FC = () => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const local = frame - Math.round(104.7 * fps);
+  const cutoffIn = spring({
+    frame: Math.max(0, local - Math.round(1.4 * fps)),
+    fps,
+    config: {damping: 14, stiffness: 80},
+  });
+
+  return (
+    <AbsoluteFill
+      style={{
+        background: BRAND_COLORS.basalt,
+        color: BRAND_COLORS.white,
+        padding: '150px 70px 265px',
+        overflow: 'hidden',
+      }}
+    >
+      <Topography dark opacity={0.14} />
+      <Kicker dark>Tempo de casa · Jesus Terceiro Milênio</Kicker>
+      <div style={{fontSize: 55, fontWeight: 800, lineHeight: 1.04}}>
+        Quase <span style={{color: BRAND_COLORS.gold}}>1 em cada 10</span> já estava lá
+        <br />
+        antes de 2004.
+      </div>
+
+      <div style={{display: 'flex', gap: 28, marginTop: 42, alignItems: 'center'}}>
+        <div style={{flex: 1, display: 'flex', flexDirection: 'column', gap: 22}}>
+          <div
+            style={{
+              padding: '26px 28px',
+              borderRadius: 26,
+              background: 'rgba(255,253,248,0.06)',
+              border: '1px solid rgba(255,253,248,0.12)',
+            }}
+          >
+            <div style={{fontSize: 21, fontWeight: 700, color: BRAND_COLORS.mutedDark}}>
+              MEDIANA DE TEMPO DE CASA
+            </div>
+            <div style={{fontSize: 66, fontWeight: 800, color: BRAND_COLORS.white, marginTop: 6}}>
+              10,1 anos
+            </div>
+            <div style={{fontSize: 21, fontWeight: 600, color: BRAND_COLORS.cream, marginTop: 4}}>
+              na Prefeitura de Caxias
+            </div>
+          </div>
+
+          <div
+            style={{
+              padding: '28px 28px',
+              borderRadius: 26,
+              background: 'rgba(217,154,50,0.14)',
+              border: `2px solid ${BRAND_COLORS.gold}`,
+              opacity: cutoffIn,
+              transform: `translateY(${(1 - cutoffIn) * 34}px)`,
+            }}
+          >
+            <div style={{fontSize: 21, fontWeight: 800, color: BRAND_COLORS.gold, letterSpacing: 1.5}}>
+              ANTES DE 06/02/2004
+            </div>
+            <div style={{fontSize: 70, fontWeight: 800, color: BRAND_COLORS.gold, lineHeight: 1, marginTop: 8}}>
+              {episode.tenure.beforeJesusCount}
+            </div>
+            <div style={{fontSize: 24, fontWeight: 700, color: BRAND_COLORS.white, marginTop: 8}}>
+              servidores (9,5%)
+            </div>
+            <div style={{fontSize: 20, fontWeight: 600, color: BRAND_COLORS.cream, marginTop: 8, lineHeight: 1.3}}>
+              admitidos antes da inauguração do monumento
+            </div>
+          </div>
+
+          <div
+            style={{
+              padding: '22px 26px',
+              borderRadius: 24,
+              background: 'rgba(113,43,82,0.34)',
+              border: `1px solid ${P.primary}`,
+              opacity: cutoffIn,
+            }}
+          >
+            <div style={{fontSize: 22, fontWeight: 800, color: BRAND_COLORS.cream}}>
+              Registro ativo mais antigo: <span style={{color: BRAND_COLORS.gold}}>1975</span>
+            </div>
+            <div style={{fontSize: 20, fontWeight: 600, color: BRAND_COLORS.mutedDark, marginTop: 4}}>
+              50,8 anos de casa · antes do Parque do Sol (1976)
+            </div>
+          </div>
+        </div>
+
+        <div style={{width: 450, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+          <EditorialCollage
+            src={`${MEDIA}/landmarks/jesus-terceiro-milenio.jpg`}
+            width={450}
+            height={615}
+            startSec={104.7}
+            durationSec={14}
+            zoomFrom={1.0}
+            zoomTo={1.07}
+          />
+          <div
+            style={{
+              fontSize: 20,
+              fontWeight: 700,
+              color: BRAND_COLORS.gold,
+              marginTop: 8,
+              textAlign: 'center',
+            }}
+          >
+            Jesus Terceiro Milênio · Inaugurado em 06/02/2004
+          </div>
+        </div>
+      </div>
+
+      <div
+        style={{
+          marginTop: 38,
+          padding: '22px 28px',
+          borderRadius: 22,
+          background: 'rgba(255,253,248,0.05)',
+          border: '1px solid rgba(255,253,248,0.1)',
+        }}
+      >
+        <div
+          style={{
+            height: 12,
+            borderRadius: 6,
+            background: 'rgba(255,253,248,0.12)',
+            position: 'relative',
+            overflow: 'hidden',
+          }}
+        >
+          <div style={{width: '56%', height: '100%', background: P.primary}} />
+          <div
+            style={{
+              position: 'absolute',
+              left: '56%',
+              top: 0,
+              bottom: 0,
+              width: 8,
+              background: BRAND_COLORS.gold,
+            }}
+          />
+        </div>
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            marginTop: 14,
+            fontSize: 22,
+            fontWeight: 800,
+          }}
+        >
+          <span style={{color: BRAND_COLORS.mutedDark}}>1975 (mais antigo)</span>
+          <span style={{color: BRAND_COLORS.gold}}>2004 · Jesus 3º Milênio</span>
+          <span style={{color: BRAND_COLORS.cream}}>2026</span>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const ParqueDoSolScene: React.FC = () => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const local = frame - Math.round(118.5 * fps);
+
+  const baseIn = spring({
+    frame: Math.max(0, local - Math.round(7.4 * fps)),
+    fps,
+    config: {damping: 14, stiffness: 80},
+  });
+  const midIn = spring({
+    frame: Math.max(0, local - Math.round(11.0 * fps)),
+    fps,
+    config: {damping: 14, stiffness: 80},
+  });
+  const topIn = spring({
+    frame: Math.max(0, local - Math.round(14.0 * fps)),
+    fps,
+    config: {damping: 14, stiffness: 80},
+  });
+
+  return (
+    <AbsoluteFill
+      style={{
+        background: BRAND_COLORS.cream,
+        color: BRAND_COLORS.basalt,
+        padding: '148px 62px 265px',
+      }}
+    >
+      <Topography strokeColor={P.primary} opacity={0.09} />
+      <Kicker lightAccent={P.primary}>Edifício Parque do Sol · 36 andares</Kicker>
+      <div style={{fontSize: 52, fontWeight: 800, lineHeight: 1.04}}>
+        A carreira distribuída
+        <br />
+        <span style={{color: P.primary}}>andar por andar até a aposentadoria.</span>
+      </div>
+
+      <div
+        style={{
+          display: 'flex',
+          gap: 24,
+          marginTop: 32,
+          alignItems: 'center',
+          height: 920,
+        }}
+      >
+        {/* Colagem do Edifício Parque do Sol à esquerda */}
+        <div
+          style={{
+            width: 470,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+          }}
+        >
+          <EditorialCollage
+            src={`${MEDIA}/landmarks/parque-do-sol.jpg`}
+            width={470}
+            height={780}
+            startSec={118.5}
+            durationSec={24}
+            zoomFrom={1.0}
+            zoomTo={1.05}
+            feather="radial"
+            blendMultiply
+          />
+          <div
+            style={{
+              fontSize: 19,
+              fontWeight: 700,
+              color: BRAND_COLORS.mutedLight,
+              marginTop: 8,
+              textAlign: 'center',
+            }}
+          >
+            Edifício Parque do Sol · 36 andares (1976)
+          </div>
+        </div>
+
+        {/* 3 faixas alinhadas verticalmente com Topo (Vinho), Meio (Dourado) e Base (Verde) */}
+        <div
+          style={{
+            flex: 1,
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            height: 760,
+            gap: 22,
+          }}
+        >
+          {/* COBERTURA — 20+ anos / Aposentadoria */}
+          <div
+            style={{
+              background: BRAND_COLORS.white,
+              borderRadius: 26,
+              padding: '24px 26px',
+              borderLeft: `10px solid ${P.primary}`,
+              boxShadow: '0 16px 36px rgba(113,43,82,0.14)',
+              opacity: topIn,
+              transform: `translateX(${(1 - topIn) * 40}px)`,
+            }}
+          >
+            <div style={{fontSize: 18, fontWeight: 800, color: P.primary, letterSpacing: 1.5}}>
+              COBERTURA · 20º AO 36º ANDAR
+            </div>
+            <div style={{fontSize: 48, fontWeight: 800, color: P.primary, marginTop: 4, lineHeight: 1}}>
+              913 <span style={{fontSize: 26}}>(12,6%)</span>
+            </div>
+            <div style={{fontSize: 21, fontWeight: 800, color: BRAND_COLORS.basalt, marginTop: 8}}>
+              Perto de se aposentar (20+ anos)
+            </div>
+            <div style={{fontSize: 18, fontWeight: 700, color: BRAND_COLORS.red, marginTop: 4}}>
+              447 já no topo com 25+ anos (159 com 30+)
+            </div>
+          </div>
+
+          {/* MEIO DO PRÉDIO — 5 a 20 anos */}
+          <div
+            style={{
+              background: BRAND_COLORS.white,
+              borderRadius: 26,
+              padding: '24px 26px',
+              borderLeft: `10px solid ${BRAND_COLORS.gold}`,
+              boxShadow: '0 16px 36px rgba(217,154,50,0.14)',
+              opacity: midIn,
+              transform: `translateX(${(1 - midIn) * 40}px)`,
+            }}
+          >
+            <div style={{fontSize: 18, fontWeight: 800, color: '#A66D1D', letterSpacing: 1.5}}>
+              MEIO · 6º AO 20º ANDAR
+            </div>
+            <div style={{fontSize: 48, fontWeight: 800, color: '#A66D1D', marginTop: 4, lineHeight: 1}}>
+              57,6%
+            </div>
+            <div style={{fontSize: 21, fontWeight: 800, color: BRAND_COLORS.basalt, marginTop: 8}}>
+              A força principal (5 a 20 anos)
+            </div>
+            <div style={{fontSize: 18, fontWeight: 600, color: BRAND_COLORS.mutedLight, marginTop: 4}}>
+              4.167 registros sustentando a rotina
+            </div>
+          </div>
+
+          {/* BASE — < 5 anos / Recém-chegados */}
+          <div
+            style={{
+              background: BRAND_COLORS.white,
+              borderRadius: 26,
+              padding: '24px 26px',
+              borderLeft: `10px solid ${P.secondary}`,
+              boxShadow: '0 16px 36px rgba(40,91,77,0.14)',
+              opacity: baseIn,
+              transform: `translateX(${(1 - baseIn) * 40}px)`,
+            }}
+          >
+            <div style={{fontSize: 18, fontWeight: 800, color: P.secondary, letterSpacing: 1.5}}>
+              BASE · 1º AO 5º ANDAR
+            </div>
+            <div style={{fontSize: 48, fontWeight: 800, color: P.secondary, marginTop: 4, lineHeight: 1}}>
+              29,8%
+            </div>
+            <div style={{fontSize: 21, fontWeight: 800, color: BRAND_COLORS.basalt, marginTop: 8}}>
+              Gente nova (&lt; 5 anos)
+            </div>
+            <div style={{fontSize: 18, fontWeight: 600, color: BRAND_COLORS.mutedLight, marginTop: 4}}>
+              2.158 recém-chegados (1.187 nos últimos 2 anos)
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        style={{
+          fontSize: 21,
+          fontWeight: 700,
+          color: BRAND_COLORS.mutedLight,
+          textAlign: 'center',
+          marginTop: 8,
+        }}
+      >
+        Analogia visual: 1 andar ≈ 1 ano de casa até a cobertura
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const CaveatScene: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const local = frame - Math.round(102.0 * fps);
+  const local = frame - Math.round(142.7 * fps);
   const items = [
     ['benefícios e adicionais', P.secondary],
     ['férias e outras verbas', BRAND_COLORS.gold],
     ['não é salário-base', P.primary],
-    ['não mostra idade / INSS prévio', BRAND_COLORS.red],
+    ['não soma idade / INSS prévio', BRAND_COLORS.red],
   ] as const;
 
   return (
@@ -1115,7 +1324,7 @@ const CaveatScene: React.FC = () => {
             src={`${MEDIA}/landmarks/monumento-imigrante.jpg`}
             width={420}
             height={560}
-            startSec={102.0}
+            startSec={142.7}
             durationSec={9}
             zoomFrom={1.0}
             zoomTo={1.06}
@@ -1140,10 +1349,11 @@ export const Episode01Caxias: React.FC = () => {
 
   // Contraste adaptativo do rodapé (escuro nas cenas claras, claro nas cenas escuras)
   const isDarkFooter =
-    time < 14.65 ||
-    (time >= 29.75 && time < 37.55) ||
-    (time >= 55.55 && time < 73.45) ||
-    time >= 102.0;
+    time < 21.05 ||
+    (time >= 42.6 && time < 49.25) ||
+    (time >= 67.1 && time < 92.05) ||
+    (time >= 104.6 && time < 118.45) ||
+    time >= 142.7;
 
   return (
     <AbsoluteFill
@@ -1153,46 +1363,49 @@ export const Episode01Caxias: React.FC = () => {
       }}
     >
       <Audio src={staticFile(`${MEDIA}/narration.mp3`)} volume={1} />
-      <Scene start={0} end={4.5}>
+      <Scene start={0} end={4.65}>
         <OpeningScene />
       </Scene>
-      <Scene start={4.22} end={14.8}>
+      <Scene start={4.35} end={21.2}>
         <StadiumScaleScene />
       </Scene>
-      <Scene start={14.5} end={29.9}>
+      <Scene start={20.9} end={42.75}>
         <MeanMedianScene />
       </Scene>
-      <Scene start={29.6} end={37.7}>
+      <Scene start={42.45} end={49.4}>
         <StadiumDistributionScene />
       </Scene>
-      <Scene start={37.4} end={55.7}>
+      <Scene start={49.1} end={67.25}>
         <NetAndXisScene />
       </Scene>
-      <Scene start={55.4} end={73.6}>
-        <TenureJesusScene />
+      <Scene start={66.95} end={92.2}>
+        <TopRankingScene />
       </Scene>
-      <Scene start={73.3} end={90.3}>
-        <TenureWavesScene />
-      </Scene>
-      <Scene start={90.0} end={102.15}>
+      <Scene start={91.9} end={104.75}>
         <ProfessionScene />
       </Scene>
-      <Scene start={101.85} end={110.7}>
+      <Scene start={104.45} end={118.6}>
+        <TenureJesusScene />
+      </Scene>
+      <Scene start={118.3} end={142.85}>
+        <ParqueDoSolScene />
+      </Scene>
+      <Scene start={142.55} end={151.35}>
         <CaveatScene />
       </Scene>
-      <Scene start={110.4} end={durationInFrames / fps}>
+      <Scene start={151.05} end={durationInFrames / fps}>
         <BrandOutro
           seriesLabel={`Série ${episode.series}`}
           ctaQuestion={episode.ctaQuestion}
           primaryColor={P.primary}
-          startSec={110.4}
+          startSec={151.05}
         >
           <div style={{position: 'absolute', left: 26, bottom: 290, opacity: 0.68}}>
             <EditorialCollage
               src={`${MEDIA}/landmarks/praca-dante.jpg`}
               width={490}
               height={370}
-              startSec={110.4}
+              startSec={151.05}
               durationSec={5}
             />
           </div>
@@ -1201,7 +1414,7 @@ export const Episode01Caxias: React.FC = () => {
               src={`${MEDIA}/landmarks/monumento-imigrante.jpg`}
               width={320}
               height={425}
-              startSec={110.4}
+              startSec={151.05}
               durationSec={5}
             />
           </div>
