@@ -250,6 +250,67 @@ const SoundwaveBadge: React.FC<{localFrame: number}> = ({localFrame}) => {
   );
 };
 
+const BrandWordmark: React.FC<{fontSize?: number}> = ({fontSize = 114}) => (
+  <div
+    style={{
+      fontSize,
+      fontWeight: 800,
+      lineHeight: 0.96,
+      letterSpacing: -3.2,
+      marginTop: 8,
+    }}
+  >
+    Data<span style={{color: BRAND_COLORS.gold}}>Talks</span>
+    <span style={{color: BRAND_COLORS.cream, fontWeight: 700}}>.ia</span>
+  </div>
+);
+
+const ActionIconsRow: React.FC = () => {
+  const iconBoxStyle: React.CSSProperties = {
+    width: 102,
+    height: 102,
+    borderRadius: '50%',
+    background: 'rgba(255,253,248,0.09)',
+    border: `2px solid ${BRAND_COLORS.gold}88`,
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    boxShadow: '0 14px 32px rgba(0,0,0,0.22)',
+  };
+
+  return (
+    <div
+      style={{
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        gap: 44,
+        marginTop: 48,
+      }}
+    >
+      {/* Curtir */}
+      <div style={iconBoxStyle}>
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke={BRAND_COLORS.gold} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+        </svg>
+      </div>
+      {/* Salvar */}
+      <div style={iconBoxStyle}>
+        <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke={BRAND_COLORS.cream} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+        </svg>
+      </div>
+      {/* Compartilhar */}
+      <div style={iconBoxStyle}>
+        <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke={BRAND_COLORS.gold} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="m22 2-7 20-4-9-9-4Z" />
+          <path d="M22 2 11 13" />
+        </svg>
+      </div>
+    </div>
+  );
+};
+
 export const BrandIntro: React.FC<{
   prompt?: string;
   primaryColor?: string;
@@ -279,7 +340,7 @@ export const BrandIntro: React.FC<{
         flexDirection: 'column',
         alignItems: 'center',
         justifyContent: 'center',
-        padding: '120px 72px 260px',
+        padding: '120px 64px 260px',
         textAlign: 'center',
       }}
     >
@@ -292,23 +353,13 @@ export const BrandIntro: React.FC<{
         }}
       >
         <SoundwaveBadge localFrame={local} />
-        <div
-          style={{
-            fontSize: 138,
-            fontWeight: 800,
-            lineHeight: 0.95,
-            letterSpacing: -4.2,
-            marginTop: 8,
-          }}
-        >
-          Da<span style={{color: BRAND_COLORS.gold}}>ta</span>lks
-        </div>
+        <BrandWordmark fontSize={114} />
         <div
           style={{
             fontSize: 34,
             fontWeight: 600,
             color: BRAND_COLORS.cream,
-            marginTop: 20,
+            marginTop: 22,
           }}
         >
           {BRAND_IDENTITY.tagline}
@@ -350,16 +401,12 @@ export const BrandIntro: React.FC<{
 };
 
 export const BrandOutro: React.FC<{
-  ctaTitle?: string;
   ctaSubtitle?: string;
-  sourceUrl?: string;
   primaryColor?: string;
   startSec: number;
   children?: React.ReactNode;
 }> = ({
-  ctaTitle = 'Curte, salva e compartilha',
   ctaSubtitle = 'Dados de forma lúdica sobre o que vivemos.',
-  sourceUrl,
   primaryColor = '#712B52',
   startSec,
   children,
@@ -384,7 +431,7 @@ export const BrandOutro: React.FC<{
         flexDirection: 'column',
         alignItems: 'center',
         justifyContent: 'center',
-        padding: '120px 76px 260px',
+        padding: '120px 68px 180px',
         textAlign: 'center',
       }}
     >
@@ -397,17 +444,7 @@ export const BrandOutro: React.FC<{
         }}
       >
         <SoundwaveBadge localFrame={local} />
-        <div
-          style={{
-            fontSize: 142,
-            fontWeight: 800,
-            lineHeight: 0.95,
-            letterSpacing: -4.2,
-            marginTop: 8,
-          }}
-        >
-          Da<span style={{color: BRAND_COLORS.gold}}>ta</span>lks
-        </div>
+        <BrandWordmark fontSize={118} />
         <div
           style={{
             fontSize: 38,
@@ -425,35 +462,32 @@ export const BrandOutro: React.FC<{
           width: '100%',
           marginTop: 72,
           borderTop: `3px solid ${BRAND_COLORS.gold}`,
-          paddingTop: 42,
+          paddingTop: 44,
           opacity: ctaIn,
           transform: `translateY(${(1 - ctaIn) * 28}px)`,
           zIndex: 10,
         }}
       >
-        <div style={{fontSize: 52, fontWeight: 800, color: BRAND_COLORS.white, lineHeight: 1.1}}>
-          {ctaTitle}
-        </div>
         <div
           style={{
-            fontSize: 33,
-            fontWeight: 500,
+            fontSize: 36,
+            fontWeight: 600,
             color: BRAND_COLORS.cream,
-            marginTop: 20,
             lineHeight: 1.32,
           }}
         >
           {ctaSubtitle}
         </div>
+        <ActionIconsRow />
         <div
           style={{
             display: 'inline-block',
-            marginTop: 46,
-            padding: '18px 42px',
+            marginTop: 56,
+            padding: '18px 46px',
             borderRadius: 999,
             background: 'rgba(217,154,50,0.18)',
             border: `2px solid ${BRAND_COLORS.gold}`,
-            fontSize: 40,
+            fontSize: 42,
             fontWeight: 800,
             color: BRAND_COLORS.gold,
             letterSpacing: 0.5,
@@ -461,23 +495,6 @@ export const BrandOutro: React.FC<{
         >
           {BRAND_IDENTITY.handle}
         </div>
-        {sourceUrl ? (
-          <div
-            style={{
-              marginTop: 34,
-              padding: '16px 22px',
-              borderRadius: 18,
-              background: 'rgba(255,253,248,0.08)',
-              border: '1px solid rgba(255,253,248,0.16)',
-              fontSize: 24,
-              fontWeight: 600,
-              color: BRAND_COLORS.cream,
-            }}
-          >
-            Fonte deste vídeo:{' '}
-            <span style={{color: BRAND_COLORS.gold, fontWeight: 700}}>{sourceUrl}</span>
-          </div>
-        ) : null}
       </div>
 
       {children}

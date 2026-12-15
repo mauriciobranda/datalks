@@ -3,8 +3,8 @@
   "episodeLabel": "mar/2026 · Caxias do Sul-RS",
   "title": "Mapa de cargos e remunerações da Prefeitura de Caxias do Sul-RS",
   "question": "Você conhece os cargos e remunerações da sua cidade? Hoje vamos começar por Caxias do Sul-RS.",
-  "durationSeconds": 91.49,
-  "durationInFrames": 2745,
+  "durationSeconds": 90.0,
+  "durationInFrames": 2700,
   "source": {
     "display": "remuneracoes.caxias.rs.gov.br · mar/2026",
     "period": "mar/2026",
@@ -147,7 +147,7 @@
     {
       "start": 0.14,
       "end": 3.37,
-      "text": "Datalks · Bora traduzir mais dados?"
+      "text": "DataTalks.ia · Bora traduzir mais dados?"
     },
     {
       "start": 3.47,
@@ -196,13 +196,8 @@
     },
     {
       "start": 75.96,
-      "end": 83.04,
-      "text": "Folha do mês ≠ salário-base · Qual cidade ou tema traduzir no próximo?"
-    },
-    {
-      "start": 83.74,
-      "end": 90.69,
-      "text": "Curte, salva e compartilha · @datalks.ia"
+      "end": 80.03,
+      "text": "Folha do mês ≠ salário-base (inclui benefícios e férias)."
     }
   ]
 }

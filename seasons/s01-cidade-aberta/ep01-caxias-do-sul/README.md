@@ -1,11 +1,11 @@
 # S01 · EP01 — Mapa de cargos e remunerações da Prefeitura de Caxias do Sul-RS
 
-- **Canal:** Datalks (`@datalks.ia`)
+- **Canal:** DataTalks.ia (`@datatalks.ia`)
 - **Temporada:** Temporada 01 — Cidade Aberta (`s01-cidade-aberta`)
 - **Cidade:** Caxias do Sul (RS)
 - **Período analisado:** Março de 2026 (`~6.661` servidores / `7.238` contratos em `155` cargos)
-- **Duração final:** `91,49s` (`1:31` · `2745 frames` a `30 fps`, `1080 × 1920`, fonte **Poppins**)
-- **Estrutura:** 5 blocos padrão Datalks (**Intro Fixa** → **Chamada Dinâmica** → **Corpo** → **Fechamento do Tema** → **Assinatura Fixa**)
+- **Duração final:** `90,0s` (`1:30` · `2700 frames` a `30 fps`, `1080 × 1920`, fonte **Poppins**)
+- **Estrutura:** 5 blocos padrão DataTalks.ia (**Intro Fixa** → **Chamada Dinâmica** → **Corpo** → **Fechamento do Tema** → **Assinatura Fixa**)
 - **Composição Remotion:** `Episode01Caxias` (`video/src/compositions/s01/Episode01Caxias.tsx`)
 
 ---

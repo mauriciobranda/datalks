@@ -1,6 +1,6 @@
 # Prompt Antigravity — S01 · EP01 (Caxias do Sul)
 
-Use este prompt para auditar, evoluir ou regenerar o **EP01 da Temporada 01 (Cidade Aberta)** no projeto **Datalks**.
+Use este prompt para auditar, evoluir ou regenerar o **EP01 da Temporada 01 (Cidade Aberta)** no projeto **DataTalks.ia**.
 
 ## Contexto
 

@@ -1,12 +1,12 @@
-# Datalks
+# DataTalks.ia
 
 > **Os números falam. A gente traduz.**
 
-## O que é o Datalks
+## O que é o DataTalks.ia
 
-**Datalks** é um projeto criativo de storytelling visual com dados. A proposta é pegar informações valiosas que hoje ficam escondidas em portais difíceis, planilhas frias, relatórios longos ou bases subaproveitadas — e traduzi-las em histórias visuais curtas, claras e memoráveis.
+**DataTalks.ia** é um projeto criativo de storytelling visual com dados. A proposta é pegar informações valiosas que hoje ficam escondidas em portais difíceis, planilhas frias, relatórios longos ou bases subaproveitadas — e traduzi-las em histórias visuais curtas, claras e memoráveis.
 
-O projeto **não é apenas sobre dados públicos ou transparência**. Dados públicos estreiam a **Temporada 01 (Cidade Aberta)**, mas o Datalks nasce multi-tema para cobrir economia do dia a dia, cotidiano em escala, cultura, esporte, trabalho, clima e ciência — sempre usando **IA e LLMs como copilotos de tradução criativa** (*“Código calcula. LLM traduz. Humano edita.”*).
+O projeto **não é apenas sobre dados públicos ou transparência**. Dados públicos estreiam a **Temporada 01 (Cidade Aberta)**, mas o DataTalks.ia nasce multi-tema para cobrir economia do dia a dia, cotidiano em escala, cultura, esporte, trabalho, clima e ciência — sempre usando **IA e LLMs como copilotos de tradução criativa** (*“Código calcula. LLM traduz. Humano edita.”*).
 
 ---
 
@@ -35,7 +35,7 @@ datalks/
 └── video/                                     # Engine Remotion + React + TypeScript
     ├── public/episodes/s01-ep01/              # Colagens editoriais (landmarks/) e narration.mp3
     └── src/
-        ├── theme/tokens.ts                    # Paleta-base Datalks + paletas por temporada/cidade
+        ├── theme/tokens.ts                    # Paleta-base DataTalks.ia + paletas por temporada/cidade
         ├── components/                        # BrandChrome reutilizável + visuais
         └── compositions/s01/                  # Composições organizadas por temporada
 ```
@@ -61,7 +61,7 @@ datalks/
 - **Dados validados:** [data.json](seasons/s01-cidade-aberta/ep01-caxias-do-sul/data.json)
 - **Visual e renderização:** [video/README.md](video/README.md)
 
-Usa o formato padrão de **5 blocos do Datalks (`@datalks.ia`)** em **`~1:30`** (`Intro Fixa` → `Chamada Dinâmica` → `Corpo` → `Fechamento do Tema` → `Assinatura Fixa`) com colagens editoriais estilo *Vox* de Caxias do Sul (**Prefeitura de Caxias do Sul**, **Estádio Alfredo Jaconi**, **servidores de costas sem rostos** e **Edifício Parque do Sol**) para traduzir:
+Usa o formato padrão de **5 blocos do DataTalks.ia (`@datatalks.ia`)** em **`~1:30`** (`Intro Fixa` → `Chamada Dinâmica` → `Corpo` → `Fechamento do Tema` → `Assinatura Fixa`) com colagens editoriais estilo *Vox* de Caxias do Sul (**Prefeitura de Caxias do Sul**, **Estádio Alfredo Jaconi**, **servidores de costas sem rostos** e **Edifício Parque do Sol**) para traduzir:
 - **~6.661 servidores (`7.238` contratos em `155` cargos)** → mais de **1/3** da capacidade oficial do **Estádio Alfredo Jaconi** (`19.924` lugares — CBF);
 - **Média (`R$ 9.537`) vs. Mediana bruta (`R$ 7.747`)** (explicada visualmente como o meio da fila) e **64%** entre `R$ 5 mil` e `R$ 10 mil` brutos;
 - **Mediana líquida (`R$ 5.184`)** → **≈ 3,2 salários mínimos** de mar/2026 (`R$ 1.621`);

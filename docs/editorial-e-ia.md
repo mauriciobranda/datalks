@@ -1,8 +1,8 @@
-# Guia Editorial e de Uso de IA/LLMs — Datalks
+# Guia Editorial e de Uso de IA/LLMs — DataTalks.ia
 
 > **Regra de ouro:** *Código calcula. LLM traduz. Humano edita.*
 
-O objetivo do Datalks é libertar histórias interessantes que hoje moram em bases frias, portais confusos, planilhas gigantes ou relatórios que quase ninguém lê. Este guia documenta como usar IA e LLMs para aumentar a criatividade e a clareza **sem abrir mão de precisão**.
+O objetivo do DataTalks.ia é libertar histórias interessantes que hoje moram em bases frias, portais confusos, planilhas gigantes ou relatórios que quase ninguém lê. Este guia documenta como usar IA e LLMs para aumentar a criatividade e a clareza **sem abrir mão de precisão**.
 
 ---
 
@@ -30,7 +30,7 @@ Em vez de começar por “o que tem nessa tabela?”, comece por uma **pergunta 
 - **Nunca** cole um número no roteiro se ele não veio do JSON validado.
 
 ### Etapa 3 — A “tradução” criativa (Analogias de mundo real)
-É aqui que o Datalks se diferencia de um gráfico comum. Use o LLM para gerar pelo menos **5 analogias físicas ou cotidianas** para o número central e escolha a que tiver:
+É aqui que o DataTalks.ia se diferencia de um gráfico comum. Use o LLM para gerar pelo menos **5 analogias físicas ou cotidianas** para o número central e escolha a que tiver:
 1. **Referência imediata:** todo mundo sabe o tamanho de um campo de futebol, de uma moeda de R$ 1, de um ônibus, de um prédio conhecido ou de um estádio;
 2. **Fórmula auditável:** uma conta de 1 linha que qualquer pessoa consiga conferir na calculadora;
 3. **Respeito à proporção:** nunca distorcer visualmente áreas, alturas ou eixos para dramatizar.
@@ -48,7 +48,7 @@ Peça ao LLM para redigir o roteiro seguindo estas restrições:
 - **Uma ideia por frase**, vocabulário falado e natural em `pt-BR`;
 - **Pelo menos uma virada estatística ou contextual** (“parece X, mas quando olhamos mais de perto, é Y”);
 - **Ressalva honesta antes do fim** (o que o dado *não* diz);
-- **Fechamento padrão:** `Datalks.` + pergunta curta que convida a pessoa a comentar ou sugerir o próximo tema.
+- **Fechamento padrão:** `DataTalks.ia.` + pergunta curta que convida a pessoa a comentar ou sugerir o próximo tema.
 
 ### Etapa 5 — Direção visual e código (Remotion + SVG)
 - Use o LLM para transformar o roteiro + `episodeXX.json` em cenas React/Remotion limpas, reutilizando `BrandChrome.tsx` (`Topography`, `SourceFooter`, `Caption`, `Kicker`, `BrandOutro`).
@@ -65,4 +65,4 @@ Peça ao LLM para redigir o roteiro seguindo estas restrições:
 - [ ] Há pelo menos uma analogia visual com fórmula verificável e aviso de aproximação?
 - [ ] A ressalva/limitação metodológica está dita de forma clara?
 - [ ] Nenhum dado pessoal ou imagem sem licença aparece no vídeo?
-- [ ] O encerramento traz **Datalks** + convite para o próximo episódio?
+- [ ] O encerramento traz **DataTalks.ia** + convite para o próximo episódio?

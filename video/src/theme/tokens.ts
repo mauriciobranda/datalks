@@ -43,8 +43,8 @@ export const SERIES_PALETTES = {
 } as const satisfies Record<string, SeriesPalette>;
 
 export const BRAND_IDENTITY = {
-  name: 'Datalks',
-  handle: '@datalks.ia',
+  name: 'DataTalks.ia',
+  handle: '@datatalks.ia',
   tagline: 'Os números falam. A gente traduz.',
   fontFamily: 'Poppins, Arial, sans-serif',
 } as const;

@@ -875,18 +875,13 @@ const ContentClosingScene: React.FC = () => {
   const {fps} = useVideoConfig();
   const local = frame - Math.round(75.96 * fps);
   const noteIn = spring({frame: Math.max(0, local), fps, config: {damping: 14, stiffness: 86}});
-  const qIn = spring({
-    frame: Math.max(0, local - Math.round(2.8 * fps)),
-    fps,
-    config: {damping: 14, stiffness: 86},
-  });
 
   return (
     <AbsoluteFill
       style={{
         background: BRAND_COLORS.basalt,
         color: BRAND_COLORS.white,
-        padding: '150px 68px 265px',
+        padding: '160px 68px 265px',
         overflow: 'hidden',
       }}
     >
@@ -895,44 +890,30 @@ const ContentClosingScene: React.FC = () => {
 
       <div
         style={{
-          padding: '26px 30px',
-          borderRadius: 26,
-          background: 'rgba(255,253,248,0.07)',
+          padding: '32px 34px',
+          borderRadius: 28,
+          background: 'rgba(255,253,248,0.08)',
           borderLeft: `10px solid ${BRAND_COLORS.gold}`,
           opacity: noteIn,
           transform: `translateY(${(1 - noteIn) * 24}px)`,
         }}
       >
-        <div style={{fontSize: 44, fontWeight: 800, color: BRAND_COLORS.gold, lineHeight: 1.05}}>
+        <div style={{fontSize: 48, fontWeight: 800, color: BRAND_COLORS.gold, lineHeight: 1.06}}>
           Folha do mês ≠ salário-base
         </div>
-        <div style={{fontSize: 28, fontWeight: 600, color: BRAND_COLORS.cream, marginTop: 10}}>
+        <div style={{fontSize: 30, fontWeight: 600, color: BRAND_COLORS.cream, marginTop: 12}}>
           Inclui benefícios, adicionais e férias.
         </div>
       </div>
 
       <div
         style={{
-          marginTop: 42,
-          opacity: qIn,
-          transform: `translateY(${(1 - qIn) * 24}px)`,
-        }}
-      >
-        <div style={{fontSize: 60, fontWeight: 800, lineHeight: 1.08}}>
-          Qual cidade ou tema
-          <br />
-          <span style={{color: BRAND_COLORS.gold}}>traduzir no próximo?</span>
-        </div>
-      </div>
-
-      <div
-        style={{
           marginTop: 34,
-          padding: '18px 24px',
-          borderRadius: 18,
+          padding: '20px 26px',
+          borderRadius: 20,
           background: 'rgba(255,253,248,0.08)',
           border: '1px solid rgba(255,253,248,0.18)',
-          fontSize: 25,
+          fontSize: 26,
           fontWeight: 600,
           color: BRAND_COLORS.cream,
           textAlign: 'center',
@@ -944,17 +925,17 @@ const ContentClosingScene: React.FC = () => {
 
       <div
         style={{
-          marginTop: 28,
+          marginTop: 52,
           display: 'flex',
           justifyContent: 'center',
         }}
       >
         <EditorialCollage
           src={`${MEDIA}/landmarks/prefeitura-caxias.jpg`}
-          width={800}
-          height={600}
+          width={920}
+          height={690}
           startSec={75.96}
-          durationSec={7.6}
+          durationSec={4.6}
           zoomFrom={1.0}
           zoomTo={1.05}
         />
@@ -968,8 +949,8 @@ export const Episode01Caxias: React.FC = () => {
   const {fps, durationInFrames} = useVideoConfig();
   const time = frame / fps;
 
-  // Rodapé aparece no conteúdo dinâmico (Intro Fixa e Assinatura Fixa já exibem @datalks.ia próprias)
-  const showFooter = time >= 3.45 && time < 83.2;
+  // Rodapé aparece no conteúdo dinâmico (Intro Fixa e Assinatura Fixa já exibem @datatalks.ia próprias)
+  const showFooter = time >= 3.45 && time < 80.2;
 
   // Contraste adaptativo do rodapé (escuro nas cenas claras, claro nas cenas escuras)
   const isDarkFooter =
@@ -986,7 +967,7 @@ export const Episode01Caxias: React.FC = () => {
     >
       <Audio src={staticFile(`${MEDIA}/narration.mp3`)} volume={1} />
 
-      {/* BLOCO 1 — INTRO FIXA DATALKS (reutilizável em todos os vídeos) */}
+      {/* BLOCO 1 — INTRO FIXA DATATALKS.IA (reutilizável em todos os vídeos) */}
       <Scene start={0} end={3.45} fadeFrames={0}>
         <BrandIntro prompt="Bora traduzir mais dados?" primaryColor={P.primary} startSec={0} />
       </Scene>
@@ -1017,17 +998,16 @@ export const Episode01Caxias: React.FC = () => {
       </Scene>
 
       {/* BLOCO 4 — FECHAMENTO DO CONTEÚDO (dinâmico, com ressalva + fonte escrita) */}
-      <Scene start={75.72} end={83.42}>
+      <Scene start={75.72} end={80.42}>
         <ContentClosingScene />
       </Scene>
 
-      {/* BLOCO 5 — ASSINATURA FIXA / SLIDE FINAL DATALKS (reutilizável em todos os vídeos) */}
-      <Scene start={83.18} end={durationInFrames / fps}>
+      {/* BLOCO 5 — ASSINATURA FIXA / SLIDE FINAL DATATALKS.IA (reutilizável em todos os vídeos) */}
+      <Scene start={80.18} end={durationInFrames / fps}>
         <BrandOutro
-          ctaTitle="Curte, salva e compartilha"
           ctaSubtitle="Dados de forma lúdica sobre o que vivemos."
           primaryColor={P.primary}
-          startSec={83.18}
+          startSec={80.18}
         />
       </Scene>
 

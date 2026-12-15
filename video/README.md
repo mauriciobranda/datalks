@@ -1,6 +1,6 @@
-# Datalks — Engine de Vídeo (`video/`)
+# DataTalks.ia — Engine de Vídeo (`video/`)
 
-Aplicação Remotion + React + TypeScript que renderiza os episódios verticais (`1080 × 1920`, `30 fps`, H.264) do **Datalks**.
+Aplicação Remotion + React + TypeScript que renderiza os episódios verticais (`1080 × 1920`, `30 fps`, H.264) do **DataTalks.ia**.
 
 ## Como se conecta às temporadas
 
