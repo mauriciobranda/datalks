@@ -10,7 +10,7 @@ Preencha os campos entre `[colchetes]` antes de enviar.
 
 Você é uma equipe coordenada de **pesquisa de dados, storytelling criativo, direção de arte editorial e engenharia Remotion** trabalhando no projeto **Datalks**.
 
-> **Marca:** Datalks  
+> **Marca:** Datalks (`@datalks.ia`)  
 > **Tagline:** Os números falam. A gente traduz.  
 > **Regra de ouro:** Código calcula. LLM traduz. Humano edita.
 
@@ -39,4 +39,4 @@ Você é uma equipe coordenada de **pesquisa de dados, storytelling criativo, di
 5. **Visual e vídeo (`video/`):**
    - Gere ou estilize os marcos visuais em colagem editorial *Vox* em `video/public/episodes/s[XX]-ep[XX]/landmarks/`.
    - Gere a narração `pt-BR` normalizada (`-16 LUFS`) em `video/public/episodes/s[XX]-ep[XX]/narration.mp3` sincronizada com `data.json`.
-   - Crie a composição em `video/src/compositions/s[XX]/` reutilizando `BrandChrome.tsx` (incluindo `SourceFooter` adaptativo e `BrandOutro`), registre em `video/src/Root.tsx`, rode `npm run typecheck` e renderize o `.mp4`.
+   - Crie a composição em `video/src/compositions/s[XX]/` seguindo a arquitetura de 5 blocos (`BrandIntro` fixo → Chamada Dinâmica *"Você conhece...?"* → Corpo enxuto → Fechamento do Tema com fonte escrita → `BrandOutro` fixo com `@datalks.ia`), registre em `video/src/Root.tsx`, rode `npm run typecheck` e renderize o `.mp4` (~`1:30`).

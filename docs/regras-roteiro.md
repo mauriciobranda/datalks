@@ -1,37 +1,44 @@
-# Regra Geral de Roteiros — Datalks
+# Regra Geral de Roteiros — Datalks (`@datalks.ia`)
 
-> Todo episódio do **Datalks** — de qualquer temporada ou tema — segue este padrão editorial antes de ir para gravação ou animação.
-
----
-
-## 1. Os 7 blocos obrigatórios (60 a 90 segundos)
-
-| # | Bloco | Tempo-alvo | Objetivo narrativo | Regra visual |
-|---:|---|---:|---|---|
-| 1 | **Gancho** | 0–4s | Uma pergunta direta, curiosa ou contraintuitiva | Fundo escuro + marco/imagem estilizada de alto impacto |
-| 2 | **Escala real** | 4–16s | Mostrar a base, o período e traduzir o tamanho do universo analisado | Referência física/local que faça sentido imediato (ex.: estádio, praça, tempo) |
-| 3 | **O número óbvio vs. a virada** | 16–38s | Mostrar o número que costuma enganar (ex.: média) e revelar a medida mais honesta (ex.: mediana) | Contraste claro de gráfico + transição de fundo |
-| 4 | **Onde está a maioria** | 38–48s | Mostrar a distribuição real (faixas, blocos, proporções) | Visualização de proporção/blocos fácil de ler em 2 segundos |
-| 5 | **Tradução para o bolso/dia a dia** | 48–60s | Converter abstrações para algo palpável (ex.: líquido em salários mínimos, horas de trabalho) | Blocos comparativos com fonte e fórmula simples |
-| 6 | **Recortes concretos** | 60–73s | 3 ou 4 exemplos reais que aproximam o dado de quem assiste | Cards limpos + marco temático/local estilizado |
-| 7 | **Ressalva + Fechamento Datalks** | 73–88s | Explicar o que o dado *não* diz + assinatura **Datalks** + pergunta aberta | Fundo escuro + ondas sonoras + CTA para comentários |
+> Todo episódio do **Datalks** — de qualquer temporada ou tema — segue esta arquitetura padrão de **5 blocos** (moldura fixa do canal + miolo 100% dinâmico), com alvo de **~90 segundos (`1:30`)** em formato vertical (`1080 × 1920`, `30 fps`, fonte **Poppins**).
 
 ---
 
-## 2. Regras de escrita falada (`pt-BR`)
+## 1. Arquitetura padrão de 5 blocos (`~90s`)
 
-- **Extensão:** entre **170 e 230 palavras** (alvo de 70 a 88 segundos em ritmo natural de Reels).
-- **Zero enrolação na abertura:** nunca começar com *“olá pessoal”*, *“no vídeo de hoje”* ou *“você já parou para pensar”*. Comece direto pela pergunta ou pelo choque de realidade.
-- **Uma ideia por frase:** frases curtas, respiráveis, escritas para o ouvido (não como relatório técnico).
-- **Analogia precisa fazer sentido real:** evite comparações artificiais (como empilhar moedas ou notas para medir salário). Use comparações que as pessoas sentem na pele: **pessoas em um estádio/praça, salários mínimos, horas de trabalho, distância real, tempo de vida**.
-- **Fonte e metodologia nunca escondidas:** todo número precisa nascer do `data.json` do episódio; toda ressalva importante precisa aparecer antes do fechamento.
-- **Fechamento padrão:** terminar com `Datalks.` seguido de uma pergunta curta ligada ao tema (ex.: *“Datalks. Quanto ganha um servidor na sua cidade?”*).
+```text
+[1. INTRO FIXA]           → sempre igual (assinatura de entrada do canal)
+        ↓  corte seco
+[2. CHAMADA DINÂMICA]     → gancho "Você conhece...?" + tema do episódio
+        ↓
+[3. CORPO DO CONTEÚDO]    → história visual com os dados (dinâmico, ~60–72s)
+        ↓
+[4. FECHAMENTO DO TEMA]   → ressalva curta + pergunta aberta + fonte escrita na tela
+        ↓  respiro curto (~0,8s)
+[5. ASSINATURA FIXA]      → slide final padrão Datalks + @datalks.ia (sempre igual)
+```
+
+| # | Bloco | Tipo | Tempo-alvo | Regra narrativa e visual |
+|---:|---|---|---:|---|
+| 1 | **Intro Fixa (`BrandIntro`)** | **Fixo** | `2,5–3s` | Ondas sonoras + logo **Datalks** + `@datalks.ia`. Fala fixa: *“Bora traduzir mais dados? Hoje vamos falar de...”* → corte seco. |
+| 2 | **Chamada Dinâmica** | Dinâmico | `4–5s` | Gancho no tom *“Você conhece os dados de [tema] da sua cidade / do seu dia a dia? Hoje vamos começar por [recorte].”* + imagem principal estilizada + título grande. |
+| 3 | **Corpo do Conteúdo** | Dinâmico | `65–72s` | 5 a 6 cenas visuais diretas: **escala palpável**, **número que engana vs. medida real**, **tradução para o bolso/dia a dia**, **rankings/recortes** e **analogia visual memorável**. |
+| 4 | **Fechamento do Tema** | Dinâmico | `6–7s` | Ressalva honesta do que o dado *não* diz + pergunta para comentários + **`Fonte deste vídeo: <URL>` escrita na tela (sem narrar a URL)**. |
+| 5 | **Assinatura Fixa (`BrandOutro`)** | **Fixo** | `6–7s` | Respiro curto antes de falar + slide final padrão **Datalks** (*“Os números falam. A gente traduz.”*, *“Curte, salva e compartilha”*, **`@datalks.ia`**). |
+
+---
+
+## 2. Regras de escrita falada (`pt-BR`) e design
+
+- **Duração-alvo:** **`85s` a `95s` (`~1:30`)**, ritmo dinâmico e natural de Reels sem apressar a voz.
+- **Telas minimalistas e fonte grande (`Poppins`):** nunca narrar palavra por palavra tudo que já está escrito num ranking — a tela mostra os 5 itens; a voz destaca o líder, o padrão e a surpresa.
+- **Analogias humanas e reais:** usar referências palpáveis (estádio, prédio, salários mínimos, horas de trabalho, distância real) e evitar comparações artificiais.
+- **Identidade limpa:** exibir apenas **Datalks** e **`@datalks.ia`** na tela (sem rótulos internos de temporada na interface do vídeo).
+- **Privacidade e transparência:** nunca expor nomes ou rostos identificáveis de pessoas comuns; todo número vem validado do `data.json` do episódio.
 
 ---
 
 ## 3. Como organizar cada episódio no repositório
-
-Todo episódio novo deve ser criado dentro da pasta da sua temporada:
 
 ```text
 seasons/
@@ -44,4 +51,4 @@ seasons/
       subtitles/         # narration.txt e narration.vtt sincronizados
 ```
 
-Os arquivos de mídia servidos pelo Remotion ficam espelhados em `video/public/episodes/sXX-epXX/`.
+Os arquivos de mídia servidos pelo Remotion ficam espelhados em `video/public/episodes/sXX-epXX/`, e os componentes fixos (`BrandIntro`, `BrandOutro`, `SourceFooter`, `Caption`) vivem em `video/src/components/BrandChrome.tsx`.

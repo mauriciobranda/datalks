@@ -23,17 +23,21 @@ export interface CaptionItem {
 export const Scene: React.FC<{
   start: number;
   end: number;
+  fadeFrames?: number;
   children: React.ReactNode;
-}> = ({start, end, children}) => {
+}> = ({start, end, fadeFrames = 10, children}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const startF = Math.round(start * fps);
   const endF = Math.round(end * fps);
-  const opacity = Math.min(
-    interpolate(frame, [startF, startF + 12], [0, 1], CLAMP),
-    interpolate(frame, [endF - 12, endF], [1, 0], CLAMP),
-  );
   if (frame < startF || frame > endF) return null;
+  if (fadeFrames <= 0) {
+    return <AbsoluteFill>{children}</AbsoluteFill>;
+  }
+  const opacity = Math.min(
+    interpolate(frame, [startF, startF + fadeFrames], [0, 1], CLAMP),
+    interpolate(frame, [endF - fadeFrames, endF], [1, 0], CLAMP),
+  );
   return <AbsoluteFill style={{opacity}}>{children}</AbsoluteFill>;
 };
 
@@ -246,46 +250,54 @@ const SoundwaveBadge: React.FC<{localFrame: number}> = ({localFrame}) => {
   );
 };
 
-export const BrandOutro: React.FC<{
-  ctaTitle: string;
-  ctaSubtitle: string;
-  sourceUrl: string;
-  primaryColor: string;
-  startSec: number;
-  children?: React.ReactNode;
-}> = ({ctaTitle, ctaSubtitle, sourceUrl, primaryColor, startSec, children}) => {
+export const BrandIntro: React.FC<{
+  prompt?: string;
+  primaryColor?: string;
+  startSec?: number;
+}> = ({
+  prompt = 'Bora traduzir mais dados?',
+  primaryColor = '#712B52',
+  startSec = 0,
+}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const local = Math.max(0, frame - Math.round(startSec * fps));
-  const p = spring({frame: local, fps, config: {damping: 13, stiffness: 80}});
+  const logoIn = spring({frame: local, fps, config: {damping: 13, stiffness: 95}});
+  const promptIn = spring({
+    frame: Math.max(0, local - 10),
+    fps,
+    config: {damping: 14, stiffness: 88},
+  });
 
   return (
     <AbsoluteFill
       style={{
-        background: `linear-gradient(180deg, ${primaryColor} 0%, ${BRAND_COLORS.basalt} 76%)`,
+        background: `radial-gradient(circle at 50% 34%, ${primaryColor}55 0%, ${BRAND_COLORS.basalt} 68%)`,
         color: BRAND_COLORS.white,
         overflow: 'hidden',
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        justifyContent: 'center',
+        padding: '120px 72px 260px',
+        textAlign: 'center',
       }}
     >
-      <Topography dark opacity={0.2} />
+      <Topography dark opacity={0.18} />
       <div
         style={{
-          position: 'absolute',
-          left: 72,
-          right: 72,
-          top: 255,
-          textAlign: 'center',
-          transform: `scale(${0.86 + p * 0.14})`,
-          opacity: p,
+          transform: `scale(${0.86 + logoIn * 0.14})`,
+          opacity: logoIn,
+          zIndex: 10,
         }}
       >
         <SoundwaveBadge localFrame={local} />
         <div
           style={{
-            fontSize: 134,
+            fontSize: 138,
             fontWeight: 800,
             lineHeight: 0.95,
-            letterSpacing: -4,
+            letterSpacing: -4.2,
             marginTop: 8,
           }}
         >
@@ -293,10 +305,10 @@ export const BrandOutro: React.FC<{
         </div>
         <div
           style={{
-            fontSize: 36,
+            fontSize: 34,
             fontWeight: 600,
             color: BRAND_COLORS.cream,
-            marginTop: 22,
+            marginTop: 20,
           }}
         >
           {BRAND_IDENTITY.tagline}
@@ -305,45 +317,167 @@ export const BrandOutro: React.FC<{
 
       <div
         style={{
-          position: 'absolute',
-          left: 76,
-          right: 76,
-          top: 725,
-          borderTop: `3px solid ${BRAND_COLORS.gold}`,
-          paddingTop: 34,
-          textAlign: 'center',
+          marginTop: 72,
+          padding: '24px 40px',
+          borderRadius: 28,
+          background: 'rgba(217,154,50,0.14)',
+          border: `2px solid ${BRAND_COLORS.gold}`,
+          opacity: promptIn,
+          transform: `translateY(${(1 - promptIn) * 28}px)`,
           zIndex: 10,
         }}
       >
-        <div style={{fontSize: 48, fontWeight: 800, color: BRAND_COLORS.white, lineHeight: 1.1}}>
+        <div style={{fontSize: 44, fontWeight: 800, color: BRAND_COLORS.white}}>
+          {prompt}
+        </div>
+      </div>
+
+      <div
+        style={{
+          position: 'absolute',
+          bottom: 58,
+          fontSize: 30,
+          fontWeight: 800,
+          color: BRAND_COLORS.gold,
+          letterSpacing: 0.6,
+          zIndex: 10,
+        }}
+      >
+        {BRAND_IDENTITY.handle}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const BrandOutro: React.FC<{
+  ctaTitle?: string;
+  ctaSubtitle?: string;
+  sourceUrl?: string;
+  primaryColor?: string;
+  startSec: number;
+  children?: React.ReactNode;
+}> = ({
+  ctaTitle = 'Curte, salva e compartilha',
+  ctaSubtitle = 'Dados de forma lúdica sobre o que vivemos.',
+  sourceUrl,
+  primaryColor = '#712B52',
+  startSec,
+  children,
+}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const local = Math.max(0, frame - Math.round(startSec * fps));
+  const p = spring({frame: local, fps, config: {damping: 13, stiffness: 80}});
+  const ctaIn = spring({
+    frame: Math.max(0, local - 14),
+    fps,
+    config: {damping: 14, stiffness: 85},
+  });
+
+  return (
+    <AbsoluteFill
+      style={{
+        background: `linear-gradient(180deg, ${primaryColor} 0%, ${BRAND_COLORS.basalt} 76%)`,
+        color: BRAND_COLORS.white,
+        overflow: 'hidden',
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        justifyContent: 'center',
+        padding: '120px 76px 260px',
+        textAlign: 'center',
+      }}
+    >
+      <Topography dark opacity={0.2} />
+      <div
+        style={{
+          transform: `scale(${0.86 + p * 0.14})`,
+          opacity: p,
+          zIndex: 10,
+        }}
+      >
+        <SoundwaveBadge localFrame={local} />
+        <div
+          style={{
+            fontSize: 142,
+            fontWeight: 800,
+            lineHeight: 0.95,
+            letterSpacing: -4.2,
+            marginTop: 8,
+          }}
+        >
+          Da<span style={{color: BRAND_COLORS.gold}}>ta</span>lks
+        </div>
+        <div
+          style={{
+            fontSize: 38,
+            fontWeight: 600,
+            color: BRAND_COLORS.cream,
+            marginTop: 24,
+          }}
+        >
+          {BRAND_IDENTITY.tagline}
+        </div>
+      </div>
+
+      <div
+        style={{
+          width: '100%',
+          marginTop: 72,
+          borderTop: `3px solid ${BRAND_COLORS.gold}`,
+          paddingTop: 42,
+          opacity: ctaIn,
+          transform: `translateY(${(1 - ctaIn) * 28}px)`,
+          zIndex: 10,
+        }}
+      >
+        <div style={{fontSize: 52, fontWeight: 800, color: BRAND_COLORS.white, lineHeight: 1.1}}>
           {ctaTitle}
         </div>
         <div
           style={{
-            fontSize: 31,
+            fontSize: 33,
             fontWeight: 500,
             color: BRAND_COLORS.cream,
-            marginTop: 18,
-            lineHeight: 1.3,
+            marginTop: 20,
+            lineHeight: 1.32,
           }}
         >
           {ctaSubtitle}
         </div>
         <div
           style={{
-            marginTop: 38,
-            padding: '18px 24px',
-            borderRadius: 18,
-            background: 'rgba(255,253,248,0.08)',
-            border: '1px solid rgba(255,253,248,0.16)',
-            fontSize: 25,
-            fontWeight: 600,
-            color: BRAND_COLORS.cream,
+            display: 'inline-block',
+            marginTop: 46,
+            padding: '18px 42px',
+            borderRadius: 999,
+            background: 'rgba(217,154,50,0.18)',
+            border: `2px solid ${BRAND_COLORS.gold}`,
+            fontSize: 40,
+            fontWeight: 800,
+            color: BRAND_COLORS.gold,
+            letterSpacing: 0.5,
           }}
         >
-          Fonte deste vídeo:{' '}
-          <span style={{color: BRAND_COLORS.gold, fontWeight: 700}}>{sourceUrl}</span>
+          {BRAND_IDENTITY.handle}
         </div>
+        {sourceUrl ? (
+          <div
+            style={{
+              marginTop: 34,
+              padding: '16px 22px',
+              borderRadius: 18,
+              background: 'rgba(255,253,248,0.08)',
+              border: '1px solid rgba(255,253,248,0.16)',
+              fontSize: 24,
+              fontWeight: 600,
+              color: BRAND_COLORS.cream,
+            }}
+          >
+            Fonte deste vídeo:{' '}
+            <span style={{color: BRAND_COLORS.gold, fontWeight: 700}}>{sourceUrl}</span>
+          </div>
+        ) : null}
       </div>
 
       {children}

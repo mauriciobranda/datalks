@@ -61,12 +61,12 @@ datalks/
 - **Dados validados:** [data.json](seasons/s01-cidade-aberta/ep01-caxias-do-sul/data.json)
 - **Visual e renderização:** [video/README.md](video/README.md)
 
-Usa colagens editoriais estilo *Vox* dos marcos reais de Caxias do Sul (**Prefeitura de Caxias do Sul**, **Estádio Alfredo Jaconi**, **servidores de costas sem rostos**, **Monumento Jesus Terceiro Milênio**, **Edifício Parque do Sol** e **Monumento Nacional ao Imigrante**) para traduzir:
+Usa o formato padrão de **5 blocos do Datalks (`@datalks.ia`)** em **`~1:30`** (`Intro Fixa` → `Chamada Dinâmica` → `Corpo` → `Fechamento do Tema` → `Assinatura Fixa`) com colagens editoriais estilo *Vox* de Caxias do Sul (**Prefeitura de Caxias do Sul**, **Estádio Alfredo Jaconi**, **servidores de costas sem rostos** e **Edifício Parque do Sol**) para traduzir:
 - **~6.661 servidores (`7.238` contratos em `155` cargos)** → mais de **1/3** da capacidade oficial do **Estádio Alfredo Jaconi** (`19.924` lugares — CBF);
 - **Média (`R$ 9.537`) vs. Mediana bruta (`R$ 7.747`)** (explicada visualmente como o meio da fila) e **64%** entre `R$ 5 mil` e `R$ 10 mil` brutos;
 - **Mediana líquida (`R$ 5.184`)** → **≈ 3,2 salários mínimos** de mar/2026 (`R$ 1.621`);
 - **Dois rankings:** Top 5 cargos que mais pagam (≥ 10 servidores) e Top 5 profissões com mais pessoas (`Professores: 3.212 — 44,4%`);
-- **Tempo de casa & aposentadoria:** `684` (`9,5%`) entraram **antes do Jesus Terceiro Milênio (`06/02/2004`)** e distribuição nos **36 andares do Edifício Parque do Sol** (`2.158` na base, `4.167` no meio e `913` no topo com `20+` anos).
+- **Tempo de casa nos 36 andares do Edifício Parque do Sol:** `2.158 (29,8%)` na base (`< 5` anos), `4.167 (57,6%)` no meio (`5–20` anos) e `913 (12,6%)` no topo (`20+` anos, perto da aposentadoria).
 
 ---
 

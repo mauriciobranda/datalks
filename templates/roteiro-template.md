@@ -2,54 +2,33 @@
 
 - **Temporada:** `sXX-[nome-da-temporada]`
 - **Episódio:** `epXX-[slug]`
-- **Duração-alvo:** `70–88s`
-- **Fonte principal:** `[domínio oficial]` (`[período]`)
+- **Duração-alvo:** `~90s` (`1:30`, `1080 × 1920`, `30 fps`, fonte **Poppins**)
+- **Fonte principal:** `[URL oficial]` (`[período]`) — exibida por escrito no Fechamento do Conteúdo
 - **Referências de tradução / analogia:** `[ex.: capacidade oficial / salário mínimo / referência física]`
-- **Direção visual:** Colagem editorial estilo *Vox* + paleta-base Datalks + acento da temporada
+- **Direção visual:** Colagem editorial estilo *Vox* + moldura fixa **Datalks (`@datalks.ia`)**
 
 ---
 
-## Mapa de cenas
+## Mapa de cenas (Arquitetura padrão de 5 blocos)
 
-| # | Cena | Tempo | Fundo | Marco / Visual principal | Texto falado (resumo) |
-|---:|---|---:|---|---|---|
-| 1 | Abertura / Gancho | 0–4s | Escuro | `[Imagem estilizada 1]` | `[Pergunta principal]` |
-| 2 | Escala real | 4–16s | Escuro | `[Imagem estilizada 2 + visualização]` | `[Tamanho da base + analogia]` |
-| 3 | Número óbvio vs. virada | 16–38s | Claro | `[Gráfico comparativo]` | `[Por que a média/total engana + medida real]` |
-| 4 | Onde está a maioria | 38–48s | Escuro | `[Blocos / distribuição]` | `[Recorte da maioria]` |
-| 5 | Tradução cotidiana | 48–60s | Claro | `[Unidade do dia a dia]` | `[Conversão palpável]` |
-| 6 | Recortes concretos | 60–73s | Claro | `[Imagem estilizada 3 + 4 cards]` | `[Exemplos específicos]` |
-| 7 | Ressalva | 73–82s | Escuro | `[Imagem estilizada 4 + tópicos]` | `[Limitações metodológicas]` |
-| 8 | Fechamento Datalks | 82–88s | Gradiente | `[BrandOutro + CTA]` | `Datalks. [Pergunta aberta?]` |
-
----
-
-## Texto integral da narração (`subtitles/narration.txt`)
-
-```text
-[Parágrafo 1 — Gancho]
-
-[Parágrafo 2 — Base e escala]
-
-[Parágrafo 3 — Virada estatística]
-
-[Parágrafo 4 — Distribuição]
-
-[Parágrafo 5 — Tradução cotidiana]
-
-[Parágrafo 6 — Recortes concretos]
-
-[Parágrafo 7 — Ressalva]
-
-Datalks. [Pergunta final para comentários?]
-```
+| Bloco | Cena | Tipo | Tempo | Fundo | Visual principal | Fala (resumo) |
+|---|---|---|---:|---|---|---|
+| 1 | **Intro Fixa (`BrandIntro`)** | **Fixo** | `0–3s` | Escuro | Logo **Datalks** + ondas + `@datalks.ia` | *“Bora traduzir mais dados? Hoje vamos falar de...”* |
+| 2 | **Chamada Dinâmica** | Dinâmico | `3–8s` | Escuro | `[Imagem principal estilizada]` + título grande | *“Você conhece os dados de [tema] da sua cidade? Hoje vamos começar por [recorte].”* |
+| 3.1 | Escala real | Dinâmico | `8–17s` | Escuro | `[Referência física + grade]` | `[Tamanho da base + analogia]` |
+| 3.2 | Número óbvio vs. virada | Dinâmico | `17–32s` | Claro | `[Gráfico comparativo + faixa principal]` | `[Por que a média engana + medida real + maioria]` |
+| 3.3 | Tradução cotidiana | Dinâmico | `32–39s` | Claro | `[Blocos do dia a dia]` | `[Conversão palpável]` |
+| 3.4 | Rankings / recortes | Dinâmico | `39–60s` | Escuro/Claro | `[Cards limpos + visuais sem rostos]` | `[Destaques principais sem narrar linha a linha]` |
+| 3.5 | Analogia memorável | Dinâmico | `60–76s` | Claro | `[Marco/prédio estilizado]` | `[Distribuição visual marcante]` |
+| 4 | **Fechamento do Tema** | Dinâmico | `76–83s` | Escuro | `[Imagem principal]` + ressalva + **Fonte escrita** | `[Ressalva curta + pergunta aberta para comentários]` |
+| 5 | **Assinatura Fixa (`BrandOutro`)** | **Fixo** | `83–90s` | Gradiente | **Datalks** + *“Curte, salva e compartilha”* + `@datalks.ia` | *“Se você gostou, curte e compartilha...”* |
 
 ---
 
 ## Checklist editorial (ver `docs/regras-roteiro.md`)
 
 - [ ] Todos os números conferem com `data.json`
-- [ ] Analogia faz sentido na vida real e tem fonte verificável
-- [ ] Nenhum dado pessoal ou nome individual aparece
-- [ ] Ressalva metodológica está explícita
-- [ ] Fonte oficial visível em todas as cenas (claras e escuras)
+- [ ] Usa **Intro Fixa** (`BrandIntro`) e **Assinatura Fixa** (`BrandOutro`) com **`@datalks.ia`**
+- [ ] Nenhum dado pessoal ou rosto identificável aparece
+- [ ] Fonte oficial escrita no Fechamento do Conteúdo (sem narrar URL)
+- [ ] Duração total próxima de **`1:30` (`~90s`)**
