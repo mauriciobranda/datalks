@@ -401,12 +401,10 @@ export const BrandIntro: React.FC<{
 };
 
 export const BrandOutro: React.FC<{
-  ctaSubtitle?: string;
   primaryColor?: string;
   startSec: number;
   children?: React.ReactNode;
 }> = ({
-  ctaSubtitle = 'Dados de forma lúdica sobre o que vivemos.',
   primaryColor = '#712B52',
   startSec,
   children,
@@ -444,13 +442,13 @@ export const BrandOutro: React.FC<{
         }}
       >
         <SoundwaveBadge localFrame={local} />
-        <BrandWordmark fontSize={118} />
+        <BrandWordmark fontSize={120} />
         <div
           style={{
-            fontSize: 38,
+            fontSize: 40,
             fontWeight: 600,
             color: BRAND_COLORS.cream,
-            marginTop: 24,
+            marginTop: 26,
           }}
         >
           {BRAND_IDENTITY.tagline}
@@ -462,32 +460,22 @@ export const BrandOutro: React.FC<{
           width: '100%',
           marginTop: 72,
           borderTop: `3px solid ${BRAND_COLORS.gold}`,
-          paddingTop: 44,
+          paddingTop: 20,
           opacity: ctaIn,
           transform: `translateY(${(1 - ctaIn) * 28}px)`,
           zIndex: 10,
         }}
       >
-        <div
-          style={{
-            fontSize: 36,
-            fontWeight: 600,
-            color: BRAND_COLORS.cream,
-            lineHeight: 1.32,
-          }}
-        >
-          {ctaSubtitle}
-        </div>
         <ActionIconsRow />
         <div
           style={{
             display: 'inline-block',
-            marginTop: 56,
-            padding: '18px 46px',
+            marginTop: 58,
+            padding: '18px 48px',
             borderRadius: 999,
             background: 'rgba(217,154,50,0.18)',
             border: `2px solid ${BRAND_COLORS.gold}`,
-            fontSize: 42,
+            fontSize: 44,
             fontWeight: 800,
             color: BRAND_COLORS.gold,
             letterSpacing: 0.5,

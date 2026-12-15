@@ -2,9 +2,9 @@
   "id": "ep01-caxias",
   "episodeLabel": "mar/2026 · Caxias do Sul-RS",
   "title": "Mapa de cargos e remunerações da Prefeitura de Caxias do Sul-RS",
-  "question": "Você conhece os cargos e remunerações da sua cidade? Hoje vamos começar por Caxias do Sul-RS.",
-  "durationSeconds": 90.0,
-  "durationInFrames": 2700,
+  "question": "Você conhece os cargos e remunerações da sua cidade? Vamos começar por Caxias do Sul-RS.",
+  "durationSeconds": 88.3,
+  "durationInFrames": 2649,
   "source": {
     "display": "remuneracoes.caxias.rs.gov.br · mar/2026",
     "period": "mar/2026",
@@ -151,52 +151,52 @@
     },
     {
       "start": 3.47,
-      "end": 8.85,
+      "end": 8.58,
       "text": "Você conhece os cargos e remunerações da sua cidade? · Caxias do Sul-RS"
     },
     {
-      "start": 9.05,
-      "end": 16.43,
+      "start": 8.78,
+      "end": 16.15,
       "text": "6.661 servidores (7.238 contratos · 155 cargos) = +1/3 do Alfredo Jaconi."
     },
     {
-      "start": 16.63,
-      "end": 21.99,
+      "start": 16.35,
+      "end": 21.71,
       "text": "Média bruta: R$ 9.537 (puxada pelos salários mais altos)."
     },
     {
-      "start": 22.09,
-      "end": 29.85,
+      "start": 21.81,
+      "end": 29.58,
       "text": "Mediana = meio da fila: R$ 7.747 · 64% entre R$ 5 mil e R$ 10 mil."
     },
     {
-      "start": 30.05,
-      "end": 37.04,
+      "start": 29.78,
+      "end": 36.77,
       "text": "Líquido mediano: R$ 5.184 (≈ 3,2 salários mínimos de R$ 1.621)."
     },
     {
-      "start": 37.24,
-      "end": 47.58,
+      "start": 36.97,
+      "end": 47.31,
       "text": "Top 5 salários: Auditores e Procuradores (~R$ 33 mil) superam o Prefeito (R$ 29 mil)."
     },
     {
-      "start": 47.78,
-      "end": 56.44,
+      "start": 47.51,
+      "end": 56.16,
       "text": "Mais pessoas: Professores (3.212 · 44,4%), Admin. (480), Enferm. (399), Médicos (361)."
     },
     {
-      "start": 56.64,
-      "end": 63.17,
+      "start": 56.36,
+      "end": 62.89,
       "text": "Edifício Parque do Sol (36 andares): 1 andar ≈ 1 ano até a aposentadoria."
     },
     {
-      "start": 63.27,
-      "end": 75.76,
+      "start": 62.99,
+      "end": 75.48,
       "text": "Base: 2.158 (29,8%) · Meio: 4.167 (57,6%) · Topo: 913 (12,6%)."
     },
     {
-      "start": 75.96,
-      "end": 80.03,
+      "start": 75.68,
+      "end": 79.76,
       "text": "Folha do mês ≠ salário-base (inclui benefícios e férias)."
     }
   ]

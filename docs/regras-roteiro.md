@@ -21,10 +21,10 @@
 | # | Bloco | Tipo | Tempo-alvo | Regra narrativa e visual |
 |---:|---|---|---:|---|
 | 1 | **Intro Fixa (`BrandIntro`)** | **Fixo** | `2,5–3s` | Ondas sonoras + logo **DataTalks.ia** + `@datatalks.ia`. Fala fixa: *“Bora traduzir mais dados? Hoje vamos falar de...”* → corte seco. |
-| 2 | **Chamada Dinâmica** | Dinâmico | `4–5s` | Gancho no tom *“Você conhece os dados de [tema] da sua cidade / do seu dia a dia? Hoje vamos começar por [recorte].”* + imagem principal estilizada + título grande. |
+| 2 | **Chamada Dinâmica** | Dinâmico | `4–5s` | Gancho no tom *“Você conhece os dados de [tema] da sua cidade / do seu dia a dia? Vamos começar por [recorte].”* (sem repetir *“Hoje”* após a Intro Fixa) + imagem principal estilizada + título grande. |
 | 3 | **Corpo do Conteúdo** | Dinâmico | `65–72s` | 5 a 6 cenas visuais diretas: **escala palpável**, **número que engana vs. medida real**, **tradução para o bolso/dia a dia**, **rankings/recortes** e **analogia visual memorável**. |
-| 4 | **Fechamento do Tema** | Dinâmico | `6–7s` | Ressalva honesta do que o dado *não* diz + pergunta para comentários + **`Fonte deste vídeo: <URL>` escrita na tela (sem narrar a URL)**. |
-| 5 | **Assinatura Fixa (`BrandOutro`)** | **Fixo** | `6–7s` | Respiro curto antes de falar + slide final padrão **DataTalks.ia** (*“Os números falam. A gente traduz.”*, *“Curte, salva e compartilha”*, **`@datatalks.ia`**). |
+| 4 | **Fechamento do Tema** | Dinâmico | `4–5s` | Ressalva honesta e direta do que o dado *não* diz + visual principal limpo. |
+| 5 | **Assinatura Fixa (`BrandOutro`)** | **Fixo** | `7–8s` | Respiro curto antes de falar + slide final padrão **DataTalks.ia** (*“Os números falam. A gente traduz.”*, ícones de curtir/salvar/compartilhar e **`@datatalks.ia`**). |
 
 ---
 
