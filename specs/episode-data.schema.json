@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://datatalks.ia.br/schemas/episode-data.schema.json",
+  "title": "DataTalks.ia Episode Data Contract",
+  "description": "Contrato estrutural obrigatório para todo seasons/sXX/epXX/data.json do projeto DataTalks.ia.",
+  "type": "object",
+  "required": [
+    "id",
+    "episodeLabel",
+    "title",
+    "question",
+    "durationSeconds",
+    "durationInFrames",
+    "source",
+    "metrics",
+    "captions"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ep[0-9]{2}-[a-z0-9-]+$",
+      "description": "Identificador estável do episódio (ex.: ep01-caxias)."
+    },
+    "episodeLabel": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 60
+    },
+    "title": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 120
+    },
+    "question": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 200
+    },
+    "durationSeconds": {
+      "type": "number",
+      "minimum": 25,
+      "maximum": 120
+    },
+    "durationInFrames": {
+      "type": "integer",
+      "minimum": 750,
+      "maximum": 3600,
+      "description": "Deve coincidir com Math.round(durationSeconds * 30)."
+    },
+    "source": {
+      "type": "object",
+      "required": ["display", "period", "url"],
+      "properties": {
+        "display": { "type": "string", "minLength": 3, "maxLength": 80 },
+        "period": { "type": "string", "minLength": 3, "maxLength": 40 },
+        "url": { "type": "string", "format": "uri" }
+      },
+      "additionalProperties": false
+    },
+    "metrics": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "captions": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["start", "end", "text"],
+        "properties": {
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "exclusiveMinimum": 0 },
+          "text": { "type": "string", "minLength": 4, "maxLength": 110 }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": true
+}

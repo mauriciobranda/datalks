@@ -21,6 +21,8 @@ import {
   Caption,
   CountUp,
   Kicker,
+  PaperGrainOverlay,
+  PhysicalEntrance,
   Scene,
   SourceFooter,
   Topography,
@@ -48,42 +50,46 @@ const OpeningScene: React.FC = () => (
     <Topography dark opacity={0.14} />
     <div style={{position: 'absolute', left: 68, top: 168, right: 68, zIndex: 10}}>
       <Kicker dark>Você conhece?</Kicker>
-      <div
-        style={{
-          fontSize: 78,
-          lineHeight: 1.03,
-          fontWeight: 800,
-          letterSpacing: -2.2,
-        }}
-      >
-        Mapa de cargos
-        <br />
-        e remunerações
-      </div>
-      <div
-        style={{
-          fontSize: 54,
-          lineHeight: 1.1,
-          fontWeight: 800,
-          color: BRAND_COLORS.gold,
-          marginTop: 22,
-          letterSpacing: -1.1,
-        }}
-      >
-        Prefeitura de
-        <br />
-        Caxias do Sul-RS
-      </div>
-      <div
-        style={{
-          fontSize: 32,
-          fontWeight: 600,
-          color: BRAND_COLORS.mutedDark,
-          marginTop: 18,
-        }}
-      >
-        {episode.source.period}
-      </div>
+      <PhysicalEntrance startSec={3.45} device="clipReveal">
+        <div
+          style={{
+            fontSize: 78,
+            lineHeight: 1.03,
+            fontWeight: 800,
+            letterSpacing: -2.2,
+          }}
+        >
+          Mapa de cargos
+          <br />
+          e remunerações
+        </div>
+      </PhysicalEntrance>
+      <PhysicalEntrance startSec={3.45} delaySec={0.22} device="riseSnap">
+        <div
+          style={{
+            fontSize: 54,
+            lineHeight: 1.1,
+            fontWeight: 800,
+            color: BRAND_COLORS.gold,
+            marginTop: 22,
+            letterSpacing: -1.1,
+          }}
+        >
+          Prefeitura de
+          <br />
+          Caxias do Sul-RS
+        </div>
+        <div
+          style={{
+            fontSize: 32,
+            fontWeight: 600,
+            color: BRAND_COLORS.mutedDark,
+            marginTop: 18,
+          }}
+        >
+          {episode.source.period}
+        </div>
+      </PhysicalEntrance>
     </div>
 
     <div
@@ -218,11 +224,6 @@ const MeanMedianScene: React.FC = () => {
     frame: Math.max(0, local - Math.round(5.3 * fps)),
     fps,
     config: {damping: 15, stiffness: 90},
-  });
-  const band64In = spring({
-    frame: Math.max(0, local - Math.round(9.4 * fps)),
-    fps,
-    config: {damping: 14, stiffness: 85},
   });
 
   return (
@@ -392,28 +393,28 @@ const MeanMedianScene: React.FC = () => {
         </div>
       </div>
 
-      <div
-        style={{
-          marginTop: 24,
-          padding: '22px 30px',
-          borderRadius: 24,
-          background: BRAND_COLORS.basalt,
-          color: BRAND_COLORS.white,
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          opacity: band64In,
-          transform: `translateY(${(1 - band64In) * 24}px)`,
-          boxShadow: '0 14px 36px rgba(37,42,46,0.16)',
-        }}
-      >
-        <span style={{fontSize: 52, fontWeight: 800, color: BRAND_COLORS.gold, lineHeight: 1}}>
-          64%
-        </span>
-        <span style={{fontSize: 30, fontWeight: 700, color: BRAND_COLORS.cream}}>
-          ficam entre R$ 5 mil e R$ 10 mil
-        </span>
-      </div>
+      <PhysicalEntrance startSec={16.35} delaySec={9.4} device="heavyDrop">
+        <div
+          style={{
+            marginTop: 24,
+            padding: '22px 30px',
+            borderRadius: 24,
+            background: BRAND_COLORS.basalt,
+            color: BRAND_COLORS.white,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            boxShadow: '0 14px 36px rgba(37,42,46,0.16)',
+          }}
+        >
+          <span style={{fontSize: 52, fontWeight: 800, color: BRAND_COLORS.gold, lineHeight: 1}}>
+            64%
+          </span>
+          <span style={{fontSize: 30, fontWeight: 700, color: BRAND_COLORS.cream}}>
+            ficam entre R$ 5 mil e R$ 10 mil
+          </span>
+        </div>
+      </PhysicalEntrance>
     </AbsoluteFill>
   );
 };
@@ -945,48 +946,49 @@ export const Episode01Caxias: React.FC = () => {
     <AbsoluteFill
       style={{
         fontFamily: BRAND_IDENTITY.fontFamily,
+        fontVariantNumeric: 'lining-nums tabular-nums',
         background: BRAND_COLORS.basalt,
       }}
     >
       <Audio src={staticFile(`${MEDIA}/narration.mp3`)} volume={1} />
 
       {/* BLOCO 1 — INTRO FIXA DATATALKS.IA (reutilizável em todos os vídeos) */}
-      <Scene start={0} end={3.45} fadeFrames={0}>
+      <Scene start={0} end={3.45} transition="cut">
         <BrandIntro prompt="Bora traduzir mais dados?" primaryColor={P.primary} startSec={0} />
       </Scene>
 
       {/* BLOCO 2 — CHAMADA DINÂMICA (corte seco após a Intro Fixa) */}
-      <Scene start={3.45} end={8.8} fadeFrames={4}>
+      <Scene start={3.45} end={8.8} fadeFrames={5} transition="blur">
         <OpeningScene />
       </Scene>
 
-      {/* BLOCO 3 — CORPO DO EPISÓDIO (sem Tópico 8 e sem Tópico 10) */}
-      <Scene start={8.58} end={16.38}>
+      {/* BLOCO 3 — CORPO DO EPISÓDIO (Speed-Blur Seam nas trocas de cena) */}
+      <Scene start={8.58} end={16.38} transition="blur">
         <StadiumScaleScene />
       </Scene>
-      <Scene start={16.12} end={29.8}>
+      <Scene start={16.12} end={29.8} transition="blur">
         <MeanMedianScene />
       </Scene>
-      <Scene start={29.55} end={37.0}>
+      <Scene start={29.55} end={37.0} transition="blur">
         <NetMinWageScene />
       </Scene>
-      <Scene start={36.74} end={47.54}>
+      <Scene start={36.74} end={47.54} transition="blur">
         <TopRankingScene />
       </Scene>
-      <Scene start={47.28} end={56.38}>
+      <Scene start={47.28} end={56.38} transition="blur">
         <HeadcountRankingScene />
       </Scene>
-      <Scene start={56.12} end={75.7}>
+      <Scene start={56.12} end={75.7} transition="blur">
         <ParqueDoSolScene />
       </Scene>
 
       {/* BLOCO 4 — FECHAMENTO DO CONTEÚDO (dinâmico, ressalva limpa) */}
-      <Scene start={75.44} end={80.15}>
+      <Scene start={75.44} end={80.15} transition="blur">
         <ContentClosingScene />
       </Scene>
 
       {/* BLOCO 5 — ASSINATURA FIXA / SLIDE FINAL DATATALKS.IA (reutilizável em todos os vídeos) */}
-      <Scene start={79.92} end={durationInFrames / fps}>
+      <Scene start={79.92} end={durationInFrames / fps} transition="fade">
         <BrandOutro primaryColor={P.primary} startSec={79.92} />
       </Scene>
 
@@ -998,6 +1000,7 @@ export const Episode01Caxias: React.FC = () => {
           dark={isDarkFooter}
         />
       ) : null}
+      <PaperGrainOverlay opacity={0.042} />
     </AbsoluteFill>
   );
 };

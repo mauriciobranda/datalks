@@ -16,9 +16,20 @@ Todo o conteúdo segue uma separação clara entre **regras gerais / templates**
 
 ```text
 datalks/
+├── AGENTS.md                                  # Guardrails permanentes para agentes de IA (DataTalks.ia)
 ├── README.md                                  # Visão geral do projeto e mapa das temporadas
+├── .github/workflows/ci.yml                   # CI automático (Gate 1 + TypeScript typecheck)
+├── specs/                                     # Especificações formais (Spec-Driven Development)
+│   ├── video-spec.md                          # Contrato técnico/visual, motion, áudio e 3 Gates QA
+│   ├── episode-data.schema.json               # JSON Schema obrigatório para todo data.json
+│   └── s01-ep01-caxias.spec.md                # Spec e critérios de aceite do Ep. 01
+├── scripts/
+│   └── validate_repo.mjs                      # Validador Gate 1 (Schema, Privacidade, Marca, Mídia)
+├── pipelines/
+│   ├── audio/                                 # Sintetizador Foley SFX procedural (MIT) e mixer -16 LUFS
+│   └── qa/                                    # Gerador de Contact Sheet 4×4 (16 frames) direto do MP4
 ├── docs/
-│   ├── regras-roteiro.md                      # Regra geral de roteiros (estrutura, ritmo, analogias)
+│   ├── regras-roteiro.md                      # Regra geral de roteiros (5 blocos, ~1:30)
 │   └── editorial-e-ia.md                      # Como usar IA/LLMs na tradução criativa de dados
 ├── templates/
 │   ├── prompt-novo-episodio.md                # Prompt-mestre reutilizável para criar novos episódios
@@ -30,13 +41,14 @@ datalks/
 │           ├── README.md                      # Ficha técnica, fontes e QA
 │           ├── roteiro.md                     # Roteiro final aprovado (cena por cena)
 │           ├── data.json                      # Dados validados (sem nomes individuais)
-│           ├── prompts/                       # Prompts específicos do episódio (Antigravity, Claude)
+│           ├── audio/foley_cues.json          # Cue sheet de efeitos sonoros sincronizados
+│           ├── prompts/                       # Prompts específicos do episódio
 │           └── subtitles/                     # narration.txt e narration.vtt sincronizados
 └── video/                                     # Engine Remotion + React + TypeScript
     ├── public/episodes/s01-ep01/              # Colagens editoriais (landmarks/) e narration.mp3
     └── src/
-        ├── theme/tokens.ts                    # Paleta-base DataTalks.ia + paletas por temporada/cidade
-        ├── components/                        # BrandChrome reutilizável + visuais
+        ├── theme/tokens.ts                    # Paleta-base DataTalks.ia + paletas por temporada
+        ├── components/                        # BrandIntro, BrandOutro, PaperGrain, PhysicalEntrance
         └── compositions/s01/                  # Composições organizadas por temporada
 ```
 
@@ -72,7 +84,7 @@ Usa o formato padrão de **5 blocos do DataTalks.ia (`@datatalks.ia`)** em **`~1
 
 ## Como criar um novo episódio
 
-1. Leia [docs/regras-roteiro.md](docs/regras-roteiro.md) e [docs/editorial-e-ia.md](docs/editorial-e-ia.md).
+1. Leia [AGENTS.md](AGENTS.md), [specs/video-spec.md](specs/video-spec.md) e [docs/regras-roteiro.md](docs/regras-roteiro.md).
 2. Crie a pasta `seasons/sXX-<temporada>/epXX-<slug>/` copiando [templates/roteiro-template.md](templates/roteiro-template.md).
-3. Use [templates/prompt-novo-episodio.md](templates/prompt-novo-episodio.md) com seu LLM favorito para gerar o `data.json`, roteiro, colagens editoriais, narração e composição Remotion.
-4. Valide e renderize em `video/` (`npm run typecheck` e `npm run render`).
+3. Use [templates/prompt-novo-episodio.md](templates/prompt-novo-episodio.md) com seu LLM favorito para gerar o `data.json`, roteiro, `audio/foley_cues.json`, colagens editoriais, narração mixada com Foley e composição Remotion.
+4. Rode os **3 Gates**: `npm --prefix video run validate` (**Gate 1**), revisão dos assets (**Gate 2**) e `npm --prefix video run render` + `python3 pipelines/qa/contact_sheet.py` (**Gate 3**).

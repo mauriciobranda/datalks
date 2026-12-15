@@ -24,21 +24,119 @@ export const Scene: React.FC<{
   start: number;
   end: number;
   fadeFrames?: number;
+  transition?: 'blur' | 'fade' | 'cut';
   children: React.ReactNode;
-}> = ({start, end, fadeFrames = 10, children}) => {
+}> = ({start, end, fadeFrames = 9, transition = 'blur', children}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const startF = Math.round(start * fps);
   const endF = Math.round(end * fps);
   if (frame < startF || frame > endF) return null;
-  if (fadeFrames <= 0) {
+  if (transition === 'cut' || fadeFrames <= 0) {
     return <AbsoluteFill>{children}</AbsoluteFill>;
   }
-  const opacity = Math.min(
-    interpolate(frame, [startF, startF + fadeFrames], [0, 1], CLAMP),
-    interpolate(frame, [endF - fadeFrames, endF], [1, 0], CLAMP),
+  const enter = interpolate(frame, [startF, startF + fadeFrames], [0, 1], {
+    ...CLAMP,
+    easing: Easing.out(Easing.cubic),
+  });
+  const exit = interpolate(frame, [endF - fadeFrames, endF], [1, 0], {
+    ...CLAMP,
+    easing: Easing.in(Easing.cubic),
+  });
+  const opacity = Math.min(enter, exit);
+
+  if (transition === 'fade') {
+    return <AbsoluteFill style={{opacity}}>{children}</AbsoluteFill>;
+  }
+
+  // Speed-Blur Seam: subtle directional blur + momentum across cuts
+  const blurIn = (1 - enter) * 7;
+  const blurOut = (1 - exit) * 7;
+  const blur = Math.max(blurIn, blurOut);
+  const shiftY = (1 - enter) * 24 - (1 - exit) * 20;
+  const scale = 1 + (1 - enter) * 0.018;
+
+  return (
+    <AbsoluteFill
+      style={{
+        opacity,
+        filter: blur > 0.2 ? `blur(${blur.toFixed(1)}px)` : undefined,
+        transform: `translateY(${shiftY.toFixed(1)}px) scale(${scale.toFixed(4)})`,
+      }}
+    >
+      {children}
+    </AbsoluteFill>
   );
-  return <AbsoluteFill style={{opacity}}>{children}</AbsoluteFill>;
+};
+
+const GRAIN_SVG =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E";
+
+export const PaperGrainOverlay: React.FC<{opacity?: number}> = ({opacity = 0.045}) => (
+  <AbsoluteFill
+    style={{
+      backgroundImage: `url("${GRAIN_SVG}")`,
+      backgroundRepeat: 'repeat',
+      opacity,
+      mixBlendMode: 'overlay',
+      pointerEvents: 'none',
+      zIndex: 90,
+    }}
+  />
+);
+
+export const PhysicalEntrance: React.FC<{
+  startSec: number;
+  delaySec?: number;
+  device?: 'riseSnap' | 'heavyDrop' | 'clipReveal';
+  children: React.ReactNode;
+  style?: React.CSSProperties;
+}> = ({startSec, delaySec = 0, device = 'riseSnap', children, style}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const local = Math.max(0, frame - Math.round((startSec + delaySec) * fps));
+
+  if (device === 'clipReveal') {
+    const p = interpolate(local, [0, 14], [0, 1], {
+      ...CLAMP,
+      easing: Easing.out(Easing.exp),
+    });
+    return (
+      <div
+        style={{
+          ...style,
+          clipPath: `inset(0 ${((1 - p) * 100).toFixed(1)}% 0 0)`,
+          opacity: Math.min(1, p * 2.5),
+        }}
+      >
+        {children}
+      </div>
+    );
+  }
+
+  const p = spring({
+    frame: local,
+    fps,
+    config:
+      device === 'heavyDrop'
+        ? {damping: 12, stiffness: 148}
+        : {damping: 14, stiffness: 125},
+  });
+
+  const y = device === 'heavyDrop' ? (1 - p) * -72 : (1 - p) * 56;
+  const scale = device === 'heavyDrop' ? 1 + (1 - p) * 0.08 : 0.96 + p * 0.04;
+
+  return (
+    <div
+      style={{
+        ...style,
+        opacity: Math.min(1, p * 1.4),
+        transform: `translateY(${y.toFixed(1)}px) scale(${scale.toFixed(4)})`,
+      }}
+    >
+      {children}
+    </div>
+  );
 };
 
 export const Topography: React.FC<{
@@ -207,14 +305,14 @@ export const CountUp: React.FC<{
   });
 
   return (
-    <>
+    <span style={{fontVariantNumeric: 'lining-nums tabular-nums'}}>
       {prefix}
       {value.toLocaleString('pt-BR', {
         minimumFractionDigits: decimals,
         maximumFractionDigits: decimals,
       })}
       {suffix}
-    </>
+    </span>
   );
 };
 
