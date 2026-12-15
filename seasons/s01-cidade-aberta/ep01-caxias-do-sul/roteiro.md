@@ -3,7 +3,7 @@
 - **Canal:** **DataTalks.ia** (`@datatalks.ia`)
 - **Temporada:** `s01-cidade-aberta` (Cidade Aberta)
 - **Episódio:** `ep01-caxias-do-sul`
-- **Duração final:** `88,3s` (`1:28` · `2649 frames`, `30 fps`, `1080 × 1920`, fonte **Poppins**)
+- **Duração final:** `87,07s` (`1:27` · `2612 frames`, `30 fps`, `1080 × 1920`, fonte **Poppins**)
 - **Fonte dos dados:** `remuneracoes.caxias.rs.gov.br` (`mar/2026`, `~6.661` servidores / `7.238` contratos em `155` cargos)
 - **Referências locais e oficiais:**
   - **Centro Administrativo Municipal (Prefeitura de Caxias do Sul):** foto real estilizada
@@ -26,4 +26,4 @@
 | 3.5 | Top 5 por quantidade | Dinâmico | 47,6s – 56,7s | Claro | **Servidores de costas (sem rostos)** + barras | Professores (`3.212` · `44,4%`), Admin. (`480`), Enfermagem (`399`), Médicos (`361`), Infraestrutura (`255`) |
 | 3.6 | Andares da carreira | Dinâmico | 56,4s – 76,0s | Claro | **Edifício Parque do Sol (36 andares)** | Base: `2.158 (29,8%)` · Meio: `4.167 (57,6%)` · Topo/Aposentadoria: `913 (12,6%)` |
 | 4 | **Fechamento do Conteúdo** | Dinâmico | 75,4s – 80,2s | Escuro | **Prefeitura** + ressalva | *Folha ≠ salário-base* |
-| 5 | **Assinatura Fixa (`BrandOutro`)** | **Fixo** | 79,9s – 88,3s | Gradiente | **DataTalks.ia** + tagline + ícones (curtir/salvar/compartilhar) + `@datatalks.ia` | *“Se você gostou, curte e compartilha. DataTalks.ia: os números falam, a gente traduz.”* |
+| 5 | **Assinatura Fixa (`BrandOutro`)** | **Fixo** | 79,9s – 87,1s | Gradiente | **DataTalks.ia** + tagline + ícones (curtir/salvar/compartilhar) + `@datatalks.ia` | *“Se você gostou, curte e compartilha. DataTalks: os números falam, a gente traduz.”* |

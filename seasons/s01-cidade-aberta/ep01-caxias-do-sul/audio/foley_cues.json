@@ -1,6 +1,6 @@
 {
   "episode": "ep01-caxias",
-  "duration": 88.3,
+  "duration": 87.07,
   "events": [
     { "t": 0.12, "type": "chime_soft", "freq": 392.0, "gain": 0.22 },
     { "t": 3.40, "type": "whoosh", "gain": 0.26 },

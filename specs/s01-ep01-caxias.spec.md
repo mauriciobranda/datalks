@@ -3,7 +3,7 @@
 - **ID:** `ep01-caxias`
 - **Pasta:** `seasons/s01-cidade-aberta/ep01-caxias-do-sul/`
 - **Composição Remotion:** `Episode01Caxias` (`video/src/compositions/s01/Episode01Caxias.tsx`)
-- **Duração contratada:** `88,3s` (`2.649 frames` @ `30 fps`)
+- **Duração contratada:** `87,07s` (`2.612 frames` @ `30 fps`)
 
 ---
 
